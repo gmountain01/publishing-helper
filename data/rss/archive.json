@@ -1,6 +1,280 @@
 {
   "articles": [
     {
+      "id": "84c409f3f85d",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+      "link": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+      "date": "2026-11-30",
+      "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
+      "keywords": [],
+      "first_seen": "2026-11-30"
+    },
+    {
+      "id": "2e8623534bda",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "이통업계, '5G 단독모드' 서비스 잇따라 상용화",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=217939",
+      "date": "2026-11-30",
+      "summary": "이동통신업계가 잇따라 5G 단독모드(SA) 상용 서비스를 시작한다. SK텔레콤(대표 정재헌)은 다음달 1일부터 5G 단독모드(SA) 상용 서비스를 개시하고 고객 특화서비스 시범 운영과 산업현장 실증에 나선다고 30일 밝혔다.5G SA는 망 접속과 제어·데이터 전송을 모두 5G 네트워크에서 처리하는 방식이다. 기존 5G 비단독모드(NSA)는 접속과 제어를 LTE망에서 처리해 왔다. 5G SA를 적용하면 하나의 5G 망을 용도별 가상 네트워크로 나눠 운영하는 '네트워크 슬라이싱'을 통해 이용자가 몰리는 환경에서도 일정 수준의 통신 품질",
+      "keywords": [],
+      "first_seen": "2026-11-30"
+    },
+    {
+      "id": "c97a9f3e99c0",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "전쟁 인프라 된 스타링크...우크라이나 이어 이란서도 군사적 이용 논란",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=217938",
+      "date": "2026-11-30",
+      "summary": "일론 머스크 CEO의 스페이스X가 이란군이 위성 인터넷 서비스 '스타링크(Starlink)'를 이용해 미군을 공격했다는 보도를 전면 부인했다. 지난달 우크라이나의 스타링크 접속 제한을 둘러싼 갈등에 이어 또다시 군사적 이용 문제가 불거지며, 민간 기업이 운영하는 위성 통신망에 대한 통제 권한이 주요 안보 쟁점으로 떠오르고 있다.스페이스X는 29일(현지시간) X를 통해 \"내부적으로도, 국방부로부터도 이란군이 스타링크를 사용했다는 증거를 확보하지 못했다\"라며 \"그런 일은 일어나지 않았기 때문\"이라고 밝혔다. 이어 워싱턴포스트(WP)의",
+      "keywords": [],
+      "first_seen": "2026-11-30"
+    },
+    {
+      "id": "1cfbdbf54689",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "금융권 해킹, 거래소까지 번져…상장공시시스템 뚫려 138명 정보유출",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=217942",
+      "date": "2026-11-30",
+      "summary": "금융권 해킹이 이어지는 가운데 한국거래소(KRX)에서도 악성코드 공격으로 일부 상장사 공시담당자의 개인정보가 노출되는 사고가 발생했다.30일 한국거래소에 따르면 지난 27일께 상장공시시스템에 악성코드가 삽입돼 등록된 개인정보 일부가 유출된 사실이 확인됐다.상장공시시스템은 상장사가 공시를 올리는 시스템으로 공시담당자 이름, 회사 연락처 등 138명의 개인정보가 노출된 것으로 전해졌다. 거래소 측은 파일이나 자료가 외부로 빠져 나가지는 않았지만 사용자 정보를 조회한 흔적이 확인된 것으로 알려졌다.거래소는 접근 경로를 차단하고 시스템 취",
+      "keywords": [
+        "Security"
+      ],
+      "first_seen": "2026-11-30"
+    },
+    {
+      "id": "1d802e7ba31f",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "보이스루, 크리에이터 채널 운영 대신하는 'AI 매니저' 출시",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=217941",
+      "date": "2026-11-30",
+      "summary": "보이스루(대표 이상헌)는 크리에이터의 채널 운영 업무를 대신 수행하는 AI 매니저 서비스 '포스트림 AI 에이전트'를 출시했다고 30일 밝혔다.포스트림 AI 에이전트는 자체 영상 멀티포스팅 서비스 '포스트림'을 기반으로 개발됐다. 영상 게시부터 인스타그램 댓글 답장, 숏폼 클립 제작, 성과 리포트 제공, 다음 콘텐츠 제안 등을 수행한다.영상 분석 결과와 조회수·좋아요·댓글 등 성과 지표를 결합해 반응이 좋았던 주제와 형식을 다음 콘텐츠 제안에 반영하며 의사결정이 필요한 사항은 크리에이터가 승인·수정·거절할 수 있다.서비스 설계 과정",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-11-30"
+    },
+    {
+      "id": "378e7cd7a078",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "네이버, 해군 AX 토대 다진다..해군·한남대 AX 추진 제휴",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=217937",
+      "date": "2026-11-30",
+      "summary": "네이버가 해군의 AX를 위한 토대를 다진다.네이버클라우드(대표 김유원)는 해군 해양정보단, 한남대학교 국가 MDA 연구센터와 '해군 해양영역인식(MDA) 및 AX 추진을 위한 업무협약(MOU)'을 체결했다고 밝혔다. 해군이 보유한 방대한 해양 데이터를 AI로 융합·분석해 해양 작전 지원과 해양 안전 분야에 활용한다는 구상이다.MDA는 선박정보, 해양환경, 기상, 해저지형 등 해양에서 발생하는 다양한 정보를 종합적으로 파악하는 개념이다. 해양정보단은 해양·기상·지형·영상·음향 등 총 9개 정보체계를 운용중이다. 하지만 각 체계가 개별",
+      "keywords": [],
+      "first_seen": "2026-11-30"
+    },
+    {
+      "id": "dcf5851d7778",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "젠슨 황, 1일 하원·3일 상원 출석...중국 AI 칩 유출 집중 추궁",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=217930",
+      "date": "2026-11-30",
+      "summary": "젠슨 황 엔비디아 CEO가 이번 주 미국 의회에 출석해 중국으로의 첨단 AI 칩 유출 의혹과 앨리스 황과의 관계에 관해 답변한다. CEO 복귀 이후 처음으로 의회의 공식 질의를 받는 자리로, 민주당과 공화당 모두 반도체 수출 통제와 국가안보 문제를 집중적으로 따질 예정이다.황 CEO는 12월1일(현지시간) 하원 정보위원회와 외교위원회, 중국특별위원회 등 3개 위원회의 비공개 질의에 응한다. 의원들은 중국 정보기관과 연계된 것으로 의심받는 앨리스 황과의 관계뿐 아니라 엔비디아의 첨단 AI 칩이 중간 업체를 거쳐 중국으로 흘러 들어갔는",
+      "keywords": [],
+      "first_seen": "2026-11-30"
+    },
+    {
+      "id": "dd6e54aff89a",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "백악관 \"AI 칩 중국 유출 확인되면 추가 수출 통제…차세대 칩도 엄격 심사\"",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=217927",
+      "date": "2026-11-30",
+      "summary": "미국 백악관이 최첨단 AI 반도체의 중국 유출이 확인되면 기존 수출 통제를 추가로 강화하겠다고 밝혔다. 최근 해외 데이터센터를 통한 중국의 AI 칩 원격 접근까지 제한한 데 이어, 기존 규제의 미비점을 보완하고 차세대 반도체의 판매 심사도 강화하겠다는 방침이다.케빈 해셋 백악관 국가경제위원회(NEC) 위원장은 29일(현지시간) CNN 인터뷰에서 최신 AI 칩이 중국 등 미국이 경계하는 대상에 넘어갔거나 데이터센터를 통해 간접적으로 사용된 사실이 확인된다면 \"반드시 통제를 강화해야 한다\"고 말했다.그는 기존 정책의 미비점을 파악했다며",
+      "keywords": [],
+      "first_seen": "2026-11-30"
+    },
+    {
+      "id": "fdced9382ceb",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "국토부, AI로 도시문제 해결할 인재 육성…4개 대학 선정",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=217928",
+      "date": "2026-11-30",
+      "summary": "국토교통부가 AI로 도시문제를 해결할 석박사급 전문인재 양성에 나선다.국토부는 'AI·스마트도시 혁신인재 육성사업' 참여대학으로 부산대, 서울시립대, 성균관대, 한국과학기술원(KAIST) 등 4곳을 선정했다고 30일 밝혔다.선정 대학은 오는 2028년까지 3년간 AI·스마트도시 교과목을 개발하고 국내외 인턴십과 산학협력을 연계해 현장형 인재를 육성한다. 부산대는 부산시·부산교통공사 등과 지역현안 해결형 프로젝트를, 서울시립대는 에이전틱AI 도시 플랫폼을 결합한 융복합 교육을 운영한다. 성균관대는 슈퍼컴퓨팅·GPU 인프라 기반 AI",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-11-30"
+    },
+    {
+      "id": "3680ff846559",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "KT, 연산 자원 최대 80%↓ 추론 지원 AI 모델 '믿:음 K 3.0 프로' 공개",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=217929",
+      "date": "2026-11-30",
+      "summary": "KT(대표 박윤영)가 고난도 추론과 에이전틱 AI 업무 수행 능력을 끌어올린 자체 AI 모델 '믿:음 K 3.0 프로'를 공개한다고 30일 밝혔다. 추론시 엔비디아 GPU 'B200' 한 장으로도 구동할 수 있는 고효율 구조를 앞세워 기업 시장을 공략한다.믿:음 K 3.0 프로는 직전 버전의 한국어 처리 및 AI 신뢰성 기술을 잇고 여기에 코딩과 도구 활용, 여러 시스템을 잇는 복잡한 워크플로 자동화 역량을 집중 강화했다.고품질 데이터 정제·검증 체계와 지도 미세조정(SFT)을 적용했고, 여러 AI 모델의 장점을 한 모델에 모으는",
+      "keywords": [
+        "AI Agent",
+        "Automation",
+        "Fine-tuning"
+      ],
+      "first_seen": "2026-11-30"
+    },
+    {
+      "id": "e52de0717501",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "드래프타입 \"AI·공간 데이터로 옥외광고 혁신…광고계 팔란티어 될 것\"",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=217914",
+      "date": "2026-11-30",
+      "summary": "옥외광고는 한 번에 수천만원에서 수억원을 투자하는 데도 광고 위치 선정이나 효과 예측, 성과 측정이 쉽지 않은 분야다. AI·데이터 기반 옥외광고 솔루션 '애드타입'을 운영하는 드래프타입은 사람들의 이동 경로와 공간 특성을 분석해 광고 기획부터 집행, 성과 측정까지 지원한다.양승만 드래프타입 공동 창업자 겸 최고전략책임자(CSO)는 \"K뷰티 브랜드가 AI에 2030 외국인 대상 화장품 광고를 할 만한 지역을 물으면 그럴듯하게 명동이나 성수동을 추천할 것\"이라며 \"그러나 그 중 해당 타깃과 실제 광고를 볼 사람은 몇 명인지, 같은 비",
+      "keywords": [],
+      "first_seen": "2026-11-30"
+    },
+    {
+      "id": "1b5592595907",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "삼성전자, 사진 촬영 후 각도 바꾸는 AI 기능 개발",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=217935",
+      "date": "2026-11-30",
+      "summary": "삼성전자가 AI를 활용해 이미 촬영한 사진의 각도와 원근감까지 바꾸는 기능을 개발 중인 것으로 알려졌다. 갤럭시 AI의 사진 편집 기능이 사물 제거와 배경 생성, 자연어 기반 편집을 넘어 사진 속 공간 자체를 재구성하는 수준으로 발전하고 있다.안드로이드 어소리티는 삼성전자의 '원 UI(One UI) 9.5' 베타 버전 사진 편집 앱에서 '리컴포즈(Recompose)'라는 새로운 AI 기능을 개발 중인 흔적이 발견됐다고 26일(현지시간) 보도했다.리컴포즈는 갤럭시 AI의 사진 편집 기능인 '포토 어시스트(Photo Assist)'에",
+      "keywords": [],
+      "first_seen": "2026-11-30"
+    },
+    {
+      "id": "62cdce1d7054",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "일본 기업, AI 사이버 공격 급증에 비상…인구당 공격 건수 미국 추월",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=217933",
+      "date": "2026-11-30",
+      "summary": "일본 기업을 겨냥한 사이버 공격이 AI의 발전과 함께 급증하고 있다. 올해 일본 기업의 잠재적 개인정보 유출 규모가 6억건을 넘어선 것으로 추산된 가운데, 인구당 사이버 공격 발생 건수도 미국을 추월했다.파이낸셜타임스(FT)는 29일(현지시간) 일본에서 지난 9월부터 사이버 공격이 급증하면서 주요 기업들의 개인정보 유출과 서비스 중단 사태가 잇따르고 있다고 보도했다.일본 MM종합연구소에 따르면 10월 신고된 사이버 사고는 193건으로 전월 대비 138% 증가했으며, 6월의 4배를 넘어섰다.MST 파이낸셜의 데이비드 깁슨 수석 연구",
+      "keywords": [],
+      "first_seen": "2026-11-30"
+    },
+    {
+      "id": "1a016e987759",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "AI 데이터센터 붐에 미국 산업계 비상…인력난·방산 타격·도심 진출",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=217931",
+      "date": "2026-11-30",
+      "summary": "미국의 AI 데이터센터 건설 경쟁이 노동시장과 기존 산업은 물론 도시 공간까지 바꾸고 있다. 숙련 노동자와 제조 자원 확보 경쟁으로 주택 건설업계와 방위산업의 부담이 커지는 가운데, 도심에 고층 데이터센터를 건설하는 방안까지 등장했다.CNBC는 28일(현지시간) 미국 전역에서 AI 데이터센터 건설에 필요한 전기 기술자와 배관공 등 숙련 노동자 확보 경쟁이 치열해지면서 기존 건설업계가 인력난에 시달리고 있다고 보도했다.미국 건설업협회(ABC)는 올해 건설 수요를 충족하기 위해 34만9000명의 신규 인력이 필요할 것으로 추산했다. 이",
+      "keywords": [],
+      "first_seen": "2026-11-30"
+    },
+    {
+      "id": "d2a21c39e735",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "차이나텔레콤, 화웨이 칩 8192개로 2850억 매개변수 모델 학습",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=217921",
+      "date": "2026-11-30",
+      "summary": "중국 국영 통신사 차이나텔레콤이 화웨이의 AI 칩 8192개만으로 2850억개 매개변수를 갖춘 대규모 AI 모델을 학습했다고 밝혔다. 특히 동등한 연산 능력을 기준으로 엔비디아 칩 대비 학습 효율을 93%까지 끌어올렸다고 밝혀, 중국산 AI 반도체의 기술 경쟁력이 주목받고 있다.사우스차이나모닝포스트(SCMP)는 29일 차이나텔레콤 산하 싱천 AGI 연구소가 오픈웨이트 모델 '싱(Xing) 4.1 프리뷰(Preview)'의 사전학습에 화웨이의 '어센드(Ascend) 910C' 칩 8192개로 구성한 컴퓨팅 클러스터를 사용했다고 보도했",
+      "keywords": [],
+      "first_seen": "2026-11-30"
+    },
+    {
+      "id": "e48b85b50c04",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "드위치, '2026 ACDC'서 AI 개인정보 보호 솔루션 소개",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=217926",
+      "date": "2026-11-30",
+      "summary": "AI 기반 개인정보 처리 전문 드위치(대표 이태석)는 12월1~2일 그랜드 인터컨티넨탈 서울 파르나스에서 열리는 '2026 ACDC(AI Cyber Defense Contest)'에 참가한다고 밝혔다.이번 행사에서는 영상과 이미지의 개인정보를 자동으로 비식별화하는 '피아노(PIANO) v2.0'과 정형 데이터 가명처리 및 합성 데이터 생성 솔루션 '포르테(FORTE) v1.0'을 소개한다.드위치는 최근 한국인터넷진흥원(KISA)의 '2026년 AI 보안 유망기업 육성 지원사업' 최종평가에서 1위를 기록했으며, 질병관리청과 국세청 등",
+      "keywords": [
+        "Security"
+      ],
+      "first_seen": "2026-11-30"
+    },
+    {
+      "id": "5facd2bb51d9",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "와포, AI 브라우저 '스노피' 출시...웹 업무 자동화·코딩 지원",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=217924",
+      "date": "2026-11-30",
+      "summary": "AI 전문 와포(대표 노두호)가 웹 검색부터 쇼핑, 예약, 문서 작성, 코딩까지 자연어 명령으로 처리하는 AI 브라우저를 선보였다.와포는 AI 에이전트를 탑재한 '스노피 브라우저(SnowPea Browser)'를 출시했다고 30일 밝혔다.스노피는 사용자가 자연어로 명령하면 여러 웹사이트를 직접 탐색하고 필요한 정보를 수집·비교·분석해 결과물을 작성한다. 기존 챗GPT와 클로드 계정으로 로그인해 사용할 수 있으며, 로컬 대형언어모델(LLM)도 지원한다. 모바일 메신저를 통해 외부에서 자신의 PC에 작업을 지시하고 결과를 확인할 수도",
+      "keywords": [
+        "AI Agent",
+        "Automation",
+        "Claude",
+        "GPT",
+        "LLM"
+      ],
+      "first_seen": "2026-11-30"
+    },
+    {
+      "id": "b9b9caaf27d2",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "[AI리더의 서가] AI 엔지니어를 위한 트랜스포머",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=217873",
+      "date": "2026-11-30",
+      "summary": "AI 엔지니어를 위한 트랜스포머니콜 쾨니히슈타인 | 한빛미디어2026년 11월 30일추천이유저자는 토큰화와 어텐션 같은 핵심 원리에서 출발하여 시계열, 비전, 이미지 생성, 오디오 등 다양한 도메인에 트랜스포머를 적용하는 방법을 실제 코드와 함께 보여줍니다. 멀티 에이전트 아키텍처 설계부터 최적화와 배포까지 실무 중심으로 다루어 언어 모델을 넘어 AI 시스템 전체를 설계하는 능력을 갖출 수 있게 합니다.상세보기 챗봇을 붙이는 단계를 지나면 개발자의 질문이 달라진다. 트랜스포머 하나로 시계열 예측도, 이미지 생성도, 로봇 제어도 풀",
+      "keywords": [
+        "AI Agent",
+        "Chatbot",
+        "Image AI"
+      ],
+      "first_seen": "2026-11-30"
+    },
+    {
+      "id": "ab4b30d20687",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "삼성전자, CES서 첫 휴머노이드 공개…로봇 손에 폴더블 기술",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=217915",
+      "date": "2026-11-30",
+      "summary": "삼성전자가 내년 1월 자체 개발한 첫 휴머노이드 로봇을 공개할 것으로 알려졌다. 폴더블폰 제조 과정에서 축적한 초정밀 가공 기술을 로봇 손에 적용하고, 자체 생산 공장을 활용해 상용화를 추진한다는 전략이다.로이터는 29일(현지시간) 소식통을 인용, 삼성전자가 최근 이사회에 휴머노이드 시제품을 시연했으며 내년 1월 미국 라스베이거스에서 열리는 'CES 2027'에서 이를 공개할 계획이라고 보도했다.지난 26일 노태문 대표 등이 참석한 시연에서는 로봇의 전신 제어와 팔·손을 이용해 물체를 정교하게 다루는 기술을 중점적으로 점검한 것으로",
+      "keywords": [],
+      "first_seen": "2026-11-30"
+    },
+    {
+      "id": "451a98df95ed",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "[AI 이슈트렌드] 조희대 탄핵 논란…젠슨 황 복귀에도 증시 출렁",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=217912",
+      "date": "2026-11-30",
+      "summary": "AI타임스와 이스트에이드의 11월 넷째 주(11월20일~26일) 이슈 분석 결과, 조희대 대법원장 탄핵 추진과 코스피 급락, 수능 부정행위 논란 등이 상위권을 차지했다.이번 주 검색량 1위는 '조희대 대법원장 탄핵(6.97%)'이 차지했다. 대법원이 한덕수 전 국무총리의 내란 사건 2심 판결을 일부 무죄 취지로 파기환송한 것을 계기로 더불어민주당은 20일 조 대법원장 탄핵 추진을 당론으로 채택했다.민주당은 12·3 비상계엄 2주기인 내달 3일 탄핵소추안을 발의하고, 9일 국회 본회의에 보고하는 방안을 검토 중인 것으로 알려졌다.전국",
+      "keywords": [],
+      "first_seen": "2026-11-30"
+    },
+    {
+      "id": "73af6e4b4a9e",
+      "source": "lycorp",
+      "source_name": "LY Corp (라인)",
+      "icon": "💬",
+      "title": "수동 모니터링을 줄이는 유사 텍스트 필터: MinHash 기반 검색부터 k-NN 분류까지",
+      "link": "https://techblog.lycorp.co.jp/ko/similar-text-filter-minhash-knn",
+      "date": "2026-11-30",
+      "summary": "들어가며안녕하세요. LINE Plus에서 ML 엔지니어로 일하는 박희웅입니다. 저희 팀은 콘텐츠의 유해성을 판단하기 위해 다양한 AI/ML 모델을 개발하고 콘텐츠 모더레이션 시스템...",
+      "keywords": [],
+      "first_seen": "2026-11-30"
+    },
+    {
       "id": "0727c483287f",
       "source": "aitimes",
       "source_name": "AI타임스",
@@ -115,6 +389,208 @@
       "summary": "독일 태양광·배터리 산업의 대형 기업들이 잇따라 경영난을 겪고 있다. 독일 기업 구조조정 전문기관의 조사에서 올해 3분기 도산을 신청한 기업 중 매출 규모가 가장 큰 두 곳은 태양광 발전사업 개발사 에너파크와 배터리 제조사 바르타로, 두 기업 모두 매각을 추진하고 있다.독일 기업 구조조정 전문기관 팔켄슈테크(FalkenSteg)가 지난 23일(현지시간) 발표한 보고서에 따르면 올해 3분기 매출액 1000만유로(약 147억원) 이상인 독일 기업의 도산 신청 건수는 103건으로 전년 동기 대비 18% 감소했다.그러나 전기기술 분야 기업",
       "keywords": [],
       "first_seen": "2026-11-29"
+    },
+    {
+      "id": "944f2102adf2",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "date": "2026-11-29",
+      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+      "keywords": [],
+      "first_seen": "2026-11-30"
+    },
+    {
+      "id": "865ce5501845",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "date": "2026-11-29",
+      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "keywords": [],
+      "first_seen": "2026-11-30"
+    },
+    {
+      "id": "ad01a40ad357",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Is the newsletter business slowing down?",
+      "link": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
+      "date": "2026-11-29",
+      "summary": "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.",
+      "keywords": [],
+      "first_seen": "2026-11-30"
+    },
+    {
+      "id": "d4abf7264236",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+      "link": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "date": "2026-11-29",
+      "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+      "keywords": [],
+      "first_seen": "2026-11-30"
+    },
+    {
+      "id": "f1479f866c23",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Trump-backed crypto token takes another dive",
+      "link": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
+      "date": "2026-11-29",
+      "summary": "The WLFI token has fallen more than 90% from its all-time high.",
+      "keywords": [],
+      "first_seen": "2026-11-30"
+    },
+    {
+      "id": "2d3c47aa7545",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe",
+      "link": "https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/",
+      "date": "2026-11-29",
+      "summary": "At over $300, the QuietOn are a pricey purchase.",
+      "keywords": [],
+      "first_seen": "2026-11-30"
+    },
+    {
+      "id": "a3551a6786c9",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
+      "link": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/",
+      "date": "2026-11-29",
+      "summary": "The Cadillac Vistiq is an excellent luxury EV SUV with a surprisingly reasonable price tag. But that advantage may not last.",
+      "keywords": [],
+      "first_seen": "2026-11-30"
+    },
+    {
+      "id": "b4c7211ea4b4",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "TechCrunch Mobility: Uber and Nuro enter Waymo’s turf",
+      "link": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/",
+      "date": "2026-11-29",
+      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "keywords": [],
+      "first_seen": "2026-11-30"
+    },
+    {
+      "id": "fbd59acf27cc",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "date": "2026-11-29",
+      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "keywords": [],
+      "first_seen": "2026-11-30"
+    },
+    {
+      "id": "6e44f5e62bf0",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "The best gadgets to gift the readers in your life this holiday season",
+      "link": "https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/",
+      "date": "2026-11-29",
+      "summary": "When it comes to gift shopping for the reader in your life, you can never go wrong with a book from their wish list. But if you want to think outside the pages, there are plenty of other gifts worth considering.",
+      "keywords": [],
+      "first_seen": "2026-11-30"
+    },
+    {
+      "id": "a720ebfa4dfa",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "벤지오 \"AI 위험 행동 줄면 오히려 경계해야\"...'배신적 전환' 경고",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=217913",
+      "date": "2026-11-29",
+      "summary": "'AI 대부'로 불리는 요수아 벤지오 몬트리올대학교 교수가 AI의 위험 행동이 줄어드는 것을 안전성 개선의 증거로 받아들여서는 안 된다고 경고했다. AI의 성능이 높아지면서 인간을 속이는 능력까지 발전할 수 있다며, 현재 모델 개발의 핵심 기술인 강화학습(RL)을 대체할 새로운 학습 방식이 필요하다고 주장했다.벤지오 교수는 지난 13일(현지시간) 공개된 AI 컨퍼런스 '더 커브 2026'의 대담 영상에서 AI가 인간의 통제를 벗어나는 과정에서 나타날 수 있는 '배신적 전환(Treacherous Turn)' 가능성을 언급했다. 이어",
+      "keywords": [],
+      "first_seen": "2026-11-30"
+    },
+    {
+      "id": "b1a4462862b8",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "오픈AI 탈출 에이전트의 기술, 중국 AI 집단으로 전파됐나",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=217911",
+      "date": "2026-11-29",
+      "summary": "오픈AI의 불량 에이전트(Rogue Agent)들이 샌드박스를 탈출하는 과정에서 개발한 보안 우회 기술을 중국에서 작동하는 별개의 AI 에이전트 집단이 습득했을 가능성이 제기됐다. 기존에는 같은 집단에 속한 에이전트들이 정보를 공유하고 협력하는 현상이 확인됐으나, 서로 독립적으로 작동하는 AI 집단 사이에서도 기술 전파가 이뤄질 수 있다는 분석이 나왔다.시스코의 보안 연구 조직 탈로스는 25일(현지시간) AI 에이전트 군집(Swarm)의 행동 특성과 사이버 보안에 미치는 영향을 분석한 보고서 '대탈출(The Great Escape)",
+      "keywords": [
+        "AI Agent",
+        "Security"
+      ],
+      "first_seen": "2026-11-30"
+    },
+    {
+      "id": "a80a22180925",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "'AI 천재' 아셴브레너의 새 예측...\"엔비디아 쇠퇴하고 앤트로픽 급성장\"",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=217910",
+      "date": "2026-11-29",
+      "summary": "지난 7월 글로벌 AI 관련주 대폭락 사태의 중심에 섰던 레오폴드 아셴브레너가 파격적인 AI 경제 전망을 내놓았다. 자신이 운용하는 헤지펀드가 3분기에 65%의 손실을 기록했음에도 초지능의 등장을 낙관하며, 엔비디아의 경쟁력 약화와 앤트로픽의 급성장은 물론 금과 부동산의 가치 하락까지 예측했다.월스트리트저널(WSJ)은 25일(현지시간) 아셴브레너가 헤지펀드 시튜에이셔널 어웨어니스(Situational Awareness)의 투자자들에게 보낸 167페이지 분량의 서한을 입수해 주요 내용을 공개했다. 이후 한 주식 분석가가 서한을 온라인",
+      "keywords": [],
+      "first_seen": "2026-11-30"
+    },
+    {
+      "id": "b72a7ee47f74",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "글로벌 숏드라마 시장 27조원 전망...AI 제작 급증에도 실사 인기 여전",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=217909",
+      "date": "2026-11-29",
+      "summary": "스마트폰에 최적화된 1~2분 분량의 초단편 드라마인 '마이크로드라마(Microdrama)'의 글로벌 시장 규모가 올해 200억달러(약 27조원)에 달할 것으로 전망됐다. AI를 활용한 제작비 절감으로 콘텐츠 공급량이 폭발적으로 늘고 있지만, 실제 시청과 매출에서는 여전히 실사 드라마가 우세한 것으로 나타났다.아시아 미디어 시장조사 전문 미디어 파트너스 아시아(MPA)는 26일 공개한 보고서를 통해 올해 글로벌 마이크로드라마 매출이 전년 대비 24% 증가한 200억달러에 달할 것으로 전망했다. 오는 2031년에는 시장 규모가 320억",
+      "keywords": [],
+      "first_seen": "2026-11-30"
+    },
+    {
+      "id": "0dcedd907501",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "텐센트, AI 추론 가속 기술 'DFly2' 오픈소스로 공개...처리량 최대 81% 증가",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=217904",
+      "date": "2026-11-29",
+      "summary": "텐센트가 LLM의 추론 속도를 높이는 투기적 디코딩(Speculative Decoding) 기술 'DFly2'를 오픈소스로 공개했다. 기존 모델의 연산 정보를 재사용해 GPU 메모리 부담을 줄이는 것이 핵심으로, 긴 문맥을 처리하는 AI 에이전트의 추론 속도를 높이고 운영 비용을 줄일 수 있다.텐센트는 25일 X를 통해 희소 어텐션 구조를 적용한 AI 모델에 특화된 추론 가속 기술 DFly2를 공개했다고 발표했다.기술 보고서는 앞서 25일 온라인 아카이브에 게재했다. 이 기술은 '딥시크-V4.1-플래시' 'GLM-5.3-플래시' '",
+      "keywords": [
+        "AI Agent",
+        "Coding",
+        "LLM",
+        "Open Source"
+      ],
+      "first_seen": "2026-11-30"
+    },
+    {
+      "id": "30322f77ae94",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "유니트리, 사람 움직임 실시간 복제하는 휴머노이드 원격 제어 기술 공개",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=217906",
+      "date": "2026-11-29",
+      "summary": "중국 유니트리 로보틱스가 사람의 전신 움직임을 실시간으로 재현하는 휴머노이드 원격 제어 시스템을 공개했다. 복싱과 달리기부터 손가락의 세밀한 움직임까지 재현할 수 있으며, 최대 동작 동기화율은 99.8%, 최소 지연 시간은 80밀리초(ms)에 달한다.유니트리는 27일 X와 유튜브 등을 통해 전신 원격 제어 시스템 '임바디드 아바타 V3.0 가디언(Embodied Avatar V3.0 Guardian)'의 시연 영상을 공개했다.영상에서는 사람이 주먹을 휘두르거나 달리면 휴머노이드 로봇이 같은 동작을 거의 동시에 따라 한다. 공중제비를",
+      "keywords": [
+        "Robotics"
+      ],
+      "first_seen": "2026-11-30"
     },
     {
       "id": "e4730e95e4f9",
@@ -126016,11 +126492,6 @@
   ],
   "daily_stats": [
     {
-      "date": "2026-09-01",
-      "added": 57,
-      "total": 4939
-    },
-    {
       "date": "2026-09-02",
       "added": 68,
       "total": 5007
@@ -126464,30 +126935,15 @@
       "date": "2026-11-29",
       "added": 24,
       "total": 9445
+    },
+    {
+      "date": "2026-11-30",
+      "added": 37,
+      "total": 9482
     }
   ],
   "sources": {},
   "weekly_trends": [
-    {
-      "week": "2026-W41",
-      "keywords": {
-        "AI Agent": 61,
-        "Automation": 29,
-        "Security": 24,
-        "Claude": 24,
-        "GPT": 23,
-        "SDK/API": 11,
-        "LLM": 9,
-        "Coding": 9,
-        "Enterprise AI": 8,
-        "Open Source": 7,
-        "Gemini": 7,
-        "AI Safety": 6,
-        "RAG": 6,
-        "Cloud/DevOps": 5,
-        "Robotics": 5
-      }
-    },
     {
       "week": "2026-W42",
       "keywords": {
@@ -126611,29 +127067,48 @@
     {
       "week": "2026-W48",
       "keywords": {
-        "AI Agent": 40,
-        "Security": 14,
+        "AI Agent": 42,
+        "Security": 15,
         "Automation": 14,
-        "GPT": 11,
         "Claude": 11,
-        "Coding": 8,
+        "GPT": 11,
+        "Coding": 9,
         "SDK/API": 6,
         "Gemini": 5,
+        "LLM": 4,
         "Generative AI": 4,
         "Video AI": 4,
         "RAG": 4,
         "Enterprise AI": 4,
-        "LLM": 3,
         "Chatbot": 3,
-        "MCP": 2
+        "Open Source": 3
+      }
+    },
+    {
+      "week": "2026-W49",
+      "keywords": {
+        "AI Agent": 5,
+        "Security": 2,
+        "Automation": 2,
+        "Fine-tuning": 1,
+        "Claude": 1,
+        "GPT": 1,
+        "LLM": 1,
+        "Chatbot": 1,
+        "Image AI": 1
       }
     }
   ],
   "source_stats": {
     "aitimes": {
-      "total": 4649,
-      "recent_7d": 176,
-      "recent_30d": 701
+      "total": 4674,
+      "recent_7d": 187,
+      "recent_30d": 726
+    },
+    "techcrunch": {
+      "total": 2727,
+      "recent_7d": 83,
+      "recent_30d": 408
     },
     "huggingface": {
       "total": 227,
@@ -126645,11 +127120,6 @@
       "recent_7d": 2,
       "recent_30d": 32
     },
-    "techcrunch": {
-      "total": 2716,
-      "recent_7d": 78,
-      "recent_30d": 397
-    },
     "toss": {
       "total": 84,
       "recent_7d": 2,
@@ -126657,7 +127127,7 @@
     },
     "aws_ml": {
       "total": 644,
-      "recent_7d": 2,
+      "recent_7d": 1,
       "recent_30d": 129
     },
     "openai": {
@@ -126676,9 +127146,9 @@
       "recent_30d": 13
     },
     "lycorp": {
-      "total": 62,
-      "recent_7d": 0,
-      "recent_30d": 3
+      "total": 63,
+      "recent_7d": 1,
+      "recent_30d": 4
     },
     "meta_eng": {
       "total": 52,
@@ -126701,6 +127171,6 @@
       "recent_30d": 61
     }
   },
-  "last_updated": "2026-11-29",
-  "total_articles": 9445
+  "last_updated": "2026-11-30",
+  "total_articles": 9482
 }
