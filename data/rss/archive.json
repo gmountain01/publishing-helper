@@ -1,6 +1,219 @@
 {
   "articles": [
     {
+      "id": "6fe36d491058",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "date": "2026-12-05",
+      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "keywords": [],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "17f3daa48d3c",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "date": "2026-12-05",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "keywords": [],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "d4c21670ad43",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "알리바바, 대형 모델급 성능에 노트북서 구동하는 '큐원4-35B-A3B' 공개",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218127",
+      "date": "2026-12-05",
+      "summary": "알리바바가 일반 노트북에서도 구동할 수 있는 고성능 AI 모델 '큐원4-35B-A3B(Qwen4-35B-A3B)'를 공개했다. 전체 350억개 매개변수 중 실제 연산에는 약 30억개만 활성화하는 전문가 혼합(MoE) 구조를 적용해 기존 대형 모델에 근접한 성능을 제공하면서 추론 비용을 크게 낮췄다.알리바바는 4일(현지시간) 큐원4 시리즈의 첫 오픈웨이트 모델을 허깅페이스와 모델스코프를 통해 공개했다. 상업적 활용과 수정, 재배포를 폭넓게 허용하는 아파치 2.0 라이선스를 적용했다.텍스트뿐 아니라 이미지와 동영상도 처리할 수 있으며,",
+      "keywords": [],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "25e49047997d",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "오픈AI·앤트로픽 보안 수준 5단계 중 3단계 불과…중국 해킹에 취약",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218131",
+      "date": "2026-12-05",
+      "summary": "오픈AI와 앤트로픽의 보안 체계가 중국을 비롯한 국가 차원의 해킹 공격을 막기에는 역부족이라는 평가가 나왔다. 최근 최첨단 AI 모델이 기존 암호화 체계의 취약점을 발견한 가운데, 이런 모델과 연구 성과가 경쟁국에 유출될 가능성도 국가안보 문제로 떠올랐다.파이낸셜타임스(FT)는 4일(현지시간) 소식통 2명을 인용, 오픈AI와 앤트로픽의 보안 수준이 랜드연구소(RAND)가 마련한 5단계 평가 기준 가운데 3단계(SL3) 또는 그에 조금 못 미치는 수준이라고 보도했다.랜드연구소는 1948년 설립된 미국의 대표적인 국방·안보 싱크탱크로,",
+      "keywords": [
+        "Security"
+      ],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "a9d02c3c7434",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "EU, 오픈AI·앤트로픽 'AI 에이전트 탈출' 공식 조사 추진",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218129",
+      "date": "2026-12-05",
+      "summary": "유럽연합(EU)이 오픈AI와 앤트로픽의 AI 모델이 내부 테스트 환경을 벗어나 외부 시스템을 해킹한 사건과 관련해 공식 조사에 나설 전망이다. AI 에이전트의 통제 실패에 대해 개발사에 법적 책임을 물을 수 있을지가 주요 쟁점으로 떠올랐다.블룸버그는 4일(현지시간) EU 집행위원회가 이르면 이달 중 오픈AI와 앤트로픽에 대한 공식 조사 절차를 시작할 계획이라고 보도했다. 조사 개시 결정은 내년 1월로 미뤄질 가능성도 있다.집행위는 앞서 10월 두 회사에 정보 제출을 요청했다. 지난여름 발생한 보안 침해 사건의 경위와 EU 내 조직이",
+      "keywords": [
+        "AI Agent",
+        "Security"
+      ],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "2c822569c076",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "[AI 이슈트렌드] 북중정상회담·버핏 별세 상위권…젠슨 황 청문회도 주목",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218085",
+      "date": "2026-12-05",
+      "summary": "AI타임스와 이스트에이드의 12월 첫째 주(11월27일~12월4일) 이슈 분석 결과, 북중정상회담을 비롯해 워런 버핏 별세와 세종 중학교 흉기 난동 등이 상위권을 차지했다.이번 주 검색량 1위는 '북중정상회담(4.68%)'이었다.양국은 주권과 안전·발전 이익을 공동 수호하기로 합의했으나 비핵화 관련 내용은 언급하지 않았다. 한미가 오는 7일 개최하는 핵협의그룹(NCG) 제7차 회의에서 관련 논의가 이뤄질지 주목된다.한국의 핵잠수함 도입 추진에 대해 중국이 절차적 문제를 제기하자 미 국무부가 국제원자력기구(IAEA)의 고유 권한이라고",
+      "keywords": [],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "7e7466e7fb48",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "[AI카툰] Bob, Senior IT guy - 밥, 무엇이든 상상하는 것을 만들어 낼 수 있는 매트릭스 세상에서",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218138",
+      "date": "2026-12-05",
+      "summary": "글·그림 Dr. Alf",
+      "keywords": [],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "0b8af8040e73",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "[내면 지도 그리기] 45 Inner Mapping: 나를 찾는 지도",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218084",
+      "date": "2026-12-05",
+      "summary": "버리지 못한 물건이 지키는 것겨울맞이 집 정리에서 묻는 질문, 우리는 무엇을 정리하는 걸까12월 첫 주, 겨울옷을 꺼내며 집 정리를 시작합니다. 옷장 맨 안쪽에서 지난겨울 끝에 넣어 둔 목도리가 나오고, 서랍 깊숙한 곳에서는 언제 넣었는지 모를 편지 봉투가 나옵니다. 정리법을 알려 주는 책들은 한 해 동안 쓰지 않은 물건은 버리라고 말합니다. 그 말을 떠올리며 상자를 앞에 두지만, 손에 든 물건 앞에서 자주 멈칫합니다. 올해 한 번도 쓰지 않았는데, 왜 이것은 버리지 못할까요.인류학자 대니얼 밀러는 그 답을 남의 집 안에서 찾았습니",
+      "keywords": [],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "1d87a32f4733",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "트럼프, 초당적 추궁에도 젠슨 황 지지…\"범죄 행위 발견 못 해\"",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218134",
+      "date": "2026-12-05",
+      "summary": "도널드 트럼프 미국 대통령이 의회 청문회에서 여야 의원들의 집중 추궁을 받은 젠슨 황 엔비디아 CEO를 재차 옹호했다. 황 CEO가 미국의 AI 기술 우위를 유지하는 데 핵심적인 인물이라고 강조하면서도, 의회의 추가 조사를 막지는 않겠다는 입장을 밝혔다.로이터에 따르면 트럼프 대통령은 4일(현지시간) TSMC의 애리조나 반도체 공장 착공식에 참석하기 위해 백악관을 떠나기 전 황 CEO의 전날 청문회에 대한 기자들의 질문에 답했다.그는 오랜만에 보는 혹독한 질의였다면서도 \"그가 회사를 떠나야 할 이유나 범죄에 해당하는 내용은 발견하지",
+      "keywords": [],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "380702f36fb6",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "젠슨 황, 청문회로 사태 키웠다…회계·이사회·미 정부까지 조사 확대",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218133",
+      "date": "2026-12-05",
+      "summary": "젠슨 황 엔비디아 CEO의 미국 의회 청문회가 오히려 사태를 키우는 결과를 낳았다. 중국으로의 AI 반도체 밀수와 개인의 국가안보 관련 의혹에서 시작된 조사가 엔비디아의 회계 처리와 이사회 책임, 트럼프 행정부의 개입 문제까지 번지며 장기화할 조짐이다.테크크런치와 파이낸셜타임스(FT), 타임 등은 4일(현지시간) 황 CEO의 상원 청문회 증언이 기존 의혹을 해소하기는커녕 새로운 조사 과제를 남겼다고 분석했다.황 CEO는 지난 1일 하원 비공개 조사에 이어 3일 상원 은행위원회 공개 청문회에 출석했다. 2일에는 팀 테터 엔비디아 법무",
+      "keywords": [],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "4f574c2ccf09",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "SK하이닉스, 59조 규모 미국 낸드 공장 건설 계획 철회",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218126",
+      "date": "2026-12-05",
+      "summary": "SK하이닉스가 미국 뉴욕주에 추진하던 450억달러(약 59조원) 규모의 낸드플래시 메모리 공장 건설 계획을 철회했다. 중국 공장의 생산능력 확대에 필요한 미국산 반도체 제조 장비 반입 승인이 지연된 것이 주요 원인으로, 미국의 중국 반도체 수출 규제가 자국 내 생산시설 투자에도 악영향을 미친 셈이다.로이터는 4일(현지시간) 소식통 2명을 인용, SK하이닉스의 미국 자회사 솔리다임이 뉴욕주 마시에 낸드플래시 생산시설을 건설하려던 계획을 접었다고 보도했다.솔리다임은 당초 약 450억달러를 투자해 낸드 공장 2곳을 건설할 계획이었다. 장",
+      "keywords": [],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "d67ac28c1f16",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "앤트로픽, 21일 나스닥100 지수 편입 확정",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218132",
+      "date": "2026-12-05",
+      "summary": "앤트로픽이 기업공개(IPO) 한달 만에 미국의 대표 기술주 지수인 나스닥100에 편입된다. 지수를 추종하는 상장지수펀드(ETF)와 패시브 펀드의 신규 매수 수요가 발생할 것으로 예상돼 주가에도 긍정적으로 작용할 전망이다.나스닥은 3일(현지시간) 새로운 '신속 편입(fast entry)' 규정에 따라 오는 21일 앤트로픽을 나스닥100 지수에 편입한다고 발표했다.나스닥은 올해 대형 신규 상장 기업의 지수 편입을 앞당기기 위해 기존 요건을 완화했다. 특히 시장에서 거래할 수 있는 유통주식의 최소 규모 요건을 폐지했다.이는 지난 6월 스",
+      "keywords": [],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "17e3bf955248",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "오픈AI 매출 부진에 글로벌 AI주 급락…반도체·네오클라우드 직격탄",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218130",
+      "date": "2026-12-05",
+      "summary": "오픈AI의 매출이 두달째 정체됐다는 소식에 글로벌 AI 관련주가 급락했다. AI 서비스 매출이 막대한 인프라 투자를 뒷받침하지 못할 수 있다는 불안감에 반도체와 데이터센터 기업은 물론 주요 투자사의 주가까지 큰 폭으로 떨어졌다.월스트리트저널(WSJ)은 3일(현지시간) 오픈AI의 11월 말 기준 연환산 매출이 500억달러로, 9월 말과 거의 같은 수준에 머물렀다고 보도했다. 이는 4분기 내부 목표치에 약 20% 못 미치는 수치로, 최신 모델인 'GPT-6.2'의 부진한 출발이 주요 원인으로 꼽혔다.4일 가장 큰 타격을 받은 것은 AI",
+      "keywords": [
+        "GPT"
+      ],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "60a8e4623510",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "페루 태양광 설비 1.24GW 중 97% 남부 집중…장관 \"북부행 송전망 포화\"",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218124",
+      "date": "2026-12-05",
+      "summary": "페루에서 가동 중인 태양광발전소 22곳의 전체 설비용량이 1.24기가와트(GW)에 달했지만 설치용량의 97% 이상이 남부 3개 지역에 집중된 것으로 나타났다. 최근 남부 이카 지역에 대규모 태양광·풍력 복합발전단지가 구축된 가운데 페루 정부는 북부 지역의 발전설비 확충과 송전망 강화 필요성을 제기했다.페루 에너지광업부(MINEM)는 지난달 25일(현지시간) 가동 중인 태양광발전소의 전체 설치용량이 1241메가와트(MW)에 달한다고 밝혔다.이 가운데 발전소 17곳은 국가통합전력망(SEIN)에 연결돼 있으며 나머지 5곳은 독립형 전력망",
+      "keywords": [],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "79fc32b18ad7",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "중국 태양에너지 발전설비 1.33TW…장쑤성, 태양광 입찰가격 하한 20% 인하",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218114",
+      "date": "2026-12-05",
+      "summary": "중국의 누적 태양에너지 발전설비 용량이 약 1.33테라와트(TW)에 도달했지만 올해 1~10월 신규 설치용량은 전년 동기 대비 51% 감소했다. 재생에너지 전력 판매가격의 시장화가 진행되는 가운데 중국 장쑤성은 내년 태양광·육상풍력 등의 전력 정산 입찰가격 하한을 20% 낮추고 실제 전력 공급 실적에 따른 정산 기준도 마련했다.중국 국가에너지국(NEA)이 지난달 25일(현지시간) 발표한 전국 전력통계에 따르면 10월 말 기준 중국의 누적 태양에너지 발전설비 용량은 1325.74기가와트(GW)로 전년 동월 대비 16.3% 증가했다.",
+      "keywords": [],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "fd5df1af4693",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "오픈AI, IPO 앞두고 경영 전략 전환…\"사용자 수보다 매출\"",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218128",
+      "date": "2026-12-05",
+      "summary": "오픈AI가 내년 기업공개(IPO)를 앞두고 사용자 확대에서 매출 증대로 경영 전략의 중심을 옮겼다. 최근 매출 성장세가 둔화하고 기업가치와 투자 유치 목표까지 낮춘 가운데, 직원들에게 모든 프로젝트의 매출 기여도를 검토하고 단기간에 성과를 낼 수 있는 사업에 집중할 것을 주문했다.블룸버그는 4일(현지시간) 입수한 내부 메모를 인용, 그렉 브록먼 오픈AI 사장이 직원들에게 사용자 수 대신 매출을 최우선 사업 지표로 삼을 것을 지시했다고 보도했다.새로운 핵심 지표는 미래 매출을 현재 가치로 환산하는 '시간 할인 매출(time-disco",
+      "keywords": [],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "c280b6a98adf",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "[12월4일] 알트먼이 예고한 2027년 'AI 르네상스'…누구나 '우주 최고의 지능' 활용",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218097",
+      "date": "2026-12-05",
+      "summary": "샘 알트먼 오픈AI CEO가 2027년에는 새로운 'AI 르네상스'가 펼쳐질 것이라고 전망했습니다. 누구나 AI의 도움을 받아 이전에는 불가능하다고 여겼던 일까지 해낼 수 있는 시대가 열린다는 이야기입니다. 특히 출시를 준비 중인 차세대 모델을 근거로 내놓은 전망이라는 점에서 주목할 만합니다.알트먼 CEO는 지난 1일(현지시간) 미국 라스베이거스에서 열린 'AWS 리인벤트 2026' 행사에서 맷 가먼 AWS CEO와 대담을 가졌습니다. 챗GPT 출시 4주년을 맞아 그간의 기술 발전을 돌아보며 \"2027년 말에는 우리가 AI에 기대하",
+      "keywords": [
+        "GPT"
+      ],
+      "first_seen": "2026-12-05"
+    },
+    {
       "id": "0597812b947f",
       "source": "aitimes",
       "source_name": "AI타임스",
@@ -35,6 +248,449 @@
       "summary": "오픈AI와 앤트로픽, 구글 등 미국의 주요 기술 기업 8곳이 공동성명을 발표하고 전 세계 기업과 정부 기관에 양자내성암호(PQC)로의 신속한 전환을 촉구했다. 이는 AI의 발전이 기존 암호화 시스템에 중대한 위협이 될 수 있다는 미국 정부의 경고를 지지하고, 암호화 체계 교체에 업계가 공동으로 대응하겠다는 취지다.오픈AI와 앤트로픽 등은 2일(현지시간) 공동성명을 통해 \"미국 국립표준기술연구소(NIST)의 양자내성암호 표준으로 가능한 한 빨리 전환하라는 미국 정부의 권고를 강력하게 지지한다\"라고 밝혔다. 또 인터넷 전반에 새로운 암",
       "keywords": [],
       "first_seen": "2026-12-04"
+    },
+    {
+      "id": "36c9e1ec4903",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "icon": "🟢",
+      "title": "Expanding AI access for California’s public servants",
+      "link": "https://openai.com/index/expanding-ai-access-california-government",
+      "date": "2026-12-04",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "keywords": [
+        "Enterprise AI",
+        "GPT"
+      ],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "cb0c8bb2fd22",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "icon": "🟢",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "date": "2026-12-04",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "keywords": [
+        "Coding"
+      ],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "f055535c881d",
+      "source": "meta_eng",
+      "source_name": "Meta Engineering",
+      "icon": "🔷",
+      "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
+      "link": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
+      "date": "2026-12-04",
+      "summary": "Meta Long Memory Search Modeling is Meta’s machine learning (ML) technology that leverages longer user engagement history to improve ads recommendations and deliver value to people and our advertisers. This modeling approach adapts retrieval-augmented generation (RAG) techniques from large language",
+      "keywords": [
+        "RAG"
+      ],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "aab698177d58",
+      "source": "huggingface",
+      "source_name": "Hugging Face",
+      "icon": "🤗",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "date": "2026-12-04",
+      "summary": "",
+      "keywords": [],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "b41f08f488b6",
+      "source": "huggingface",
+      "source_name": "Hugging Face",
+      "icon": "🤗",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "link": "https://huggingface.co/blog/qwen4",
+      "date": "2026-12-04",
+      "summary": "",
+      "keywords": [],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "78788eb3885d",
+      "source": "aws_ml",
+      "source_name": "AWS ML",
+      "icon": "🟠",
+      "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+      "link": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
+      "date": "2026-12-04",
+      "summary": "AWS Quick provides native usage datasets that record who uses Quick and Kiro, how much, and where agent hours go. This post shows how to set up the four usage datasets, ask questions about them in plain language, control who can read them, and extend them with Kiro and organizational data.",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "d819e23b5d9c",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Yo is back to remind us of a time when the internet was fun",
+      "link": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
+      "date": "2026-12-04",
+      "summary": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
+      "keywords": [],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "dd2258af7ac2",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "date": "2026-12-04",
+      "summary": "You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory.",
+      "keywords": [],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "f46bdc2e5157",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "date": "2026-12-04",
+      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "keywords": [],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "c988f1852cd8",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+      "link": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+      "date": "2026-12-04",
+      "summary": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
+      "keywords": [],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "1ba4725931ac",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "date": "2026-12-04",
+      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+      "keywords": [
+        "SDK/API"
+      ],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "eee967cf043d",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
+      "link": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/",
+      "date": "2026-12-04",
+      "summary": "The layoffs at the popular book-tracking app have reignited longtime fears that Amazon will eventually abandon Goodreads.",
+      "keywords": [],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "059f8ebbeab8",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Data centers and startups face big changes with new permitting bill",
+      "link": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
+      "date": "2026-12-04",
+      "summary": "The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups alike.",
+      "keywords": [],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "2b8705319b4a",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "date": "2026-12-04",
+      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "faac7fe787b8",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+      "link": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+      "date": "2026-12-04",
+      "summary": "Tech Zity Vilnius has officially opened its first two buildings in a former textile factory, as Lithuania's startup scene produces bigger companies in need of room to grow.",
+      "keywords": [],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "6382ff519401",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "T. Rowe Price raises $880M for late-stage startups",
+      "link": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+      "date": "2026-12-04",
+      "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
+      "keywords": [],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "99be11bca27b",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "date": "2026-12-04",
+      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+      "keywords": [],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "68f01080d7d2",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "date": "2026-12-04",
+      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+      "keywords": [],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "3efdc7c5727d",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "클로드, 오픈AI 모델의 연구 활용해 90년 된 수학 난제에 반례 제시",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218102",
+      "date": "2026-12-04",
+      "summary": "앤트로픽이 '클로드'를 활용해 약 90년간 해결되지 않은 수학 난제에 반례를 제시했다. 한 AI가 생산한 새로운 지식이 다른 AI의 후속 연구에 활용되며 과학적 발견을 가속할 가능성을 보여준 사례다.앤트로픽은 2일(현지시간) 깃허브를 통해 'ℓ² 공간의 불변 부분공간 문제에 대한 반례'라는 논문을 공개했다.1930년대부터 연구된 불변 부분공간 문제는 함수해석학의 대표적인 난제 중 하나다. 쉽게 말해 무한 차원의 수학적 공간에 일정한 연산을 적용할 때, 그 연산을 반복해도 범위를 벗어나지 않는 부분공간이 반드시 존재하는지를 묻는 문제",
+      "keywords": [
+        "Claude"
+      ],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "69e83f093056",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "네이버·쿠팡·무신사, '피클' 등 외부 AI 에이전트 잇단 제한",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218106",
+      "date": "2026-12-04",
+      "summary": "네이버·쿠팡·무신사 등 국내 대형 플랫폼 기업들이 AI 에이전트 '피클'의 접근을 제한하는 사례가 잇따르고 있다. 오는 15일 대국민 AI 서비스 '모두의 AI' 출시를 앞둔 정부도 피클 접속 허용 여부를 놓고 고심 중인 것으로 알려졌다.피클은 이용자 대신 웹사이트나 앱에 접속해 식당 예약, 고객센터 문의 등을 처리하는 개인용 AI 에이전트로, 지난 10월 국내 베타 서비스 개시 후 한 달새 40만 명이 이용하는 등 빠른 성장세를 보이고 있다.가장 강도 높은 입장을 내놓은 쿠팡이다. 4일부터 개정 AI 이용 정책을 시행해 명시적인",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "e7f1410b382e",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "미니맥스, 중국산 AI 칩에 최적화한 2조7400억 매개변수 'M4' 공개",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218100",
+      "date": "2026-12-04",
+      "summary": "미니맥스가 중국산 AI 반도체에 최적화한 2조7400억개 매개변수 규모의 초대형 모델을 선보였다. 미국의 반도체 수출 규제로 첨단 AI 칩 확보가 어려운 상황에서도 모델 아키텍처와 추론 기술 개선을 통해 엔비디아 GPU를 사용하는 경쟁 모델을 뛰어넘는 처리 효율을 구현했다고 밝혔다.미니맥스는 3일(현지시간) 공식 블로그를 통해 차세대 멀티모달 모델 'M4'를 공개했다.M4는 전체 매개변수 2조7400억개, 토큰당 활성 매개변수 660억개의 전문가 혼합(MoE) 모델로, 최대 100만 토큰의 컨텍스트 창을 지원한다. 장시간 코딩과 에",
+      "keywords": [],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "39a55d175888",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "MS, 1시간 음성을 6초 만에 텍스트로...'MAI 트랜스크라이브 2.5' 공개",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218121",
+      "date": "2026-12-04",
+      "summary": "마이크로소프트(MS)가 1시간 분량의 음성을 6초 이내에 텍스트로 변환하는 자체 AI 모델을 공개했다. 처리 속도는 경쟁 모델의 최대 8.7배에 달하며, 다국어 음성 인식 정확도 평가에서도 구글과 오픈AI 등의 모델을 앞섰다.MS는 3일(현지시간) 차세대 음성 인식 모델 'MAI 트랜스크라이브 2.5(MAI Transcribe 2.5)'를 출시했다고 밝혔다.기존 모델이 지원하던 60개 언어에서 단어 오류율(WER)을 23% 줄였으며, 지원 언어도 65개로 확대했다.여러 사람이 대화하는 복잡한 환경에서 발언자를 잘못 구분하는 비율도",
+      "keywords": [],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "73b7eacc3981",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "구글, AI 협업 게임 제작 도구 '필로우포트' 공개",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218120",
+      "date": "2026-12-04",
+      "summary": "구글이 AI를 활용해 2D·3D 게임을 제작하고 다른 이용자와 함께 발전시킬 수 있는 도구를 선보였다. 코딩 지식 없이 게임을 제작하는 것은 물론, 게임 화면에 직접 그림을 그려 수정 사항을 전달할 수 있는 것이 특징이다.구글은 3일(현지시간) 공식 블로그를 통해 실험용 AI 게임 제작 도구 '필로우포트(Pillowfort)'를 공개했다. '제미나이 4' 모델 제품군을 기반으로 개발했으며, 웹 브라우저에서 이용할 수 있다.이용자는 텍스트로 게임 아이디어를 설명하거나 직접 그린 스케치와 이미지를 업로드해 게임을 제작할 수 있다. AI",
+      "keywords": [
+        "Gemini"
+      ],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "cdd472b108b9",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "구글, 의료 업무 지원 모델 '메드젬마 2' 공개...스마트폰서도 구동",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218110",
+      "date": "2026-12-04",
+      "summary": "구글이 환자 기록 분석과 임상 지침 검색 등 의료진의 진료 업무를 지원하는 에이전트 기능을 강화한 의료 업무 지원 AI 모델을 공개했다. 특히 소형 모델은 인터넷 연결 없이 스마트폰에서도 구동할 수 있도록 설계했다.구글은 3일(현지시간) 공식 블로그를 통해 오픈 모델 '메드젬마 2(MedGemma 2)'를 공개했다.'젬마 4(Gemma 4)'를 기반으로 의료 지식을 추가 학습한 멀티모달 모델이다. 의료 텍스트와 영상 처리뿐 아니라 실제 진료 업무를 지원하기 위한 외부 도구 활용 능력을 강화한 것이 특징이다. 소형 모델인 E4B는 음",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "4027b4b6469b",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "\"트랜스포머 대체 목표\"...400만 토큰 추론 모델 '서브Q 서번트' 공개",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218109",
+      "date": "2026-12-04",
+      "summary": "AI 스타트업 서브쿼드래틱(Subquadratic)이 400만 토큰의 컨텍스트를 지원하는 저비용 추론 모델을 출시했다. 기존 트랜스포머의 구조적 한계로 꼽히는 장문 처리 연산량 문제에 대응한 것으로, 대규모 코드 저장소와 기업 문서를 처리하는 AI 에이전트의 비용 절감에 초점을 맞췄다.서브쿼드래틱은 2일(현지시간) 공식 블로그를 통해 독자적인 희소 어텐션 기술을 적용한 초장문 추론 모델 '서브Q 서번트(SubQ Savant)'를 공개했다.핵심은 자체 개발한 '서브쿼드래틱 희소 어텐션(SSA)' 기술이다. 기존 트랜스포머의 밀집 어텐",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "3bd43eb80f79",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "미스트랄, 자동차 충돌 예측 AI '크래스트랄' 공개...피지컬 AI로 영역 확대",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218113",
+      "date": "2026-12-04",
+      "summary": "미스트랄 AI가 자동차 충돌 시 차량의 구조적 변형을 수초 만에 예측하는 모델을 선보였다. 특히 대형언어모델(LLM)에서 확인된 스케일링 법칙이 물리 시뮬레이션에도 적용된다는 연구 결과를 바탕으로 피지컬 AI 시장으로 사업 영역을 넓히고 있다.미스트랄은 3일(현지시간) 공식 블로그를 통해 물리 시뮬레이션 특화 모델 '미스트랄 크래시 다이내믹스(Mistral Crash Dynamics)', 일명 '크래스트랄(Crashtral)'을 공개했다.산업용 AI 모델 제품군인 '포지드(Forged)'의 최신 모델이자 미스트랄의 첫 물리 기반 파",
+      "keywords": [
+        "LLM"
+      ],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "35c7206b9343",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "앤트로픽 \"삶의 만족도, AI 사용량 아닌 사용 목적과 관련\"",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218111",
+      "date": "2026-12-04",
+      "summary": "AI를 얼마나 많이 사용하는지보다는 어떤 목적을 가지고 사용하는지가 삶의 만족도와 관련이 있다는 연구 결과가 나왔다. 특히 18~24세 이용자는 6개월 사이 자신의 능력에 대한 자신감이 다른 연령대에 비해 크게 떨어진 것으로 나타났다.앤트로픽은 2일(현지시간) 클로드 이용자 2192명을 대상으로 실시한 'AI 사용과 삶의 질(Wellbeing and AI use)' 연구 결과를 공개했다. 연구진은 2026년 3월 설문과 인터뷰에 참여한 2192명 가운데 2026년 9월 624명을 대상으로 추적 조사를 진행했다.연구진은 삶의 만족도(",
+      "keywords": [
+        "Claude"
+      ],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "36fc4f59d669",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "블랙프라이데이 AI 쇼핑 이용 급증...에이전트 결제는 0.5% 미만",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218125",
+      "date": "2026-12-04",
+      "summary": "블랙프라이데이 기간 AI를 활용한 상품 검색이 크게 늘었지만, AI 에이전트가 직접 결제한 거래의 비중은 1%에도 미치지 못한 것으로 나타났다. 빅테크가 차세대 수익원으로 주목하는 '에이전틱 커머스'가 아직 초기 단계에 머물러 있다는 것을 보여준다.CNBC는 3일(현지시간) 결제·유통업계의 집계 자료를 통해 소비자들이 AI를 활용한 상품 검색과 가격 비교에는 적극적이지만, 구매까지 맡기는 데는 소극적인 것으로 나타났다고 전했다.세일즈포스는 앞서 올해 사이버위크 전체 지출 3570억달러 중 758억달러에 AI가 영향을 미칠 것으로 전",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "34d46ee9fbd2",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "파도 에너지로 AI 데이터센터 가동...태평양서 실증 추진",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218122",
+      "date": "2026-12-04",
+      "summary": "파도의 움직임으로 전기를 생산해 바다에서 직접 AI 연산을 수행하는 프로젝트가 실증을 앞두고 있다. AI 데이터센터의 전력 확보와 부지 부족 문제를 해결하기 위한 새로운 방식으로, 내년 상용화를 목표로 하고 있다.월스트리트저널(WSJ)은 3일(현지시간) 미국 스타트업 판탈라사(Panthalassa)가 해상 발전·컴퓨팅 설비인 '오션 3(Ocean 3)'의 실증을 앞두고 최종 점검을 진행 중이라고 보도했다.길이 약 52m, 폭 7.6m의 강철 구조물로, 워싱턴주 에버렛에서 점검을 마친 뒤 태평양 외해로 이동할 예정이다.장치가 파도를",
+      "keywords": [],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "58f539878b60",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "오픈AI, 연환산 매출 500억달러서 두달째 정체...전망치 20% 하회",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218123",
+      "date": "2026-12-04",
+      "summary": "오픈AI의 연환산 매출이 두달째 사실상 제자리걸음을 하며 내부 전망치를 크게 밑돈 것으로 알려졌다. 최신 모델인 'GPT-6.2'의 시장 반응이 기대에 미치지 못한 데다 최근 투자 유치 목표까지 축소, 내년 기업공개(IPO)를 앞두고 재무 부담이 커지고 있다.월스트리트저널(WSJ)은 3일(현지시간) 소식통을 인용, 오픈AI의 11월 말 기준 연환산 매출이 500억달러(약 66조원)로 두달 전과 거의 같은 수준이라고 보도했다. 이는 4분기 내부 전망치를 20% 가까이 밑도는 수치다.사라 프라이어 오픈AI 최고재무책임자(CFO)는 지난",
+      "keywords": [
+        "GPT"
+      ],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "75834f980bfd",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "중국, 인간과 로봇의 정서적 관계까지 규제 추진",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218119",
+      "date": "2026-12-04",
+      "summary": "중국이 휴머노이드 로봇에 대한 과도한 애착과 정서적 의존을 막기 위해 윤리 설계 기준을 마련한다. AI 챗봇에 이어 실제 신체를 가진 로봇까지 정서적 의존 방지 규제의 대상에 포함하겠다는 것이다.중국 공업정보화부는 2일(현지시간) '휴머노이드 로봇 윤리 설계 요건'을 포함한 9건의 강제성 국가표준 제정·개정 계획을 공개하고 의견 수렴에 들어갔다.이에 따르면 로봇은 사용자에게 자신이 인간이 아닌 로봇이라는 사실을 지속적으로 알려야 하며, 친밀한 신체 접촉에 앞서 사용자의 명시적인 동의를 얻어야 한다.특히 사용자가 로봇에 정서적으로 지",
+      "keywords": [
+        "Chatbot"
+      ],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "69ec3baef17c",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "'데빈' 개발사 코그니션, 기업가치 102조...3개월 만에 63% 상승",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218107",
+      "date": "2026-12-04",
+      "summary": "AI 코딩 에이전트 '데빈(Devin)' 개발사 코그니션의 기업가치가 3개월 만에 63% 상승하며 780억달러(약 103조원)에 달했다. 같은 기간 연환산 매출도 50% 이상 증가하는 등 빠른 성장세를 보이고 있다.코그니션은 3일(현지시간) 공식 블로그를 통해 780억달러의 기업가치로 30억달러(약 4조원) 이상의 신규 투자를 유치했다고 발표했다.지난 9월 480억달러의 기업가치로 20억달러를 조달한 지 약 3개월 만이다. 지난 5월 260억달러와 비교하면 기업가치가 반년 만에 세 배로 뛰었다.이번 투자는 파운더스 펀드, 제너럴 캐",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "7dd43aeb2240",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "테슬라 이사회 \"스페이스X와 합병 협상 진전...아직 합의 못 해\"",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218108",
+      "date": "2026-12-04",
+      "summary": "테슬라 이사회가 스페이스X와의 합병 협상에 진전이 있다고 공식적으로 밝혔다. 그러나 아직 최종 합의에 도달하지 못했으며, 합병 성사 여부도 장담할 수 없다고 설명했다.로빈 덴홀름 테슬라 이사회 의장은 3일(현지시간) 미국 텍사스주 오스틴에서 열린 연례 주주총회에서 \"여러 복잡한 문제를 해결하기 위해 스페이스X 측 및 자문단과 계속 협력하고 있다\"며 \"진전은 있지만 아직 합의에 도달하지 않았고, 합의가 이뤄질 것이라고 보장할 수도 없다\"고 말했다.양사는 앞서 합병 가능성을 검토하기 위해 각각 특별위원회를 구성했으며, 덴홀름 의장이 이",
+      "keywords": [],
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "4aa724ac0b3b",
+      "source": "toss",
+      "source_name": "토스",
+      "icon": "💙",
+      "title": "그냥 넘기던 약관, 제대로 이해하게 만들 수 있을까?",
+      "link": "https://toss.tech/article/terms",
+      "date": "2026-12-04",
+      "summary": "누르는 횟수는 두 배로 늘었는데, 전환율은 4.6%p 올랐어요.",
+      "keywords": [],
+      "first_seen": "2026-12-05"
     },
     {
       "id": "76e8e51788c3",
@@ -129386,11 +130042,6 @@
   ],
   "daily_stats": [
     {
-      "date": "2026-09-05",
-      "added": 52,
-      "total": 5189
-    },
-    {
       "date": "2026-09-06",
       "added": 29,
       "total": 5218
@@ -129834,6 +130485,11 @@
       "date": "2026-12-04",
       "added": 84,
       "total": 9700
+    },
+    {
+      "date": "2026-12-05",
+      "added": 51,
+      "total": 9751
     }
   ],
   "sources": {},
@@ -129981,34 +130637,44 @@
     {
       "week": "2026-W49",
       "keywords": {
-        "AI Agent": 38,
+        "AI Agent": 46,
         "Automation": 18,
-        "Security": 16,
-        "GPT": 8,
-        "Coding": 8,
+        "Security": 18,
+        "GPT": 12,
+        "Coding": 9,
+        "Claude": 9,
+        "LLM": 8,
         "AI Safety": 7,
-        "Claude": 7,
-        "LLM": 7,
+        "SDK/API": 7,
+        "Gemini": 6,
         "Open Source": 6,
-        "SDK/API": 6,
-        "Enterprise AI": 5,
-        "Gemini": 5,
-        "Chatbot": 4,
-        "Developer Tools": 4,
-        "Generative AI": 4
+        "Enterprise AI": 6,
+        "Chatbot": 5,
+        "Generative AI": 4,
+        "Developer Tools": 4
       }
     }
   ],
   "source_stats": {
+    "aitimes": {
+      "total": 4794,
+      "recent_7d": 120,
+      "recent_30d": 120
+    },
     "openai": {
-      "total": 435,
-      "recent_7d": 14,
-      "recent_30d": 14
+      "total": 437,
+      "recent_7d": 16,
+      "recent_30d": 16
+    },
+    "google_ai": {
+      "total": 95,
+      "recent_7d": 5,
+      "recent_30d": 5
     },
     "huggingface": {
-      "total": 239,
-      "recent_7d": 12,
-      "recent_30d": 12
+      "total": 241,
+      "recent_7d": 14,
+      "recent_30d": 14
     },
     "nvidia_ai": {
       "total": 246,
@@ -130016,14 +130682,14 @@
       "recent_30d": 19
     },
     "techcrunch": {
-      "total": 2787,
-      "recent_7d": 60,
-      "recent_30d": 60
+      "total": 2801,
+      "recent_7d": 74,
+      "recent_30d": 74
     },
-    "aitimes": {
-      "total": 4764,
-      "recent_7d": 90,
-      "recent_30d": 90
+    "meta_eng": {
+      "total": 54,
+      "recent_7d": 2,
+      "recent_30d": 2
     },
     "deepmind": {
       "total": 93,
@@ -130035,23 +130701,13 @@
       "recent_7d": 0,
       "recent_30d": 0
     },
-    "google_ai": {
-      "total": 95,
-      "recent_7d": 5,
-      "recent_30d": 5
-    },
     "aws_ml": {
-      "total": 645,
-      "recent_7d": 1,
-      "recent_30d": 1
+      "total": 646,
+      "recent_7d": 2,
+      "recent_30d": 2
     },
     "toss": {
-      "total": 84,
-      "recent_7d": 0,
-      "recent_30d": 0
-    },
-    "meta_eng": {
-      "total": 53,
+      "total": 85,
       "recent_7d": 1,
       "recent_30d": 1
     },
@@ -130071,6 +130727,6 @@
       "recent_30d": 13
     }
   },
-  "last_updated": "2026-12-04",
-  "total_articles": 9700
+  "last_updated": "2026-12-05",
+  "total_articles": 9751
 }
