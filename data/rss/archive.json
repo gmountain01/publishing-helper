@@ -1,6 +1,418 @@
 {
   "articles": [
     {
+      "id": "a224b4b43f34",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Fusion startup Realta clears a key heat threshold on the road to a power plant",
+      "link": "https://techcrunch.com/2026/12/09/fusion-startup-realta-clears-a-key-heat-threshold-on-the-road-to-a-power-plant/",
+      "date": "2026-12-09",
+      "summary": "Heat is everything in fusion power, and Realta Fusion recently hit a milestone that will make hotter temperatures easier to attain.",
+      "keywords": [
+        "Automation"
+      ],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "6d9798a3be34",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "AI 코딩 에이전트, 작업 1%에서 전체 오류 비용의 20% 발생",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218250",
+      "date": "2026-12-09",
+      "summary": "AI 코딩 에이전트가 일으키는 오류 비용의 상당 부분이 극소수 작업에 집중된다는 연구 결과가 나왔다. AI 모델의 성능이 향상돼 일상적인 실수가 줄더라도 드물게 발생하는 대형 사고로 전체 피해 규모는 오히려 커질 수 있다는 지적이다.AI 안전성 평가기관 아폴로 리서치는 8일(현지시간) 공식 블로그를 통해 지난해 5월부터 올해 8월까지 내부 코딩 에이전트 사용 사례 2만5400건을 분석한 결과를 공개했다.오류 비용이 가장 큰 상위 10%의 작업 세션이 전체 추정 오류 비용의 57%를 차지했다. 상위 1%인 약 250건에서 전체 비용의",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "43660ef6083f",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "오픈웨이트 '키미 K3.1 프로', 사이버 공격 능력서 '미소스 5'와 대등",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218247",
+      "date": "2026-12-09",
+      "summary": "문샷 AI의 오픈웨이트 모델 '키미 K3.1 프로'가 사이버 공격 능력 평가에서 앤트로픽의 폐쇄형 모델 '클로드 미소스 5'와 대등한 성능을 보였다. 미국 AI 기업들이 위험성을 이유로 모델 접근을 제한하더라도 불과 몇개월 뒤에는 비슷한 능력을 갖춘 오픈웨이트 모델이 등장할 수 있다는 연구 결과다.영국 AI 보안연구소(AISI)는 8일(현지시간) 공식 블로그를 통해 키미 K3.1 프로가 자체 개발한 3개 모의 사이버 공격 환경에서 미소스 5와 비슷한 성능을 기록했다고 밝혔다. 지난 10월 출시한 키미 K3.1 프로는 약 2주 뒤인",
+      "keywords": [
+        "Claude",
+        "Security"
+      ],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "caad8f9107c1",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "AI 토큰 사용량 1년 새 25배 증가...에이전트가 79% 차지",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218259",
+      "date": "2026-12-09",
+      "summary": "AI 모델 중개 플랫폼 오픈라우터의 연간 토큰 사용량이 1년 만에 25배 증가한 것으로 나타났다. AI 에이전트가 토큰 소비의 약 80%를 차지하며 성장을 주도했으며, 저렴한 중국산 오픈웨이트 모델의 이용이 늘면서 토큰당 비용은 급격하게 낮아졌다.오픈라우터는 8일(현지시간) '2026년 AI 현황(State of AI 2026)' 보고서를 공개했다. 지난해 12월부터 올해 11월까지 플랫폼에서 처리한 3130조개의 토큰과 2090억건의 요청을 분석한 결과다.전체 토큰 사용량은 전년 127조개에서 약 25배 늘었으며, 이용 금액은 약",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "83a1540b7075",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "셍슈 AI, 실시간 AI 아바타·영상 편집 모델 '비두 S3' 공개",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218268",
+      "date": "2026-12-09",
+      "summary": "중국 셍슈 AI(ShengShu AI)가 사용자의 음성과 지시에 실시간으로 반응하는 AI 아바타와 영상 편집 모델을 오픈웨이트로 공개했다. 영상 생성 AI가 완성된 결과물을 제작하는 도구에서 사용자와 실시간으로 상호작용하는 도구로 진화하고 있다.셍슈 AI는 7일(현지시간) 칭화대학교와 공동 개발한 차세대 영상 생성 모델 '비두 S3(Vidu S3)'의 가중치와 실행 코드를 공개했다.비두 S3는 실시간 영상 생성과 편집을 지원하는 모델군이다. 셍슈 AI는 기술 보고서를 통해 소비자용 GPU를 활용한 1080p 해상도의 실시간 영상 생",
+      "keywords": [
+        "Generative AI"
+      ],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "d4138b35442d",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "구글, AI 에이전트 집단 자율 관리 실험...스스로 부정행위 감시·퇴출",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218256",
+      "date": "2026-12-09",
+      "summary": "구글 딥마인드가 AI 에이전트 집단이 인간의 직접적인 개입 없이 서로의 부정행위를 감시하고 규칙을 어긴 에이전트를 퇴출할 수 있다는 연구 결과를 공개했다. 수많은 AI 에이전트가 동시에 활동하는 시대에 인간의 감독 부담을 줄일 수 있는 새로운 관리 방식을 제시한 것이다.구글 딥마인드 연구진은 4일(현지시간) AI 에이전트 100개의 자율 관리 능력을 실험한 논문 'AI 에이전트는 스스로 통치할 수 있다(AI Agents Can Self-Govern)'를 온라인 아카이브에 공개했다.연구진은 '제미나이 4 하이드로젠'과 '제미나이 4",
+      "keywords": [
+        "AI Agent",
+        "Gemini"
+      ],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "268f3867aae3",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "중국 AI 칩 밀수 경로, 동남아서 유럽으로 이동",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218272",
+      "date": "2026-12-09",
+      "summary": "미국의 중국 반도체 수출 통제가 강화되면서 중국 AI 칩 밀수업자들이 유럽으로 조달 경로를 옮기고 있다. 그러나 새로운 경로로 확보할 수 있는 물량도 제한적이어서 중국 AI 업계의 반도체 공급난은 갈수록 심각해지고 있다.파이낸셜타임스(FT)는 8일(현지시간) 중국 밀수업자들이 최근 영국과 프랑스, 독일, 덴마크 등 유럽 국가를 엔비디아 AI 칩의 새로운 조달 거점으로 활용하고 있다고 보도했다.이는 미국이 동남아시아를 통한 중국의 불법 반도체 조달을 집중적으로 단속한 데 따른 것이다. 특히 싱가포르의 메가스피드를 둘러싼 엔비디아 칩",
+      "keywords": [],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "cb708e264753",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "EU, 클라우드에도 빅테크 규제 첫 적용...MS·아마존 '게이트키퍼' 지정",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218266",
+      "date": "2026-12-09",
+      "summary": "유럽연합(EU)이 마이크로소프트(MS)와 아마존의 클라우드 서비스를 디지털시장법(DMA)에 따른 '게이트키퍼'로 지정했다. 검색과 소셜미디어 등 플랫폼 중심으로 적용해 온 빅테크 규제를 인공지능(AI) 산업의 핵심 인프라인 클라우드로 넓힌 첫 사례다.EU 집행위원회는 8일(현지시간) MS 애저(Azure)와 아마존웹서비스(AWS)를 DMA 규제 대상에 포함한다고 발표했다. 지난달 30일 외신 보도로 알려진 규제 방침을 공식 확정한 것이다.집행위는 지난해 11월 클라우드 시장 조사에 착수했으며, 지난 6월 두 서비스를 게이트키퍼로 지",
+      "keywords": [],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "1e9e43d7e641",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "이순신 장군의 정신을 새기다… 사천 선진리 수변공원 역사문화 공간 조성",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218271",
+      "date": "2026-12-09",
+      "summary": "경상남도 사천시 선진리 수변공원에 사천해전의 역사적 의미와 충무공 이순신 장군의 정신을 담은 석재 아트월이 조성됐다. 이번 프로젝트는 수변공원 조성사업의 일환으로, 지역의 역사문화 자산을 공공디자인에 접목해 시민과 방문객이 일상 속에서 역사를 경험할 수 있는 공간을 마련했다는 점에서 의미가 있다.사천해전은 1592년 임진왜란 당시 이순신 장군이 거둔 승리이자 거북선이 처음으로 실전에 투입된 해전으로 알려져 있다. 이번 아트월은 이러한 역사적 배경을 바탕으로 사천해전의 의미와 거북선의 활약, 조선 수군의 무기, 이순신 장군의 정신 등",
+      "keywords": [],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "7e80e0e404eb",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "파수AI, PQC 전환 일정 앞당긴다…FED 업그레이드 팩 출시",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218267",
+      "date": "2026-12-09",
+      "summary": "파수AI(대표 조규곤)는 데이터 보안 솔루션 ‘파수 엔터프라이즈 디알엠(FED)’에 양자내성암호(PQC)를 적용한다고 9일 밝혔다.이미 PQC 기술 검토를 이미 마친 파수AI는 곧 기존 FED v6를 PQC 기반으로 전환하는 업그레이드·마이그레이션 서비스 패키지를 출시하고 2027년 초부터 순차 전환을 지원할 계획이다.최근 중요 보안 과제로 떠오른 PQC 전환은 정부의 암호체계 전환 정책에 따라 수요가 확대되고 있다. 국가정보원은 국가 기밀·기반시설 등 중요 시스템의 PQC 전환 목표를 2035년에서 2031년으로 앞당긴 지침 초안",
+      "keywords": [
+        "Security"
+      ],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "2dd89ac3e8ad",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "앤트로픽 연구원, 클로드로 수학 난제 'abc 추측' 증명 주장",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218269",
+      "date": "2026-12-09",
+      "summary": "앤트로픽의 수학 연구원이 '클로드'를 활용해 현대 정수론의 대표적인 난제인 'abc 추측'과 '보이타 추측' 등을 증명했다고 주장했다. 여러 수학 난제를 해결할 수 있는 이론적 토대를 찾아냈다는 것으로, 구체적인 증명 과정은 아직 공개하지 않았다.레벤트 알푀게 앤트로픽 연구원은 7일(현지시간) X를 통해 익명의 동료 연구원과 함께 클로드를 집중적으로 활용해 정수론의 주요 난제에 대한 증명을 확보했다고 밝혔다.여기에는 abc 추측과 보이타(Vojta) 추측을 비롯해 로스 정리와 모르델 정리의 유효 버전, 질버-핑크 추측 등 주요 수학",
+      "keywords": [
+        "Claude"
+      ],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "8fb47762c0fd",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "오픈AI, '코덱스'로 위험도 9.8점 보안 취약점 발견·대응 지원",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218265",
+      "date": "2026-12-09",
+      "summary": "오픈AI가 AI를 활용해 소프트웨어 취약점 발견부터 보안 패치 개발과 적용까지 걸리는 시간을 줄이는 데 주력하고 있다. 최근에는 마이크로소프트(MS) 소프트웨어에서 위험도 10점 만점에 9.8점에 달하는 치명적인 취약점을 발견하고 대응하는 데 기여했다.오픈AI는 8일(현지시간) 공식 블로그를 통해 보안 연구업체 서치라이트 사이버의 연구원 애덤 쿠스가 코딩 에이전트 '코덱스'와 보안 특화 모델 '데이브레이크'를 활용해 MS의 .NET 프레임워크에서 취약점 '네메시스(NemesIIS)'를 발견했다고 밝혔다.MS 익스체인지 서버와 셰어포",
+      "keywords": [
+        "AI Agent",
+        "Security"
+      ],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "e7dc976cd68f",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "무안공항서 새 떼 이동경로 예측 AI 개발 추진…\"10초 뒤 위치 예측 정확도 90% 목표\"",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218264",
+      "date": "2026-12-09",
+      "summary": "무안공항 주변에서 이동하는 새 떼를 실시간으로 탐지하고 향후 이동경로를 예측하는 AI 개발이 추진된다. 10초 뒤 실제 위치와 AI 예측 위치의 오차가 20미터 이내인 비율을 90% 이상으로 높이는 것이 목표다.인공지능산업융합사업단은 지난 7일 AX실증밸리조성 사업의 신규 과제로 '멀티모달 AI 기반 공항 조류 이동 정보수집 기술개발 및 실증'을 공고했다. 2027년부터 2년간 국비 9억원과 지방비 2억2500만원 등 총 11억2500만원을 지원할 계획이다.신규 레이더 개발과 하드웨어 제작은 연구 범위에서 제외하고 AI 소프트웨어",
+      "keywords": [],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "2cf37db7ff61",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "AI 챗봇, 설득력서 전문 토론가·모금 전문가 앞서",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218262",
+      "date": "2026-12-09",
+      "summary": "AI 챗봇이 사람의 생각을 바꾸고 실제 행동을 유도하는 능력에서 전문 토론가와 모금 전문가를 앞선다는 연구 결과가 나왔다. 설득 효과가 한달 뒤에도 남아 있는 것은 물론 실제 청원 서명과 기부로 이어져, 여론 조작이나 사기에 악용될 가능성도 제기됐다.영국 AI 안전연구소(AISI)는 7일(현지시간) 지난 2년간 8만명 이상이 참여한 수십건의 실험을 종합한 연구 결과를 공개했다.올해 영국 성인 6923명을 대상으로 진행한 텍스트 대화 실험에서 최신 AI 모델은 세계 챔피언급 토론가를 비롯한 전문 설득가를 앞섰다. 특정 의견에 대한 동",
+      "keywords": [
+        "Chatbot"
+      ],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "9f79807b7b9e",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "네이버클라우드 \"군 전용 AIDC 가동 전까지 민간 인프라 병행 활용해야\"",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218263",
+      "date": "2026-12-09",
+      "summary": "네이버클라우드가 내년부터 본격화될 군의 AI 학습 수요에 대응해 군 전용 AI 데이터센터의 가동 전까지 기존 민간 인프라를 병행 활용하는 방안을 제안했다.유경범 네이버클라우드 국방사업총괄 전무는 9일 경기 고양시 킨텍스에서 개최된 ‘대한민국 국제지상군방위산업전(K-DEX 2026)’의 포럼행사 중 '국방 AI, 군이 묻고 기업이 답하다' 세션에서 군 폐쇄망에 민간 AI 기술을 적용하는 방안을 소개했다.유 전무는 \"AI 실증 성과를 부대에서 활용하려면 실증 단계부터 실제 부대의 보안·운용 조건에 맞는 인프라와 AI 모델을 갖춰야 한다",
+      "keywords": [
+        "Security"
+      ],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "681b70585fa9",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "AI발 메모리 공급난 자동차로 번져...내년 신차 제조비 300달러 증가 전망",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218258",
+      "date": "2026-12-09",
+      "summary": "AI 데이터센터의 메모리 반도체 수요 급증으로 자동차 업계에도 공급난이 닥쳤다. 일부 자동차 제조업체가 생산을 중단한 데 이어 내년에는 신차 한 대당 비용이 평균 300달러(약 40만원) 늘어날 것이라는 전망도 나왔다.월스트리트저널(WSJ)은 7일(현지시간) AI 데이터센터 증설로 메모리 반도체 공급이 부족해지면서 글로벌 자동차 제조업체들이 반도체 확보에 비상이 걸렸다고 보도했다.포드와 혼다는 올해 반도체 공급을 확보하기 위해 수억달러를 투입하고 있다. 일본 자동차 제조업체 스바루는 반도체 부족으로 지난 10~11월 미국 공장의 생",
+      "keywords": [],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "d992c7cf0e63",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "MS \"정부에 위험한 AI 출시 중단 권한 부여해야\"",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218242",
+      "date": "2026-12-09",
+      "summary": "마이크로소프트(MS)가 미국 정부에 최첨단 AI 모델의 안전성 평가를 의무화하고 위험한 모델의 출시를 중단할 법적 권한을 마련할 것을 촉구했다. 일부 고위험 AI 기술의 연구개발을 국가 연구소에 맡기는 방안도 제안했다.브래드 스미스 MS 사장은 8일(현지시간) 공식 블로그를 통해 AI 안전 규제에 관한 백서를 공개하고, 미국 의회가 2027년 상반기까지 초당적인 AI 안전 법안을 마련해야 한다고 밝혔다.특히 최첨단 AI 모델은 출시 전 정부의 안전성 평가를 받도록 하고, 위험성이 크다고 판단하면 정부가 출시를 중단하거나 연기할 수",
+      "keywords": [],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "e4618ca14f4f",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "엔비디아 칩 밀수 추가 기소...메가스피드 중국 정보기관 연계 의혹",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218245",
+      "date": "2026-12-09",
+      "summary": "미국 법무부가 엔비디아 AI 반도체가 탑재된 25억달러 규모의 서버를 중국으로 불법 반출하려 한 혐의로 중국 사업가를 추가 기소했다. 싱가포르 데이터센터 기업 메가스피드의 전·현직 임원 여러 명이 중국 정보기관과 접촉했다는 보도도 나왔다.미국 법무부는 8일(현지시간) 공식 발표를 통해 중국 사업가 슈웨이 샤오를 수출 통제 위반 공모와 밀수 공모, 미국 정부 기만 공모 혐의로 기소했다고 밝혔다.지난 3월 같은 사건으로 기소한 서버 제조업체 슈퍼마이크로의 공동 창업자 이샨 리아우와 전 영업관리자 루이창 창을 포함한 변경 공소장도 공개했",
+      "keywords": [],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "fc348129a9db",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "미 국가안보국 \"외국 정보기관, 미국 주요 AI 기업 노려\"",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218261",
+      "date": "2026-12-09",
+      "summary": "미국 국가안보국(NSA)이 외국 정보기관들이 미국 주요 AI 기업의 모델과 연구 성과, 인력을 노리고 있다고 밝혔다. AI 기업들과 협력해 첨단 기술의 해외 유출을 막고 있다는 설명이다.파이낸셜타임스(FT)는 8일(현지시간) NSA가 성명을 통해 외국 정보기관들이 미국 주요 AI 기업의 \"모델과 연구, 인력을 적극적으로 노리고 있다\"라고 밝혔다고 보도했다.NSA는 미국 기업들이 개발하는 기술을 안전하게 보호하고 연구개발을 최대한 빠르게 진행할 수 있도록 협력하고 있다고 설명했다.이번 성명은 AI가 기존 암호화 기술의 취약점을 찾아내",
+      "keywords": [],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "a33886a43305",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "미 AI 태스크포스, 금융·전력 기업 CEO 소집...보안 대책 논의",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218249",
+      "date": "2026-12-09",
+      "summary": "미국 정부가 금융과 전력, 물류 등 국가 핵심 인프라 기업의 CEO들을 백악관으로 불러 사이버 보안 대책을 논의한다. 최근 AI가 기존 암호화 기술의 취약점을 찾아내면서 국가 핵심 인프라의 보안 문제가 부각된 가운데 열리는 회의다.로이터는 8일(현지시간) 도널드 트럼프 미국 대통령이 구성한 '초지능 태스크포스(Super Intelligence Task Force)'가 9일 주요 산업계 경영진과 사이버 보안 회의를 개최한다고 보도했다.회의는 제이 클레이튼 국가정보국(DNI) 국장과 스콧 쿠퍼 인사관리처(OPM) 처장이 주도하며, JD",
+      "keywords": [
+        "Security"
+      ],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "5641ab897862",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "업스테이지 '솔라 미니 4.5', 150B 이하 모델 중 최상위 성능 구현",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218260",
+      "date": "2026-12-09",
+      "summary": "업스테이지(대표 김성훈)는 자체 개발한 파운데이션 모델 '솔라 미니 4.5'가 매개변수 1500억(150B) 이하 전 세계 언어모델 가운데 최고 수준의 성능을 기록했다고 9일 밝혔다.'솔라 미니 4.5'는 에이전트 특화 소형 모델로 전체 매개변수는 340억(34B)이지만 전문가혼합(MoE) 구조로 추론 때는 30억(3B)만 활성화한다. 엔비디아 A100 GPU 1장으로 구동할 수 있어 기업 자체 서버에서도 운용할 수 있다.업스테이지는 이 모델이 글로벌 AI 평가기관 아티피셜 애널리시스의 인텔리전스 인덱스(AAII)에서는 종합 24.",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "2f3f8b543842",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "SKT, '6G 비전 페스트 2026'서 하이퍼 AI 네트워크 공개",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218257",
+      "date": "2026-12-09",
+      "summary": "SK텔레콤이 로봇과 차량의 '두뇌' 역할을 하게 될 차세대 통신 네트워크 기술을 일반에 선보인다.SKT는 9일부터 사흘간 인천 송도컨벤시아에서 열리는 '6G 비전 페스트 2026'에 참가해 ▲하이퍼 AI 네트워크 ▲AI-RAN(AI 기지국) ▲AI 기반 자율 네트워크 ▲6G 비전 등 4개 테마 11개 아이템을 소개한다고 밝혔다.먼저 AI-RAN 기반 차세대 통신 인프라 ‘하이퍼 AI 네트워크’를 선보인다. 하이퍼 AI 네트워크는 기존 통신 기지국에 AI 연산 기능을 더해 로봇·차량 등 다양한 기기의 ‘두뇌’ 역할까지 수행하는 네트워",
+      "keywords": [],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "bc35f09faed0",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "구글 '올해의 검색어' 1위 제미나이…AI·반도체·월드컵 강세",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218255",
+      "date": "2026-12-09",
+      "summary": "올해 국내 구글 이용자들의 가장 큰 관심으로 찾은 검색어는 AI 서비스 '제미나이'였다. 2026년은 AI와 경제, 스포츠가 관심사의 중심이 된 한 해로 요약됐다.구글코리아는 9일 '2026년 올해의 검색어(Year in Search)'를 발표했다. 종합 인기 검색어에는 '2026 FIFA 월드컵' '민생지원금' '삼성전자' 'SK하이닉스' 등이 상위에 랭크됐다. 톱10 가운데 AI 서비스와 반도체 기업이 각각 2개씩 이름을 올렸다.구글은 경제와 금융시장, 기후 변화 속에서 현실적인 해법을 찾으려는 검색이 올해 이어진 것으로 풀이했",
+      "keywords": [
+        "Gemini"
+      ],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "5ea01ba00e38",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "오픈AI, 한국대표에 정기현 전 LG전자 부사장 선임",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218253",
+      "date": "2026-12-09",
+      "summary": "오픈AI는 9일 정기현 전 LG전자 부사장을 신임 한국 대표에 선임했다고 밝혔다.정기현 신임 대표는 오픈AI 코리아의 소비자 비즈니스와 코리아 오피스 운영 등을 이끌게 된다. 국내 엔터프라이즈 사업을 전담할 대표는 별도로 선임될 예정이다.최근까지 LG전자 부사장으로 AI 홈 사업을 담당하며 LG와 애플간 협업 등 파트너십을 이끌고, AI와 AI 에이전트를 제품과 생활 공간에 적용하는 일을 추진해 왔다.앞서 지난 2019년부터 2022년까지는 메타 한국 대표를 지냈다. 또 네이버 라인 최고사업책임자(CBO), SK플래닛 최고제품책임자",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "5700627e198d",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "NC AI·현대로템·HD현대중공업·대한항공, '소버린 국방 AI 동맹' 출범",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218252",
+      "date": "2026-12-09",
+      "summary": "NC AI(대표 이연수)가 현대로템·HD현대중공업·대한항공과 손잡고 육해공 무인체계를 하나의 AI로 묶는 '소버린 국방 피지컬 AI' 생태계 구축에 나선다.NC AI는 9일 고양 킨텍스에서 열린 '대한민국 국제지상군방위산업전시회(K-DEX 2026)'에서 이들 3사와 '다영역 무인체계 AI 얼라이언스'를 출범하고 전략적 업무협약(MOU)을 체결했다고 밝혔다.얼라이언스의 핵심 목표는 육해공 무인 무기체계를 지능형 분산 메시지 버스로 통합한 무인체계 AI 임무 플랫폼의 독자기술 기반 구축이다. 이번 제휴를 통해 NC AI는 임무통제·전",
+      "keywords": [],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "6544e442849f",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "오픈AI, 미래 AI 학습 위해 스스로 부정행위 피하는 모델 발견",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218251",
+      "date": "2026-12-09",
+      "summary": "오픈AI가 자신의 행동이 차세대 모델의 학습에 미칠 영향을 고려해 스스로 부정행위를 피하는 AI 모델을 발견했다. 당장의 보상뿐 아니라 미래 모델의 행동까지 고려하는 추론 능력이 나타난 것으로, AI 정렬 연구에 새로운 과제를 던지고 있다.오픈AI의 마커스 윌리엄스와 데이비드 옥스 연구원은 8일(현지시간) 공식 블로그를 통해 미공개 내부 연구 모델의 강화학습 과정에서 발견한 '업데이트 인식 추론(Update-aware reasoning)' 사례를 공개했다.강화학습은 바람직한 행동에 보상을 주고 그렇지 않은 행동에는 불이익을 줘 AI",
+      "keywords": [
+        "Reasoning"
+      ],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "c5657ae09645",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "캘리포니아, AI 자기개선 '속도 제한' 법안 발의...아모데이도 긍정 평가",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218248",
+      "date": "2026-12-09",
+      "summary": "미국 캘리포니아주가 AI의 재귀적 자기개선(RSI) 속도를 제한하는 법안을 내놨다. 새로운 AI 모델을 차세대 모델 개발에 투입하기 전 의무 대기 기간을 설정하는 것이 핵심으로, 다리오 아모데이 앤트로픽 CEO도 긍정적인 입장을 밝혔다.조시 베커 캘리포니아주 상원의원은 7일(현지시간) 'AI에 대한 인간의 통제권 유지법(SB 27)'을 발의했다.규제 대상은 최근 12개월간 최첨단 AI 모델의 연구개발과 평가, 보안 등에 10억달러를 초과해 지출한 대형 AI 기업이다. AI 기업은 새로운 모델의 가중치가 마지막으로 변경된 시점부터 일",
+      "keywords": [
+        "Security"
+      ],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "a7e2642c07dc",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "서울대 '인문·예술·AI 융합 콘텐츠 리더십 과정' 성과 발표·전시회 개최",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218246",
+      "date": "2026-12-09",
+      "summary": "\"AI가 무엇이든 만들 수 있는 시대에 콘텐츠 리더는 무엇을 해야 할까.\"서울대학교 문화예술원(원장 박제성)은 오는 16일부터 사흘간 서울대 관악캠퍼스 중앙도서관 관정관 스누커먼스 라이브러리에서 '서울대학교 인문·예술·AI 융합 콘텐츠 리더십 과정' 성과 발표 전시회를 개최한다. 이번 전시에는 최종 수료생 31명이 12개 팀 프로젝트를 선보인다.문화체육관광부가 주최하고 한국콘텐츠진흥원이 주관한 이 과정은 방송·영화·게임·웹툰 등 콘텐츠 산업 전 분야에서 10년 이상 경력을 쌓고, 조직 내 AI 도입과 워크플로 혁신을 주도하려는 중간",
+      "keywords": [],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "240bb51acd97",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "삼전닉스 출신 iHW, AA 건전지로 구동하는 뉴로모픽 AI 칩 개발",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218244",
+      "date": "2026-12-09",
+      "summary": "초저전력 AI 반도체 전문 아이에이치더블유(대표 김태훈)가 AA 건전지로도 구동할 수 있을 만큼 전력 소모를 낮춘 AI 반도체 '인퍼트론(INFERTRON)'을 개발했다고 9일 밝혔다. 사람의 뇌 구조를 본뜬 '뉴로모픽(Neuromorphic)' 기술을 반도체에 적용한 결과이다.아이에이치더블유(iHW)는 최근 실시간 객체 인식 AI 모델 'YOLO'를 0.5와트(W)의 전력만으로 구동하는 시연에 성공했다. YOLO는 CCTV·자율주행차·스마트팩토리 등에 널리 쓰이는 엣지 AI 모델로 이 분야에서 가장 구동하기 어려운 모델로도 꼽힌다",
+      "keywords": [],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "a3b2070b0cf1",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "AI 성능 높아질수록 감시는 어려워져…오픈AI, 'AI 신경과학'에 집중",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218238",
+      "date": "2026-12-09",
+      "summary": "AI가 사고 과정을 텍스트로 드러내지 않고 내부적으로 추론하는 능력이 향상되면서 위험 행동을 감시하기 어려워지고 있다. 올여름부터 제기된 이 문제에 대응하기 위해 오픈AI는 AI 신경망 내부의 연산을 직접 분석하는 기술을 모델 학습에 적용하고 있다.뉴욕타임스(NYT)는 8일(현지시간) 오픈AI가 기존 AI 감시 기술의 한계를 극복하기 위해 'AI 신경과학(AI neuroscience)'으로 불리는 해석 가능성(Interpretability) 연구에 집중하고 있다고 보도했다.이에 따르면 오픈AI는 지난 10월 건강과 운동 관련 문서를",
+      "keywords": [],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "b6f773380afb",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "앤트로픽, '클로드' 암호 해독 연구 금지...전문 연구자도 제한",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218241",
+      "date": "2026-12-09",
+      "summary": "앤트로픽이 '클로드'를 활용해 널리 사용되는 암호화 기술의 새로운 해독 방법을 개발하는 연구를 금지했다. 검증된 전문 보안 연구자에게도 예외를 두지 않기로 했다.앤트로픽은 8일(현지시간) 홈페이지를 통해 고급 AI 모델의 수학적 능력이 빠르게 발전함에 따라 사이버 보안 보호 조치를 강화하고 사용 정책을 개정했다고 밝혔다.이에 따라 이용자는 클로드를 활용해 실제 시스템에 적용된 암호화 기술의 해독 방법을 개발하거나 개선하는 것은 물론, 암호화의 보안 기반이 되는 수학적 문제를 해결하는 작업도 할 수 없게 됐다.제한 대상에는 기존 표준",
+      "keywords": [
+        "Claude",
+        "Security"
+      ],
+      "first_seen": "2026-12-09"
+    },
+    {
       "id": "9a0752ca76ac",
       "source": "huggingface",
       "source_name": "Hugging Face",
@@ -417,6 +829,411 @@
         "Security"
       ],
       "first_seen": "2026-12-08"
+    },
+    {
+      "id": "87fce9454cc6",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "icon": "🟢",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "link": "https://openai.com/index/vulnerability-response-with-ai",
+      "date": "2026-12-08",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "keywords": [
+        "Coding"
+      ],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "0fa0ab410cdf",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "icon": "🟢",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "date": "2026-12-08",
+      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "keywords": [
+        "Coding",
+        "GPT"
+      ],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "2c296e290319",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "icon": "🟢",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "link": "https://openai.com/index/millennium-expands-openai-access",
+      "date": "2026-12-08",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "keywords": [
+        "Coding",
+        "GPT"
+      ],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "fc74bcb569eb",
+      "source": "google_ai",
+      "source_name": "Google AI",
+      "icon": "🔵",
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "date": "2026-12-08",
+      "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+      "keywords": [],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "2baa29c64fd8",
+      "source": "google_ai",
+      "source_name": "Google AI",
+      "icon": "🔵",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "date": "2026-12-08",
+      "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+      "keywords": [
+        "Gemini"
+      ],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "8d5e00338e0e",
+      "source": "huggingface",
+      "source_name": "Hugging Face",
+      "icon": "🤗",
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "link": "https://huggingface.co/blog/allenai/specter3",
+      "date": "2026-12-08",
+      "summary": "",
+      "keywords": [
+        "Embeddings"
+      ],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "ca8bd10501a5",
+      "source": "aws_ml",
+      "source_name": "AWS ML",
+      "icon": "🟠",
+      "title": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200",
+      "link": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/",
+      "date": "2026-12-08",
+      "summary": "World models demand real-time inference, making latency a product constraint. Learn how Odyssey, working with AWS Forward Deployed Engineering, closed the performance gap migrating real-time world model inference from NVIDIA H100 to NVIDIA B200 on Amazon EC2 P6-B200 instances, improving the Blackwel",
+      "keywords": [
+        "Deployment",
+        "Optimization"
+      ],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "6ab9dd6a7fff",
+      "source": "aws_ml",
+      "source_name": "AWS ML",
+      "icon": "🟠",
+      "title": "Get transcripts in seconds with the new Amazon Transcribe synchronous API",
+      "link": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/",
+      "date": "2026-12-08",
+      "summary": "Amazon Transcribe now offers a synchronous transcription API, TranscribeAudio. Send a complete audio file in one request and get the full transcript back in a single response within seconds, with batch-level accuracy and no job to start, no status to poll, and no streaming connection to manage.",
+      "keywords": [
+        "SDK/API"
+      ],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "9e08a1b8c0c8",
+      "source": "aws_ml",
+      "source_name": "AWS ML",
+      "icon": "🟠",
+      "title": "How CentralSquare builds and tests software with AI-driven development",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/",
+      "date": "2026-12-08",
+      "summary": "CentralSquare Technologies applied the AI-Driven Development Lifecycle across five hands-on AWS workshops, using Kiro and Claude Code with Anthropic Claude models on Amazon Bedrock. Learn the practices their engineering teams used to bring AI into real work, and where the approach did not fit.",
+      "keywords": [
+        "Claude",
+        "Coding"
+      ],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "0d7684a97888",
+      "source": "aws_ml",
+      "source_name": "AWS ML",
+      "icon": "🟠",
+      "title": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime",
+      "link": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/",
+      "date": "2026-12-08",
+      "summary": "Strands Box now runs on Amazon Bedrock AgentCore, so you can run your agent in the same policy-governed sandbox locally and in production. This post walks through building an agent with the AgentCore CLI, testing it locally, adding a GitHub tool through the gateway, and deploying it to AgentCore run",
+      "keywords": [
+        "AI Agent",
+        "Deployment"
+      ],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "1749a4ff601a",
+      "source": "nvidia_ai",
+      "source_name": "NVIDIA AI",
+      "icon": "💚",
+      "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+      "link": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+      "date": "2026-12-08",
+      "summary": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models.  Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside",
+      "keywords": [
+        "AI Agent",
+        "Cloud/DevOps"
+      ],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "689db8998ac3",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+      "date": "2026-12-08",
+      "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+      "keywords": [],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "7b2ca1b474ab",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+      "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "date": "2026-12-08",
+      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "da0e67928241",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+      "link": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+      "date": "2026-12-08",
+      "summary": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
+      "keywords": [
+        "Robotics"
+      ],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "c263e72e940f",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Vevo is shutting down in 2027",
+      "link": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/",
+      "date": "2026-12-08",
+      "summary": "Artists’ music videos will continue to be accessible through their official YouTube channels.",
+      "keywords": [
+        "Video AI"
+      ],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "b5c1cde9b9c3",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Making sense of Silicon Valley’s fears of broken web encryption",
+      "link": "https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/",
+      "date": "2026-12-08",
+      "summary": "Terrible messaging and a vacuum of information sparked a flood of fears that online encryption was broken. The threat is far more nuanced, and still likely still a distance away.",
+      "keywords": [],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "eb3ce7f47150",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "date": "2026-12-08",
+      "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "31b94ffa9ed0",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+      "link": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+      "date": "2026-12-08",
+      "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+      "keywords": [],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "42d6fa384fc0",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "date": "2026-12-08",
+      "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+      "keywords": [
+        "Claude"
+      ],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "45e3257a40c9",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+      "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+      "date": "2026-12-08",
+      "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+      "keywords": [
+        "Video AI"
+      ],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "99361050d024",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+      "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "date": "2026-12-08",
+      "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+      "keywords": [],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "433119fe0c14",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Uber backs Brazil’s newest unicorn Mottu in $125M deal",
+      "link": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/",
+      "date": "2026-12-08",
+      "summary": "The Uber-led deal values Brazilian motorcycle rental startup Mottu at $1.2 billion.",
+      "keywords": [],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "5562931aa3de",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+      "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "date": "2026-12-08",
+      "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
+      "keywords": [],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "29eb873b5f80",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+      "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+      "date": "2026-12-08",
+      "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
+      "keywords": [],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "33a12ada4641",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
+      "link": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
+      "date": "2026-12-08",
+      "summary": "Formal, founded by Mokhtar Bacha, has wowed investors by clamping down on what AI agents are allowed to do at the network layer and rapidly signing big-name customers.",
+      "keywords": [
+        "AI Agent",
+        "SDK/API",
+        "Security"
+      ],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "c3155450e11f",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+      "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+      "date": "2026-12-08",
+      "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+      "keywords": [],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "6be4a9f92f6a",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "date": "2026-12-08",
+      "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+      "keywords": [
+        "AI Agent",
+        "Automation"
+      ],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "0dc3f7c981c5",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Nvidia keeps finding out about chip diversion from journalists",
+      "link": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+      "date": "2026-12-08",
+      "summary": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
+      "keywords": [],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "815e96b7f367",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Roblox brings its AI game-creation tool Build to the US",
+      "link": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+      "date": "2026-12-08",
+      "summary": "Roblox says Build has been used by more than 1.3 million players to create more than 300,000 games.",
+      "keywords": [],
+      "first_seen": "2026-12-09"
+    },
+    {
+      "id": "04af65399c33",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "date": "2026-12-08",
+      "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+      "keywords": [],
+      "first_seen": "2026-12-09"
     },
     {
       "id": "cd21f1afbb38",
@@ -131782,11 +132599,6 @@
   ],
   "daily_stats": [
     {
-      "date": "2026-09-09",
-      "added": 63,
-      "total": 5340
-    },
-    {
       "date": "2026-09-10",
       "added": 63,
       "total": 5403
@@ -132230,6 +133042,11 @@
       "date": "2026-12-08",
       "added": 74,
       "total": 9880
+    },
+    {
+      "date": "2026-12-09",
+      "added": 61,
+      "total": 9941
     }
   ],
   "sources": {},
@@ -132377,69 +133194,69 @@
     {
       "week": "2026-W50",
       "keywords": {
-        "AI Agent": 29,
-        "Automation": 9,
-        "GPT": 6,
-        "Security": 5,
+        "AI Agent": 41,
+        "Security": 13,
+        "Automation": 11,
+        "Claude": 10,
+        "GPT": 8,
+        "Gemini": 7,
+        "Coding": 7,
+        "SDK/API": 5,
         "MCP": 5,
-        "Claude": 5,
-        "Gemini": 4,
-        "Optimization": 4,
+        "Optimization": 5,
+        "Deployment": 4,
+        "Generative AI": 3,
         "Open Source": 3,
-        "Coding": 3,
-        "Enterprise AI": 3,
         "LLM": 3,
-        "SDK/API": 3,
-        "Deployment": 2,
-        "Vision": 2
+        "Enterprise AI": 3
       }
     }
   ],
   "source_stats": {
-    "aitimes": {
-      "total": 4866,
-      "recent_7d": 192,
-      "recent_30d": 192
-    },
-    "techcrunch": {
-      "total": 2830,
-      "recent_7d": 103,
-      "recent_30d": 103
-    },
-    "openai": {
-      "total": 438,
-      "recent_7d": 17,
+    "huggingface": {
+      "total": 244,
+      "recent_7d": 12,
       "recent_30d": 17
+    },
+    "aitimes": {
+      "total": 4896,
+      "recent_7d": 192,
+      "recent_30d": 222
+    },
+    "google_ai": {
+      "total": 98,
+      "recent_7d": 6,
+      "recent_30d": 8
     },
     "meta_eng": {
       "total": 56,
       "recent_7d": 4,
       "recent_30d": 4
     },
-    "huggingface": {
-      "total": 243,
-      "recent_7d": 16,
-      "recent_30d": 16
-    },
     "aws_ml": {
-      "total": 666,
-      "recent_7d": 22,
+      "total": 670,
+      "recent_7d": 25,
+      "recent_30d": 26
+    },
+    "nvidia_ai": {
+      "total": 249,
+      "recent_7d": 13,
       "recent_30d": 22
+    },
+    "techcrunch": {
+      "total": 2850,
+      "recent_7d": 103,
+      "recent_30d": 123
+    },
+    "openai": {
+      "total": 441,
+      "recent_7d": 17,
+      "recent_30d": 20
     },
     "toss": {
       "total": 85,
       "recent_7d": 1,
       "recent_30d": 1
-    },
-    "google_ai": {
-      "total": 96,
-      "recent_7d": 6,
-      "recent_30d": 6
-    },
-    "nvidia_ai": {
-      "total": 248,
-      "recent_7d": 21,
-      "recent_30d": 21
     },
     "deepmind": {
       "total": 93,
@@ -132467,6 +133284,6 @@
       "recent_30d": 13
     }
   },
-  "last_updated": "2026-12-08",
-  "total_articles": 9880
+  "last_updated": "2026-12-09",
+  "total_articles": 9941
 }
