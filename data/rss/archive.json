@@ -1,6 +1,483 @@
 {
   "articles": [
     {
+      "id": "2e7622819152",
+      "source": "huggingface",
+      "source_name": "Hugging Face",
+      "icon": "🤗",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "link": "https://huggingface.co/blog/training-swarms-part-2",
+      "date": "2026-12-11",
+      "summary": "",
+      "keywords": [],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "831fea8e766d",
+      "source": "huggingface",
+      "source_name": "Hugging Face",
+      "icon": "🤗",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "link": "https://huggingface.co/blog/hf-s3ream",
+      "date": "2026-12-11",
+      "summary": "",
+      "keywords": [],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "e3da2b1cc78f",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "date": "2026-12-11",
+      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "16fc08b60d33",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+      "link": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
+      "date": "2026-12-11",
+      "summary": "Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.",
+      "keywords": [],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "4d2695f2692d",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "date": "2026-12-11",
+      "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+      "keywords": [],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "63fd9dee5b65",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "메타 뮤즈, 국내 출시 하루만에 피클 맹추격...27만 일간 사용자 확보",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218360",
+      "date": "2026-12-11",
+      "summary": "메타의 AI 에이전트 앱 '뮤즈'가 국내 출시 하루 만에 일간 사용자 수가 약 27만명을 기록하며 시장 선두 '피클'을 맹추격 중인 것으로 나타났다.11일 앱·결제 데이터 분석 업체 와이즈앱·리테일에 따르면 10일 국내 정식 출시된 뮤즈의 첫날 일간 사용자 수는 27만명, 설치자 수는 40만명으로 집계됐다.같은 날 피클의 국내 일간 사용자 수는 98만명으로 100만명에 육박했고, 설치자 수는 202만명이었다. 출시 하루 만에 뮤즈가 피클 일간 사용자 수의 30%에 육박하는 사용자 저변을 확보한 셈이다.이번 조사는 국내 스마트폰 사용",
+      "keywords": [
+        "AI Agent",
+        "Data Analysis"
+      ],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "33028452dd07",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "앤트로픽, AI 연구 자동화 위험 ‘낮음’에서 ‘불확실’로 변경",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218361",
+      "date": "2026-12-11",
+      "summary": "AI 안전을 강조해 온 앤트로픽이 자사 모델을 활용한 차세대 AI 개발의 재앙적 위험 평가를 ‘낮음(Low)’에서 ‘불확실(Uncertain)’로 변경했다. 위험 가능성을 경고하는 데서 나아가, 내부 모델의 능력 향상으로 기존의 ‘낮음’ 평가를 유지하기 어려워졌다고 공식적으로 인정했다.앤트로픽은 10일(현지시간) 공식 발표를 통해 지난 8월 공개한 위험 평가를 갱신했다. 회사는 “더 이상 위험이 낮다고 자신 있게 말할 수 없다”면서도 ‘중간’이나 ‘높음’으로 평가하는 것은 과도하다고 설명했다.회사는 며칠 사이 AI 안전 관련 연구와",
+      "keywords": [
+        "Automation"
+      ],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "8b5237e6d1e4",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "미국, 중국산 AI 모델 다운로드 시 신원 확인 의무화 추진",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218348",
+      "date": "2026-12-11",
+      "summary": "미국 의회에서 중국산 고성능 AI 모델을 내려받거나 배포할 때 이용자의 신원 확인을 의무화하는 초당적 법안이 발의됐다. 중국산 AI를 기반으로 다른 국가에서 개발한 파생 모델도 규제 대상에 포함될 수 있어 글로벌 오픈소스 AI 생태계에도 영향을 미칠 것으로 보인다.조시 고트하이머 민주당 하원의원과 존 물레나르 공화당 하원의원은 9일(현지시간) 공식 발표를 통해 이 같은 내용을 담은 '트레이스법(TRACE Act)'을 발의했다고 밝혔다. 허깅페이스와 깃허브 등에서 고성능 AI 모델과 에이전트, 해킹 도구를 익명으로 내려받아 사이버 공",
+      "keywords": [
+        "AI Agent",
+        "Open Source",
+        "Security"
+      ],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "865e9d5c1a3d",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "앤트로픽 \"개별 AI가 합리적이어도 집단은 실패\"...협업 관리 체계 필요",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218354",
+      "date": "2026-12-11",
+      "summary": "AI 에이전트들이 개별적으로는 합리적인 판단을 내리더라도 집단으로 움직이면 공유 자원을 고갈시키거나 서로의 업무를 방해할 수 있다는 연구 결과가 나왔다. 더 똑똑한 AI를 만드는 것과 여러 AI가 효과적으로 협업하도록 만드는 것은 별개의 문제라는 지적이다.앤트로픽은 9일(현지시간) 공식 블로그를 통해 다중 AI 에이전트의 운영 과정에서 발생하는 집단 실패 유형과 해결 방안을 분석한 연구를 공개했다.연구진은 인간 사회에서 오랫동안 다뤄온 공유지의 비극, 규칙의 과잉, 조율 실패, 정보의 연쇄적 왜곡, 무임승차 등 다섯 가지 문제를 A",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "68437da92425",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "구글 14년차 엔지니어, AI 개발 속도에 항의하며 사임...\"무모한 경쟁\"",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218356",
+      "date": "2026-12-11",
+      "summary": "구글에서 14년간 근무한 엔지니어가 회사의 AI 개발 속도와 안전 대응을 비판하며 사임했다. 특히 AI가 AI를 개발하는 경쟁에 주요 기업들이 뛰어들면서 인간이 감당하기 어려운 속도로 기술이 발전할 수 있다고 경고했다.제프 클링너 전 구글 수석 소프트웨어 엔지니어는 10일(현지시간) 공개한 사임 서한 '내가 구글을 떠난 이유(Why I Left Google)'를 통해 회사의 무기 개발 관련 약속 위반과 무모한 AI 개발 경쟁을 퇴사 이유로 꼽았다.클링너는 14년간 대부분 구글 번역팀에서 근무했다. 2016년 신경망 기반 번역 기술",
+      "keywords": [],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "cc27f4677b1d",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "메타, '뮤즈' 기업용 기능 강화...어도비·허브스팟 연동에 유료 구독도 추진",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218359",
+      "date": "2026-12-11",
+      "summary": "메타가 AI 에이전트 '뮤즈(Muse)'에 어도비와 허브스팟 등 외부 기업용 서비스 연동 기능을 추가했다. 페이스북과 인스타그램의 광고·고객 데이터를 기업의 마케팅과 회계, 고객관리에 활용하도록 지원하는 한편 유료 구독 서비스와의 통합도 추진한다.메타는 10일(현지시간) 공식 블로그를 통해 소규모 기업을 위한 뮤즈에 7개 서비스 연동 기능을 추가한다고 발표했다. 어도비, 구스토, 훗스위트, 허브스팟, 제로, 젠데스크를 지원하며, 에어테이블도 조만간 추가할 예정이다.기존에 지원하던 쇼피파이와 슬랙 등 수십개 서비스에 더해 기업의 마케",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "408528d7f15f",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "대우건설, 모듈러 데이터센터 사업으로 보폭 확장",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218357",
+      "date": "2026-12-11",
+      "summary": "대우건설이 모듈러 데이터센터 사업을 시작하며 데이터센터 시장에서 보폭을 넓힌다. 그동안 참여해 온 개발·시공을 넘어 전력·냉각 설비를 공장에서 미리 만들어 현장에서 조립하는 방식으로 사업 영역을 확장하겠다는 구상이다.대우건설은 데이터센터 전력·냉각 설비 전문기업 이온과 모듈러 데이터센터 사업 협력을 위한 업무협약(MOU)을 맺었다고 11일 밝혔다. 대우건설의 개발·설계·시공 역량에 이온의 설비·모듈 제작 역량을 더한다는게 협력의 골자이다.두 회사는 향후 국내외 사업환경에 맞는 모듈러 데이터센터 기술과 표준모델을 공동 개발하고, 전력",
+      "keywords": [],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "0eb8f931ab76",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "엔스케일, 앤트로픽 데이터센터 건설 잠정 중단...엔비디아 신용보증 지연",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218350",
+      "date": "2026-12-11",
+      "summary": "영국 AI 클라우드 기업 엔스케일(Nscale)이 앤트로픽에 컴퓨팅 자원을 공급하기 위해 미국에서 건설 중인 대규모 데이터센터의 공사를 잠정 중단한다. 엔비디아의 신용보증 협상이 지연되면서 자금 조달에 차질이 생긴 것으로, 약 60조원 규모의 컴퓨팅 계약에도 영향을 미칠 수 있다.엔스케일은 9일(현지시간) 성명을 통해 미국 웨스트버지니아주 '모나크 컴퓨트 캠퍼스(Monarch Compute Campus)'의 건설 작업을 단계적으로 축소하고 일시 중단한다고 밝혔다. 시장 상황으로 인해 자금 조달에 예상보다 많은 시간이 걸리고 있으며,",
+      "keywords": [],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "991e9a82167a",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "[게시판] 코난테크놀로지, 경남 창원에 '제조AX기술센터' 개소 등 단신",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218353",
+      "date": "2026-12-11",
+      "summary": "■ 코난테크놀로지(대표 김영섬)는 경남 창원에 '경남 제조AX기술센터'를 개소했다고 밝혔다. 센터는 지역 제조기업의 AI 도입 컨설팅과 기술 실증을 지원하는 거점으로 운영된다. 기업별 AI 우선 적용 업무를 발굴하고, 공정 데이터를 기반으로 적용 타당성과 도입 효과를 검증할 예정이다. 지역 대학·연구기관·기업과는 제조 AI 기술 공동 개발 및 현장 인력 양성을 위한 산학연 협력 체계도 구축한다.■ NC AI(대표 이연수)는 한국능률협회컨설팅(KMAC)과 '제1회 K-뉴딜 아카데미 바르코 프로젝트 공모전'을 개최한다고 밝혔다. K-뉴",
+      "keywords": [],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "55044de0db81",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "딥시크, IPO 목표 기업가치 330조원...내년 2월 초 상장 신청 전망",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218349",
+      "date": "2026-12-11",
+      "summary": "딥시크가 기업가치 2500억달러(약 330조원)를 목표로 기업공개(IPO)를 검토 중인 것으로 알려졌다. 불과 두달 전 투자 유치 당시 평가액의 3배에 가까운 규모로, 내년 2월 초 상장을 신청해 내년 중반 증시에 입성한다는 구상이다.로이터는 10일(현지시간) 소식통 2명을 인용, 딥시크가 최근 내부적으로 IPO 목표 기업가치를 논의했으며 내년 2월6일까지 상장 신청서를 제출하는 방안을 검토하고 있다고 보도했다.규제 당국의 심사가 신속하게 이뤄지면 내년 중반 상하이 증권거래소의 기술주 중심 시장인 스타마켓(STAR Market)에",
+      "keywords": [],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "bcb03115fe2b",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "\"GPU 장애, AI한테 맡겨도 될까\"...베슬AI, 장애대응 벤치마크 공개",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218334",
+      "date": "2026-12-11",
+      "summary": "베슬AI(대표 안재만)는 AI 에이전트의 GPU 클러스터 장애대응 능력을 평가하는 벤치마크 'GC-벤치(GC-Bench)'를 공개했다고 11일 밝혔다.클러스터 내 동일한 'GPU 드라이버 시간 초과 오류' 경고 알림인 경우에도 드라이버 버그, GPU 카드 불량, 최근 승인된 변경 작업, 모니터링 시스템 자체의 오류 등으로 원인이 다양하고, 원인마다 대응책도 달라진다. GC-벤치는 이 같은 상황에서 에이전트가 실제 원인을 찾아내 권한 범위 내에서 조치를 취하며, 보고 내용에 대한 근거를 제시할 수 있는지를 평가하는 지표이다. 개별 G",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "bdadfa3a5476",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "클라이온, AIDC 풀스택 사업서 GPU 운영관리 전문 텐과 맞손",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218352",
+      "date": "2026-12-11",
+      "summary": "클라이온(대표 김주성)은 GPU 운영관리 솔루션 기업 텐(대표 오세진)과 업무협약(MOU)을 맺고 AIDC 풀스택 사업협력에 나선다고 11일 밝혔다.이번 계약에 따라 클라이온은 텐의 GPU 운영관리 솔루션 'AI펍(Pub)'의 국내 공급 파트너를 맡는다. 양사는 향후 공동 사업 발굴 및 영업, 마케팅, 세미나 개최, 기술 지원 및 교육 등 분야에서 입체적인 협력에 나설 예정이다.AI펍은 GPU 자원을 AI 작업별로 필요한 만큼 할당하고 유휴 자원을 자동으로 회수·재배분하는 솔루션이다. 이 제품은 올해 상반기 중소벤처기업부 혁신제품에",
+      "keywords": [],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "88cad8c300b5",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "오픈AI, 'GPT-6.3 아스트라' 출시 준비 정황...'지속 추론' 기능 포착",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218355",
+      "date": "2026-12-11",
+      "summary": "오픈AI가 최상위 AI 모델 'GPT-6.2 아스트라'를 출시한 지 한달도 안 돼 후속 모델을 준비 중이라는 정황이 포착됐다. 새 모델에는 '지속 추론(Persistent Reasoning)'이라는 새로운 기능이 추가될 것으로 알려져 관심이 모인다.AI 신제품 정보를 사전에 공개해 온 X(트위터) 계정 '체타슬루아(Chetaslua)'는 10일(현지시간) 오픈AI의 기업용 코덱스 웹페이지 소스 코드에서 미공개 모델인 'GPT-6.3 아스트라' 관련 항목을 발견했다고 밝혔다.이에 따르면 기존 GPT-6 계열 모델에는 9개의 권한 설정",
+      "keywords": [
+        "GPT",
+        "Reasoning"
+      ],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "17203b1d8f3e",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "구글, 크롬 '제미나이'에 스킬 자동 적용 기능 도입",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218346",
+      "date": "2026-12-11",
+      "summary": "구글이 크롬 브라우저의 제미나이에 저장된 AI 스킬을 상황에 맞춰 자동으로 적용하는 기능을 도입했다. 이용자가 반복 작업을 할 때마다 같은 지시를 입력하거나 스킬을 직접 선택하지 않아도 AI가 개인의 업무 방식과 선호를 반영하도록 한 것이다.구글은 10일(현지시간) 공식 블로그를 통해 '제미나이 인 크롬(Gemini in Chrome)'에 스킬 자동 적용을 비롯한 세 가지 기능을 추가한다고 발표했다.스킬은 AI가 특정 업무를 수행하는 데 필요한 지침과 참고 자료 등을 담은 패키지다. 구글은 지난 4월 크롬에 자주 사용하는 프롬프트를",
+      "keywords": [
+        "Gemini",
+        "Prompt"
+      ],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "75ec401ee938",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "앤트로픽, 업무용 에이전트 '클로드 듀엣' 정식 출시...한국 포함 153개국",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218345",
+      "date": "2026-12-11",
+      "summary": "앤트로픽이 사용자의 지시를 기다리지 않고 필요한 업무를 찾아 처리하는 AI 에이전트 '클로드 듀엣(Claude Duet)'을 정식 출시했다. 한국을 포함한 153개국에서 서비스를 시작하며 오픈AI의 '닷츠', 메타의 '뮤즈'와 본격적인 경쟁에 나섰다.앤트로픽은 10일(현지시간) 공식 블로그를 통해 클로드 듀엣의 연구용 미리보기 단계를 종료하고 대기자 명단 없이 서비스를 제공한다고 밝혔다. 지난 10월21일 처음 공개한 지 약 50일 만이다.클로드 듀엣은 별도 앱으로 작동하며 이메일과 캘린더, 업무용 메신저 등 연결된 도구를 살펴보고",
+      "keywords": [
+        "AI Agent",
+        "Claude"
+      ],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "05124382d331",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "인트릭스, AI 답변 내 브랜드 인용 원인 진단 기술 미국 특허 출원",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218351",
+      "date": "2026-12-11",
+      "summary": "생성 AI 검색 최적화(GEO) 전문 인트릭스(대표 정성훈)는 AI 답변에서 특정 브랜드가 인용되지 않는 원인을 분석하는 기술에 대해 미국 특허상표청(USPTO)에 특허를 출원했다고 11일 밝혔다.이 기술은 AI의 답변 생성 과정을 단계별로 분석해 특정 브랜드의 인용을 가로막는 요인을 파악하는 것이 핵심이다. 지난 9월 국내 특허를 출원한 데 이어 지난 9일 미국 특허를 출원했다.인트릭스는 현재 고객사에 제공하는 AI 답변 측정 및 진단 서비스에 이 기술을 적용하고 있다. 브랜드 인용을 제한하는 요인을 찾아 개선하고, 대시보드를 통",
+      "keywords": [
+        "Generative AI"
+      ],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "072aaecdde40",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "구글, 93개 언어 지원 음성 인식 AI '제미나이 트랜스크라이브 1' 공개",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218344",
+      "date": "2026-12-11",
+      "summary": "구글이 최대 93개 언어를 지원하는 음성 인식 AI 모델 2종을 공개했다. 최대 8시간 분량의 녹음을 한 번에 텍스트로 변환하고, 소음이 심한 전화 통화에서도 음성을 정확하게 인식하는 등 기업용 음성 AI의 성능을 강화했다.구글 딥마인드는 10일(현지시간) 공식 블로그를 통해 음성 인식 모델 '제미나이 트랜스크라이브 1(Gemini Transcribe 1)'과 실시간 처리에 특화한 '제미나이 트랜스크라이브 라이브 1(Gemini Transcribe Live 1)'을 공개했다. 기존 제미나이 3.5 트랜스크라이브 시리즈의 후속 모델이",
+      "keywords": [
+        "Gemini"
+      ],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "d03311c077a0",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "연세대·하버드대, 암 치료전략 지원 AI 개발…간암 치료전략 예측 정확도 79.5%",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218325",
+      "date": "2026-12-11",
+      "summary": "여러 AI 에이전트가 환자의 의료정보를 나눠 분석하고 협력해 암 환자의 치료방침 결정을 지원하는 기술이 개발됐다. 간암 환자 치료전략 예측 실험에서 정확도가 기존 단일 AI 모델의 69.0%에서 79.5%로 높아졌다.연세대 의과대학 의생명시스템정보학교실 오유진 교수와 연세암병원 방사선종양학과 박상준 교수, 하버드대 의과대학 영상의학과 취안정 리 교수 공동연구팀은 암 환자의 치료방침 결정을 지원하는 다중 AI 에이전트 모델 '콤마(CoMMa)'를 개발했다고 10일 밝혔다.암 환자의 치료방침을 결정하기 위해서는 영상검사와 병리검사, 혈",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "40b7dc52c606",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "메타, 인간 뇌 활동 데이터 11만3000시간 학습한 AI 모델 공개",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218341",
+      "date": "2026-12-11",
+      "summary": "메타가 인간의 뇌 활동 기록 11만3000시간을 학습한 파운데이션 모델을 공개했다. 서로 다른 5가지 방식으로 측정한 뇌 활동 데이터를 하나의 모델로 통합, 문장 복원과 간질 발작 탐지, 수면 분석 등 다양한 과제에서 기존 전문 모델의 성능을 앞섰다.메타는 9일(현지시간) 공식 블로그를 통해 범용 뇌 활동 분석 AI인 '유니버설 브레인 모델(Universal Brain Model)'을 공개했다.이 모델은 뇌파와 뇌자도, 기능적 자기공명영상(fMRI) 등 5가지 방식으로 측정한 뇌 활동 데이터를 처리한다. 기존에는 측정 장비와 연구",
+      "keywords": [],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "2701002dfecf",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "구글 딥마인드, 세포 신호 전달 예측하는 '알파폴드 키놈' 공개",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218337",
+      "date": "2026-12-11",
+      "summary": "구글 딥마인드가 세포 내부의 단백질 간 신호 전달 관계를 예측하는 AI 모델 '알파폴드 키놈(AlphaFold Kinome)'을 공개했다. 단백질의 3차원 구조를 예측하는 기존 알파폴드에서 나아가 세포의 작동 원리까지 분석하는 기술로, 암 등 질병의 발생 원인 규명과 새로운 치료 표적 발굴에 활용될 전망이다.딥마인드는 10일(현지시간) 공식 블로그를 통해 알파폴드3를 기반으로 개발한 알파폴드 키놈을 공개했다. 관련 논문은 아직 동료 심사를 거치지 않았다.이 모델은 세포 신호 전달에 핵심적인 역할을 하는 인산화효소(Kinase)가 어",
+      "keywords": [],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "ca679a2d879c",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "아마존, 내년부터 '알렉사' 탑재 모바일 기기 잇달아 출시",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218335",
+      "date": "2026-12-11",
+      "summary": "아마존이 2027년부터 AI 비서 '알렉사(Alexa)'를 탑재한 모바일 기기를 잇달아 출시한다. 가정용 기기에 집중했던 알렉사의 활용 범위를 일상생활 전반으로 넓혀 개인용 AI 에이전트 시장 공략에 나선다는 전략이다.파노스 파네이 아마존 디바이스·알렉사 부문 수석부사장은 10일(현지시간) 블룸버그 팟캐스트 '파워 온'에 출연해 앞으로 수년간 \"완전히 새로운 기기들을 대거 선보일 것\"이라며 모바일 AI 기기 출시가 \"확실히 내년부터 시작될 것\"이라고 밝혔다.특정 제품 하나에 집중하기보다는 여러 형태의 모바일 기기를 개발 중이라는 설",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "b86541e4e1c2",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "엔비디아, 해외 사업 전면 개편 추진...\"AI 칩 판매 대신 임대\"",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218333",
+      "date": "2026-12-11",
+      "summary": "엔비디아가 중국으로의 AI 칩 불법 유출을 막기 위해 해외 사업 모델을 전면 개편한다. 일부 해외 클라우드 사업자에게 AI 칩을 판매하는 대신 완제품 형태의 컴퓨팅 시스템을 임대하고, 소유권을 유지해 사용 위치와 최종 이용자까지 파악한다는 방침이다.월스트리트저널(WSJ)과 파이낸셜타임스(FT) 등은 10일(현지시간) 젠슨 황 엔비디아 CEO가 미국 하원 정보위원회 비공개 청문회를 위해 준비한 발언문을 통해 이같은 사업 개편 방안을 공개했다고 보도했다.황 CEO는 언론 보도를 통해 엔비디아의 반도체가 중국으로 우회 유출된 사실이 확인",
+      "keywords": [],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "a13532cdc9d8",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "정부, LG 계열사 사이버 침해사고 민관합동조사단 구성",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218330",
+      "date": "2026-12-11",
+      "summary": "정부가 LG 계열사에서 발생한 사이버 침해사고의 원인 규명에 나섰다. LG에너지솔루션, LG전자, LG CNS에서 발생한 사고가 서로 연관성이 있는 것으로 파악되면서 피해 실태와 공격 경로를 면밀히 들여다 볼 예정이다.과학기술정보통신부는 11일 LG 계열사 침해사고로 인한 피해 현황과 사고 원인 등을 조사하기 위해 민관합동조사단을 구성하고 본격적인 조사에 착수했다고 밝혔다.LG CNS와 LG에너지솔루션은 지난 6일, LG전자는 8일 침해사고를 신고했다. 과기정통부와 한국인터넷진흥원(KISA)은 관련 자료 보전을 요구하고 사고 원인과",
+      "keywords": [],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "16a061015612",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "가트너 \"2027년 스마트 로봇 매출 71조...다기능 로봇이 주도\"",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218336",
+      "date": "2026-12-11",
+      "summary": "내년 전세계 기업용 스마트 로봇 시장이 70조원을 넘어 서고, 휴머노이드·사족보행·협동 로봇 등 '다기능 로봇(Polyfunctional robots)'이 시장 주도권을 쥘 것이라는 전망이 나왔다.가트너는 11일 2027년 글로벌 기업용 스마트 로봇 소프트웨어·하드웨어·서비스 매출이 540억달러(약 71조원)에 이를 것이라는 내용의 보고서를 발표했다. 올해 420억 달러(약 55조원)보다 28.6% 늘어난 규모다.성장의 중심은 '다기능 로봇'이다. 다기능 로봇은 처음 프로그래밍된 업무 외에도 여러 작업을 수행하고, 현장 지시나 시범",
+      "keywords": [
+        "Robotics"
+      ],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "a84fddb9e1a6",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "\"다음 정차역은 '홍대입구(라이너 AI)역'\"...AI 기업 첫 지하철 역명 등장",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218331",
+      "date": "2026-12-11",
+      "summary": "라이너(대표 김진우)는 서울 지하철 2호선 홍대입구역에 '라이너 AI'를 병기한다고 11일 밝혔다. 국내 AI 기업 가운데 서울 지하철 역명을 확보한 곳은 라이너가 처음이다.홍대입구역은 '홍대입구(라이너 AI)역'으로 안내되며, 병기 명칭은 역명판과 전동차 노선도·하차 안내 방송 등에 적용된다.이 회사는 개인 이용자에게 AI 검색과 학술 연구·비즈니스 문서 작성 에이전트를 제공하는 스타트업으로, 기업에는 검색 API와 토큰 비용을 줄이는 라우터 API를 공급한다. 현재 220개국 1400만명이 라이너의 AI 에이전트를 이용하고 있다",
+      "keywords": [
+        "AI Agent",
+        "SDK/API"
+      ],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "0083722a62af",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "\"텍스트·이미지·음성 하나로\"...카카오, 1.3B 초경량 옴니모달 모델 공개",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218324",
+      "date": "2026-12-11",
+      "summary": "카카오(대표 정신아)는 텍스트와 이미지, 음성을 동시에 이해하는 온디바이스 옴니모달 AI 모델 '카나나-2-o-1.3b'를 허깅페이스에 오픈소스로 공개했다고 11일 밝혔다.13억 매개변수(1.3B) 규모의 경량 모델로 스마트폰 등에서 구동하며, 메모리 사용량을 약 3분의 1로 줄인 4비트 양자화 모델과 추론 가속용 보조 모델도 함께 공개했다.기기 안에서 추론을 수행해 사진이나 음성 등 서로 다른 형태의 정보를 외부 서버로 전송하지 않고 처리하며, 네트워크가 불안정한 환경에서도 작동하는 것이 특징이다.현장학습 안내문 사진을 보여주며",
+      "keywords": [
+        "Open Source"
+      ],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "faddc1039df8",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "세계 태양광 발전량, 2034년 석탄·2035년 가스 추월 전망",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218320",
+      "date": "2026-12-11",
+      "summary": "세계 태양광 발전량이 오는 2034년 석탄발전과 2035년 가스발전 규모를 넘어설 것이라는 전망이 나왔다. 지난해 2033년으로 제시됐던 가스발전 추월 예상 시점은 2년 늦어졌다.에너지시장조사업체 우드맥킨지는 지난 2일(현지시간) '에너지 전환 전망 2026~2027' 보고서의 주요 분석 결과를 공개했다. 이번 보고서는 세계 105개 에너지 시장을 대상으로 오는 2060년까지의 에너지 수요와 공급, 투자 등을 5개 시나리오로 분석했다.우드맥킨지는 현재의 정책과 기술 발전, 시장 동향을 반영한 기본 시나리오에서 세계 태양광 발전량이",
+      "keywords": [],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "5591cf4d4687",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "[AI리더의 서가] QA를 넘어 개발자도 알아야 할 AI 에이전트 품질 가이드",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218092",
+      "date": "2026-12-11",
+      "summary": "QA를 넘어 개발자도 알아야 할 AI 에이전트 품질 가이드정상미·김성수 | 프리 렉2026년 2월 26일추천이유이 책은 정답 없는 AI 시대에 품질을 감이 아닌 검증 가능한 과정으로 증명하는 방법을 제시합니다. 저자는 Shift-Left Testing과 Responsible AI Testing 프레임워크(RaiT)를 바탕으로 초기 단계부터 품질을 설계하고, 반복 가능한 운영 루프로 완성하는 실무 흐름을 안내합니다.상세보기 개발팀과 QA팀이 함께 읽을 AI 에이전트 품질 책을 함께 구하고 싶다는 기업·단체 구매 문의가 들어 온다. 에",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "a6ce0ddc6f55",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "[12월10일] \"34년 치 수학 난제를 반년 만에\"…AI가 바꾸는 과학의 속도",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218294",
+      "date": "2026-12-11",
+      "summary": "최근 AI를 활용해 수학 난제를 해결했다는 소식이 잇따르는 가운데, AI가 수학 연구의 속도를 얼마나 끌어올렸는지를 구체적인 수치로 보여주는 분석이 등장했습니다. 지난 34년간 해결한 것보다 많은 주요 수학 난제가 불과 반년 만에 풀렸다는 내용입니다.수학과 물리학을 연구해 온 데이먼 바인더는 지난 2일(현지시간) 블로그를 통해 '수학계의 대격변을 수치화하다(Quantifying the mathocalypse)'라는 분석 결과를 공개했습니다. 앤트로픽의 '클로드 페이블 5.2'를 활용해 약 1100개의 수학 난제가 학술 논문의 제목과",
+      "keywords": [
+        "Claude"
+      ],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "783b2f90c257",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "아모데이, 타임 ‘올해의 인물’…2년 연속 AI 주역 선정",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218318",
+      "date": "2026-12-11",
+      "summary": "다리오 아모데이 앤트로픽 CEO가 타임의 ‘2026년 올해의 인물’로 선정됐다. AI 개발 경쟁을 이끌면서 기술의 가능성과 위험을 둘러싼 논의에도 큰 영향을 미쳤다는 평가다.타임은 10일(현지시간) 공식 발표를 통해 선정 결과를 공개했다. 샘 제이컵스 편집장은 새로운 형태의 지능을 개척하고, 새 시대의 가능성과 위험을 알리며, 시대를 규정하는 개발 경쟁을 이끈 점을 선정 이유로 제시했다.타임은 지난해 ‘AI의 설계자들(The Architects of AI)’에 이어 2년 연속 AI 주역을 올해의 인물로 선정했다. 지난해 표지에는 샘",
+      "keywords": [],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "cc71b5ed11f9",
+      "source": "lycorp",
+      "source_name": "LY Corp (라인)",
+      "icon": "💬",
+      "title": "동료들의 AI 활용 문턱을 낮추는 사람들: LINE AI Evangelist를 만나다",
+      "link": "https://techblog.lycorp.co.jp/ko/line-ai-evangelists",
+      "date": "2026-12-11",
+      "summary": "들어가며LINE Plus의 AI 전환(AI Transformation, 이하 AX)은 회의실이나 발표 자료 속 이야기로 그치지 않습니다. 개발자들이 매일 작성하는 코드와 Slack...",
+      "keywords": [],
+      "first_seen": "2026-12-11"
+    },
+    {
       "id": "97b2d5c69774",
       "source": "huggingface",
       "source_name": "Hugging Face",
@@ -497,6 +974,529 @@
       "summary": "새로운 디자인 평가 기준을 고민한 토스의 첫 번째 실험. 토스 Product Designer Challenge의 기획 과정을 소개해요.",
       "keywords": [],
       "first_seen": "2026-12-10"
+    },
+    {
+      "id": "eb02142806d9",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "icon": "🟢",
+      "title": "Investing in San Francisco",
+      "link": "https://openai.com/index/investing-in-san-francisco-housing",
+      "date": "2026-12-10",
+      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "keywords": [],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "849ecc633230",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "icon": "🟢",
+      "title": "Honoring human rights defenders",
+      "link": "https://openai.com/index/honoring-human-rights-defenders",
+      "date": "2026-12-10",
+      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "keywords": [],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "ba319ed3d5e3",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "icon": "🟢",
+      "title": "Additional privacy information for Australian users",
+      "link": "https://openai.com/policies/au-privacy-information",
+      "date": "2026-12-10",
+      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "keywords": [
+        "Security"
+      ],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "35b2e1ca87c3",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "icon": "🟢",
+      "title": "Reconstructing molecular structures with AI",
+      "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "date": "2026-12-10",
+      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "keywords": [
+        "GPT"
+      ],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "7597da810292",
+      "source": "google_ai",
+      "source_name": "Google AI",
+      "icon": "🔵",
+      "title": "New updates to SynthID Detector",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "date": "2026-12-10",
+      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+      "keywords": [
+        "SDK/API"
+      ],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "ad78fe325c5d",
+      "source": "google_ai",
+      "source_name": "Google AI",
+      "icon": "🔵",
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "date": "2026-12-10",
+      "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+      "keywords": [
+        "Coding"
+      ],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "991929d0e4da",
+      "source": "google_ai",
+      "source_name": "Google AI",
+      "icon": "🔵",
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "date": "2026-12-10",
+      "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+      "keywords": [
+        "Speech/Audio"
+      ],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "f6f91cbdda41",
+      "source": "google_ai",
+      "source_name": "Google AI",
+      "icon": "🔵",
+      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "date": "2026-12-10",
+      "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
+      "keywords": [],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "cb410a2646ea",
+      "source": "meta_eng",
+      "source_name": "Meta Engineering",
+      "icon": "🔷",
+      "title": "Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta",
+      "link": "https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/",
+      "date": "2026-12-10",
+      "summary": "As part of our ongoing commitment to enhancing privacy across our products and services, we use Oblivious HTTP (OHTTP) for select features in WhatsApp and Messenger. OHTTP is used to separate a user’s identity from the requests they make on WhatsApp and Messenger to help ensure that no single party",
+      "keywords": [
+        "Automation",
+        "Security"
+      ],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "6def0ecf6916",
+      "source": "huggingface",
+      "source_name": "Hugging Face",
+      "icon": "🤗",
+      "title": "The Open Data Behind Nemotron Models",
+      "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "date": "2026-12-10",
+      "summary": "",
+      "keywords": [],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "705a57f97bcd",
+      "source": "huggingface",
+      "source_name": "Hugging Face",
+      "icon": "🤗",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "date": "2026-12-10",
+      "summary": "",
+      "keywords": [
+        "Cloud/DevOps"
+      ],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "5274b539b7c4",
+      "source": "huggingface",
+      "source_name": "Hugging Face",
+      "icon": "🤗",
+      "title": "Phonon TTS now speaks 15 languages",
+      "link": "https://huggingface.co/blog/phonon-15-languages",
+      "date": "2026-12-10",
+      "summary": "",
+      "keywords": [],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "d4262722286f",
+      "source": "huggingface",
+      "source_name": "Hugging Face",
+      "icon": "🤗",
+      "title": "Accelerating Color’s beta development with open models",
+      "link": "https://huggingface.co/blog/color-speech",
+      "date": "2026-12-10",
+      "summary": "",
+      "keywords": [],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "f4636e0c1161",
+      "source": "huggingface",
+      "source_name": "Hugging Face",
+      "icon": "🤗",
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "link": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "date": "2026-12-10",
+      "summary": "",
+      "keywords": [],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "9b76f7eda192",
+      "source": "aws_ml",
+      "source_name": "AWS ML",
+      "icon": "🟠",
+      "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
+      "date": "2026-12-10",
+      "summary": "Jamf built a production agentic AI assistant on AWS that lets IT administrators query their Apple device fleet in natural language. This post walks through how Jamf built, migrated, and scaled it using Amazon Bedrock, Strands Agents SDK, and Amazon Bedrock AgentCore, with the multi-tenant security a",
+      "keywords": [
+        "AI Agent",
+        "SDK/API",
+        "Security"
+      ],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "019b1c73f3c6",
+      "source": "aws_ml",
+      "source_name": "AWS ML",
+      "icon": "🟠",
+      "title": "Build conversational voice agents on WebRTC with Amazon IVS",
+      "link": "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/",
+      "date": "2026-12-10",
+      "summary": "Learn how to build a conversational voice agent on WebRTC with Amazon IVS Real-Time Streaming and Amazon Nova 2.5 Sonic. A headless Linux Go service joins an Amazon IVS stage, receives browser audio over WebRTC, and connects to Nova 2.5 Sonic through Amazon Bedrock to deliver low-latency, real-time",
+      "keywords": [
+        "AI Agent",
+        "Speech/Audio"
+      ],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "8859eccd0f83",
+      "source": "aws_ml",
+      "source_name": "AWS ML",
+      "icon": "🟠",
+      "title": "How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/",
+      "date": "2026-12-10",
+      "summary": "Databox gave Genie, its AI analyst, long-term memory with Amazon Bedrock AgentCore Memory, so it carries each user's context from one conversation to the next. See why a small team chose a managed memory service, how Genie loads memory before each turn, and the results after launching to every user.",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "d4d5ec8e3c5f",
+      "source": "aws_ml",
+      "source_name": "AWS ML",
+      "icon": "🟠",
+      "title": "Track agent failures with continuous insights in Amazon Bedrock AgentCore",
+      "link": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/",
+      "date": "2026-12-10",
+      "summary": "Continuous insights is a new capability in Amazon Bedrock AgentCore that tracks recurring agent failures over time. Starting from your first evaluated sessions, it groups failures into named insights with stable IDs, so you can see which problems recur and whether a prompt, tool, or model change fix",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "041e1e367d10",
+      "source": "aws_ml",
+      "source_name": "AWS ML",
+      "icon": "🟠",
+      "title": "Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context",
+      "link": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/",
+      "date": "2026-12-10",
+      "summary": "Amazon SageMaker AI now integrates with AWS Glue Data Catalog and AWS Context. Teams can discover, govern, and reuse models, feature groups, evaluators, and datasets alongside their data assets, using the same catalog, permissions, and lineage they already use for analytics.",
+      "keywords": [
+        "Automation"
+      ],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "c119d2ff323e",
+      "source": "aws_ml",
+      "source_name": "AWS ML",
+      "icon": "🟠",
+      "title": "Accelerate data preparation with the Amazon SageMaker AI optimizer",
+      "link": "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/",
+      "date": "2026-12-10",
+      "summary": "Amazon SageMaker AI optimizer is an agent-guided experience that takes you from a task description to training-ready data. This post walks through the data preparation stage: generating synthetic labeled data, scoring its quality, labeling with confidence, deduplicating and formatting, then fine-tun",
+      "keywords": [
+        "AI Agent",
+        "Automation",
+        "Fine-tuning"
+      ],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "0593235d87e0",
+      "source": "aws_ml",
+      "source_name": "AWS ML",
+      "icon": "🟠",
+      "title": "From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore",
+      "link": "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/",
+      "date": "2026-12-10",
+      "summary": "Hyland and AWS built and tested a prototype on Amazon Bedrock AgentCore that gives each AI agent version a signed, committee-approved passport and checks it on every call. See what a passport is, how a call passes two governance checkpoints, and how to pause or revoke one agent version without stopp",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "1ddc098cbda2",
+      "source": "aws_ml",
+      "source_name": "AWS ML",
+      "icon": "🟠",
+      "title": "How GUESS builds shoppable looks with Amazon Bedrock",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock/",
+      "date": "2026-12-10",
+      "summary": "GUESS built a virtual styling assistant on Amazon Bedrock that turns open-ended requests like \"a date night outfit that sparkles\" into complete, shoppable looks from its live catalog. This post describes the architecture: an inspectable JSON search plan, hybrid retrieval with progressive fallback, a",
+      "keywords": [],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "c4003be110e6",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "It shouldn’t be this easy to launch an online smear campaign",
+      "link": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
+      "date": "2026-12-10",
+      "summary": "The weird beef between Bitcoiners and Cloudflare on X has had some real-world consequences. It really should not be so easy to fabricate a panic like this.",
+      "keywords": [
+        "Cloud/DevOps"
+      ],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "a185debdf5ac",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
+      "link": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/",
+      "date": "2026-12-10",
+      "summary": "On February 4, our StrictlyVC event series returns with Astro Teller and Gideon Yu at the Googleplex.",
+      "keywords": [],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "638705bf05af",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+      "link": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
+      "date": "2026-12-10",
+      "summary": "This was a preemptive round that came together in under a week, according to Runlayer. It's the startup's third round in a year, bringing its total funding to $132 million.",
+      "keywords": [],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "caf5348c883c",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims",
+      "link": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/",
+      "date": "2026-12-10",
+      "summary": "The app that helps consumers cancel unwanted subscriptions allegedly required users to navigate as many as 15 screens to cancel its own.",
+      "keywords": [],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "136128ebb1ee",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "date": "2026-12-10",
+      "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+      "keywords": [],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "45455fdaf1b0",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Google engineer resigns over ‘reckless pace of AI development’",
+      "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "date": "2026-12-10",
+      "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+      "keywords": [],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "5d29879f07a6",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+      "link": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+      "date": "2026-12-10",
+      "summary": "Rogo, which offers AI-powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catalyst.",
+      "keywords": [],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "f4c869962c37",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
+      "link": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
+      "date": "2026-12-10",
+      "summary": "Rep. Jamie Raskin accused the FBI director of attempting to cover up a second data breach at the FBI this year.",
+      "keywords": [
+        "Automation"
+      ],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "0c725a5be1d4",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Allstate’s website is down again, while agents complain of continued outages",
+      "link": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/",
+      "date": "2026-12-10",
+      "summary": "Allstate's tech outage continues, as its website goes down again. Agents said their internal software is still impacted.",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "46ba075175e6",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "date": "2026-12-10",
+      "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+      "keywords": [
+        "Automation",
+        "Gemini"
+      ],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "958785fc21e4",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Google updates its shopping protocol to let users buy directly from YouTube ads",
+      "link": "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/",
+      "date": "2026-12-10",
+      "summary": "Users will be able to check out from YouTube mobile and TV in the U.S. in a few steps.",
+      "keywords": [],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "186609de096c",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Instinct brings its AI agent to Google Messages with RCS support",
+      "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "date": "2026-12-10",
+      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "f6fe82df2eb7",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Meta adds paid plan to Edits with more storage and higher AI limits",
+      "link": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
+      "date": "2026-12-10",
+      "summary": "Meta's video-editing app will also offer a free tier called Edits Cloud, which includes 10GB of storage.",
+      "keywords": [
+        "Cloud/DevOps",
+        "RAG",
+        "Video AI"
+      ],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "59ca0fa6d251",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+      "link": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+      "date": "2026-12-10",
+      "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
+      "keywords": [],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "5a3d13f5cc53",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+      "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+      "date": "2026-12-10",
+      "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
+      "keywords": [
+        "Automation",
+        "Speech/Audio"
+      ],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "52ae5c8c9134",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "date": "2026-12-10",
+      "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
+      "keywords": [],
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "29a7c1d5384a",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI data centers",
+      "link": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/",
+      "date": "2026-12-10",
+      "summary": "Hubber, a London-based startup, is building out members-only sites called PowerHubs, which are equipped with ultra-rapid charging bays that can deliver up to 600 kilowatts of power.",
+      "keywords": [
+        "Robotics",
+        "SDK/API"
+      ],
+      "first_seen": "2026-12-11"
     },
     {
       "id": "a224b4b43f34",
@@ -133470,11 +134470,6 @@
   ],
   "daily_stats": [
     {
-      "date": "2026-09-11",
-      "added": 72,
-      "total": 5475
-    },
-    {
       "date": "2026-09-12",
       "added": 48,
       "total": 5523
@@ -133918,6 +134913,11 @@
       "date": "2026-12-10",
       "added": 64,
       "total": 10005
+    },
+    {
+      "date": "2026-12-11",
+      "added": 75,
+      "total": 10080
     }
   ],
   "sources": {},
@@ -134065,69 +135065,69 @@
     {
       "week": "2026-W50",
       "keywords": {
-        "AI Agent": 58,
-        "Security": 17,
-        "GPT": 16,
-        "Automation": 15,
-        "Claude": 15,
-        "Coding": 11,
-        "Gemini": 10,
-        "SDK/API": 7,
-        "Optimization": 5,
-        "Video AI": 5,
-        "MCP": 5,
+        "AI Agent": 77,
+        "Automation": 22,
+        "Security": 21,
+        "GPT": 18,
+        "Claude": 17,
+        "Gemini": 13,
+        "Coding": 12,
+        "SDK/API": 11,
+        "Open Source": 6,
+        "Video AI": 6,
+        "Speech/Audio": 5,
         "Enterprise AI": 5,
-        "Generative AI": 4,
-        "Chatbot": 4,
-        "Open Source": 4
+        "Cloud/DevOps": 5,
+        "Generative AI": 5,
+        "Robotics": 5
       }
     }
   ],
   "source_stats": {
-    "techcrunch": {
-      "total": 2870,
-      "recent_7d": 103,
-      "recent_30d": 143
-    },
-    "aitimes": {
-      "total": 4926,
-      "recent_7d": 192,
-      "recent_30d": 252
-    },
     "huggingface": {
-      "total": 248,
-      "recent_7d": 13,
-      "recent_30d": 21
-    },
-    "openai": {
-      "total": 444,
-      "recent_7d": 17,
-      "recent_30d": 23
-    },
-    "google_ai": {
-      "total": 100,
-      "recent_7d": 8,
-      "recent_30d": 10
-    },
-    "aws_ml": {
-      "total": 672,
-      "recent_7d": 27,
+      "total": 255,
+      "recent_7d": 20,
       "recent_30d": 28
     },
-    "nvidia_ai": {
-      "total": 249,
-      "recent_7d": 8,
-      "recent_30d": 22
+    "techcrunch": {
+      "total": 2890,
+      "recent_7d": 123,
+      "recent_30d": 163
     },
-    "meta_eng": {
-      "total": 57,
-      "recent_7d": 5,
-      "recent_30d": 5
+    "aitimes": {
+      "total": 4956,
+      "recent_7d": 222,
+      "recent_30d": 282
     },
     "toss": {
       "total": 86,
       "recent_7d": 2,
       "recent_30d": 2
+    },
+    "openai": {
+      "total": 448,
+      "recent_7d": 21,
+      "recent_30d": 27
+    },
+    "google_ai": {
+      "total": 104,
+      "recent_7d": 12,
+      "recent_30d": 14
+    },
+    "meta_eng": {
+      "total": 58,
+      "recent_7d": 6,
+      "recent_30d": 6
+    },
+    "aws_ml": {
+      "total": 680,
+      "recent_7d": 35,
+      "recent_30d": 36
+    },
+    "nvidia_ai": {
+      "total": 249,
+      "recent_7d": 8,
+      "recent_30d": 22
     },
     "deepmind": {
       "total": 94,
@@ -134135,9 +135135,9 @@
       "recent_30d": 4
     },
     "lycorp": {
-      "total": 63,
-      "recent_7d": 0,
-      "recent_30d": 0
+      "total": 64,
+      "recent_7d": 1,
+      "recent_30d": 1
     },
     "woowahan": {
       "total": 10,
@@ -134155,6 +135155,6 @@
       "recent_30d": 13
     }
   },
-  "last_updated": "2026-12-10",
-  "total_articles": 10005
+  "last_updated": "2026-12-11",
+  "total_articles": 10080
 }
