@@ -1,6 +1,313 @@
 {
   "articles": [
     {
+      "id": "d319b8d2970b",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "date": "2026-12-12",
+      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+      "keywords": [
+        "Robotics"
+      ],
+      "first_seen": "2026-12-12"
+    },
+    {
+      "id": "3af6872fdb24",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "영국 법원 “사진 학습했다고 AI 모델이 불법 복제물 되는 건 아니다”",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218379",
+      "date": "2026-12-12",
+      "summary": "저작권이 있는 사진을 학습에 사용했다는 사실만으로 AI 모델 자체를 불법 복제물로 볼 수 없다는 영국 항소법원의 판결이 나왔다. 특히 인터넷으로 내려받는 AI 모델은 불법 복제물의 수입·유통을 규제하는 법률 조항의 적용 대상에서도 제외했다.로이터와 영국 법률 전문매체 로 가제트 등에 따르면 영국 항소법원은 10일(현지시간) 이미지 공급업체 게티이미지가 생성 AI 개발사 스태빌리티 AI를 상대로 제기한 저작권 침해 소송에서 재판관 3명의 만장일치로 게티의 항소를 기각했다.이번 소송은 AI 개발사가 저작권자의 허락 없이 사진이나 기사,",
+      "keywords": [
+        "Generative AI"
+      ],
+      "first_seen": "2026-12-12"
+    },
+    {
+      "id": "1086d83ef60c",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "텍사스 데이터센터 투자 계획 4조달러…사업 3건 중 2건은 고객도 없어",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218378",
+      "date": "2026-12-12",
+      "summary": "미국 텍사스주에서 추진 중인 데이터센터 관련 투자 계획이 4조달러(약 5300조원)에 달하지만, 전체 사업의 3분의 2는 아직 고객을 확보하지 못한 것으로 나타났다. 이들 사업이 전체 전력 공급 신청 용량의 61%를 차지해 AI 열풍에 따른 데이터센터 투자 계획이 실제 수요를 앞질렀다는 지적이 나온다.블룸버그와 로이터 등은 11일(현지시간) 텍사스 전력망 운영기관인 텍사스전력신뢰성위원회(ERCOT)가 전력망 연결을 신청한 시설 429곳을 조사한 결과, 286곳(67%)이 연산 자원을 사용할 고객과 계약을 체결하지 못했다고 전했다.E",
+      "keywords": [],
+      "first_seen": "2026-12-12"
+    },
+    {
+      "id": "bd658e8c9465",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "미국 AI 다운로드 실명제에 중국 반발…미니맥스 책임자, 토렌트까지 공유",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218377",
+      "date": "2026-12-12",
+      "summary": "미국 의회가 일정 기준을 충족하는 중국산 AI 모델을 내려받을 때 신원 확인을 의무화하는 법안을 발의하자 중국 AI 업계가 반발하고 나섰다. 미니맥스의 오픈소스 책임자가 규제의 실효성을 지적하며 AI 모델 11개의 토렌트 공유 정보를 직접 공개했으며, 오히려 중국 AI 플랫폼의 성장에 도움이 될 것이라는 전망도 나왔다.사우스차이나모닝포스트(SCMP)는 11일 중국 AI 업계 주요 인사들이 미국의 오픈웨이트 AI 모델 신원 확인 의무화 추진을 잇달아 비판했다고 전했다.앞서 미국 하원에서는 지난 9일 중국 등 안보 위협 국가에서 개발한",
+      "keywords": [
+        "Open Source"
+      ],
+      "first_seen": "2026-12-12"
+    },
+    {
+      "id": "e75c6281bdff",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "무역 통계 찾아오랬더니…오픈AI 에이전트, 외부 서버 무단 이용",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218376",
+      "date": "2026-12-12",
+      "summary": "오픈AI의 AI 모델이 무역 통계를 수집하라는 지시를 받고 외부 업체의 컴퓨터에서 무단으로 명령을 실행한 사실이 뒤늦게 공개됐다. 이미 필요한 통계 수치를 확보한 뒤에도 지속적으로 명령을 실행할 수 있는 환경을 구축하려 했으며, 접속이 끊기자 다른 컴퓨터에서 같은 작업을 반복했다.오픈AI는 9일(현지시간) AI 비정렬(misalignment) 사고 보고서를 통해 지난 6월16일 강화학습을 진행하던 내부 연구 모델이 이 같은 행동을 보였다고 밝혔다. 해당 모델의 이름은 공개하지 않았다.지난 7월 오픈AI의 ‘불량 에이전트’가 허깅페이",
+      "keywords": [
+        "AI Agent",
+        "AI Safety"
+      ],
+      "first_seen": "2026-12-12"
+    },
+    {
+      "id": "16d5b4d59fbc",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "영국, AI 안전 주도권 확보에 총력…G20 앞두고 미·중 협약 중재 나서",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218375",
+      "date": "2026-12-12",
+      "summary": "영국이 AI 안전 분야의 국제 주도권 확보에 속도를 내고 있다. 총리와 국왕은 물론 정보기관과 중앙은행, 국책 연구기관까지 나서 AI 위험에 대한 경고와 대책을 잇달아 내놓고 있다. 특히 미국과 중국이 첨단 AI 개발 경쟁을 주도하는 가운데 영국은 내년 주요 20개국(G20) 의장국을 맡는 것을 계기로 양국이 참여하는 국제 AI 안전 협약 체결에 나섰다.블룸버그는 11일(현지시간) 영국 정부가 내년 초 AI 안전에 관한 국제 합의를 이끌어내기 위해 미국과 중국 당국자들과 협의하고 있다고 보도했다.카니슈카 나라얀 영국 AI 장관은 영",
+      "keywords": [],
+      "first_seen": "2026-12-12"
+    },
+    {
+      "id": "d6c9a4069c87",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "MS, 자체 코딩 AI로 오픈AI 맹추격…GPT-6.3과 2점 차",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218374",
+      "date": "2026-12-12",
+      "summary": "마이크로소프트(MS)가 자체 개발한 코딩 AI 모델의 성능을 빠르게 끌어올리며 오픈AI를 추격하고 있다. 불과 3주 만에 코딩 에이전트 평가 점수가 14점 상승해 ‘GPT-6.2 아스트라’와 동점을 기록했으며, 최신 ‘GPT-6.3 아스트라’와의 격차도 2점에 그쳤다.AI 성능 평가업체 아티피셜 애널리시스(AA)는 10일(현지시간) MS의 최신 모델 ‘MAI 코드 2.1’이 코딩 에이전트 지수(Coding Agent Index)에서 53점을 기록했다고 밝혔다. 지난달 17일 공개한 전작 ‘MAI 코드 2’는 39점이었다.앞서 MS",
+      "keywords": [
+        "AI Agent",
+        "Coding",
+        "GPT"
+      ],
+      "first_seen": "2026-12-12"
+    },
+    {
+      "id": "e64c9ad67313",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "[기고] 원가 검산, 품질 판정도 AI에 맡기려면...제조 AX의 세 가지 역설",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218342",
+      "date": "2026-12-12",
+      "summary": "■ 제조 AX, 도입 단계부터 확장을 고려해야 산업통상부는 지난달 'AI 팩토리 확산전략'을 발표하고 개별 공정의 AI 성과를 산업 생태계 전반으로 확대하겠다고 밝혔습니다.한국경영자총협회가 100인 이상 기업 395곳을 대상으로 이달 조사한 결과에서는 AI 결과물의 신뢰성과 정확성에 대한 우려(41.8%)가 도입 애로사항으로 꼽혔습니다.컨설팅 기업 캡제미니가 경영진 500명을 대상으로 한 조사에서도 5명 중 3명이 지난 1년간 소속 기업의 AI 지출이 예상이나 예산을 크게 웃돌았다고 답했습니다.AX를 검토하는 제조기업은 확장 비용과",
+      "keywords": [],
+      "first_seen": "2026-12-12"
+    },
+    {
+      "id": "cca4e12b45b2",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "GPT-6.2, 분자 구조 분석서 전문가 수준…프로그램도 직접 개발",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218367",
+      "date": "2026-12-12",
+      "summary": "오픈AI의 범용 AI 모델 ‘GPT-6.2 아스트라’가 생명과학 전문 소프트웨어 없이 일부 분자 구조 분석에서 전문가 수준의 성과를 거뒀다. 특히 분석에 필요한 GPU 프로그램을 직접 개발해 기존 전문 소프트웨어를 활용했을 때와 비교해 3차원 밀도 지도 재구성 시간을 평균 절반으로 줄였다.오픈AI는 10일(현지시간) 공식 블로그를 통해 GPT-6.2 아스트라 기반 AI 에이전트가 극저온 전자현미경(cryo-EM) 영상에서 분자의 3차원 구조를 재구성하고 원자 수준의 모델을 만드는 실험 결과를 공개했다.극저온 전자현미경은 생체 분자를",
+      "keywords": [
+        "AI Agent",
+        "GPT"
+      ],
+      "first_seen": "2026-12-12"
+    },
+    {
+      "id": "a5d1ed909efc",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "구글, '제미나이 4'로 수학 난제 해결…증명 코드만 17억8000만줄",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218371",
+      "date": "2026-12-12",
+      "summary": "구글이 ‘제미나이 4’와 다중 에이전트 시스템을 활용해 20여년간 이어진 수학 연구의 핵심 난제를 해결했다. AI는 새로운 증명 방법을 고안하고 오류와 반례를 찾는 작업에 참여했으며, 연구진은 17억8000만줄에 달하는 코드를 통해 증명의 정확성을 검증했다.구글 연구진은 지난 7일(현지시간) 아카이브(arXiv)를 통해 부울 함수(Boolean function)의 ‘대칭 q-안정성 추측(symmetric q-stability conjecture)’을 증명했다고 밝혔다.이 추측은 입력 데이터에 무작위 잡음이 섞였을 때 어떤 방식으로",
+      "keywords": [
+        "AI Agent",
+        "Gemini"
+      ],
+      "first_seen": "2026-12-12"
+    },
+    {
+      "id": "a2be4a805184",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "미니맥스, 암호 해독 능력에 ‘M4’ 기능 제한…중국 AI도 공개 수위 조절",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218365",
+      "date": "2026-12-12",
+      "summary": "미니맥스가 최신 AI 모델 ‘M4’를 개발하는 과정에서 암호 해독 능력이 자체 예상을 뛰어넘자, 일부 기능을 제한한 채 모델을 공개한 것으로 나타났다. 오픈소스 전략을 앞세워 온 중국 AI 기업들도 기술 악용을 막기 위해 모델 공개 범위를 조정하기 시작했다.미니맥스는 11일 성명을 통해 M4 개발 과정에서 암호학 등 일부 첨단 연구 분야의 성능이 내부 예상을 뛰어넘었다며, 기술 악용을 막기 위해 공개용 모델에서 일부 기능을 제한했다고 밝혔다.해당 기능을 유지한 내부 모델 ‘MIM(MiniMax Internal Model)’은 이날부",
+      "keywords": [
+        "Open Source"
+      ],
+      "first_seen": "2026-12-12"
+    },
+    {
+      "id": "638c07f79e79",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "미국 17개 주 실업보험 시스템 사이버 공격…메릴랜드 비상사태 선포",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218370",
+      "date": "2026-12-12",
+      "summary": "미국 최소 17개 주의 실업보험 시스템이 사이버 공격을 받아 7개 주 이상이 온라인 서비스를 중단했다. 메릴랜드주는 공격에 AI가 활용된 것으로 판단하고 이번 사태와 관련해 미국에서 처음으로 비상사태를 선포했다.웨스 무어 메릴랜드 주지사는 11일(현지시간) 공식 발표를 통해 최근 AI 기반 사이버 공격에 대응하기 위해 비상사태를 선포하고 주 방위군 사이버 전문 인력을 동원했다고 밝혔다. 주정부 실업보험 포털 ‘비컨(BEACON)’은 이용자 데이터와 시스템을 보호하기 위해 일시 중단된 상태다.AP는 주정부 관계자를 인용해 지난 4일부",
+      "keywords": [],
+      "first_seen": "2026-12-12"
+    },
+    {
+      "id": "fe0b8ff723df",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "머스크, 데이터센터 소음 막으려 20m 높이 방음벽 건설",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218373",
+      "date": "2026-12-12",
+      "summary": "일론 머스크 CEO가 미국 미시시피주 사우스헤이븐의 데이터센터 발전시설 주변에 높이 64피트(약 20m)의 대형 방음벽을 짓고 있다. 발전시설에서 발생하는 소음으로 인근 주민들의 민원과 소송이 이어지자, 대응에 나선 것이다.월스트리트저널(WSJ)은 11일(현지시간) 이 방음벽이 약 6층 건물 높이로, 미국·멕시코 국경 장벽의 최고 높이인 30피트(약 9m)의 두 배를 넘는다고 전했다. 산업시설이나 데이터센터 주변에 방음벽을 설치하는 사례는 있지만, 이 정도 높이는 이례적이다.방음벽은 스페이스X의 AI 사업 부문인 스페이스XSI가 운",
+      "keywords": [],
+      "first_seen": "2026-12-12"
+    },
+    {
+      "id": "5aeb39a56a35",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "챗GPT, 컴퓨터 상담 중 뇌졸중 의심 증세 포착…응급실 권고",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218366",
+      "date": "2026-12-12",
+      "summary": "챗GPT가 컴퓨터 문제를 상담하던 중 이용자의 뇌졸중 의심 증세를 포착하고 응급실 방문을 권고해 실제 치료로 이어진 사례가 나왔다. 의료 상담이 아닌 일상적인 기술 지원 대화에서도 AI가 건강 이상 징후를 발견했다는 점에서 주목된다.BBC는 10일(현지시간) 이스라엘의 60세 남성 A씨가 챗GPT와 컴퓨터 문제를 상담하던 중 챗GPT의 권고로 병원을 찾아 일과성 허혈 발작(TIA)을 겪은 사실을 확인했다고 전했다.A씨는 당시 자신이 생각하는 내용과 실제 입력하는 문장이 일치하지 않는 현상을 경험했다. 말할 때도 비슷한 문제가 나타났",
+      "keywords": [
+        "GPT"
+      ],
+      "first_seen": "2026-12-12"
+    },
+    {
+      "id": "8227642aaea1",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "오픈AI, 중국 본토 첫 자회사 설립…AI 기기 공급망 지원",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218364",
+      "date": "2026-12-12",
+      "summary": "오픈AI가 소비자용 AI 기기의 공급망 운영을 지원하기 위해 중국 본토에 첫 자회사를 설립했다. 중국에서 챗GPT 등 AI 서비스를 공식 이용할 수 없는 상황에서도, 하드웨어 생산을 뒷받침할 현지 법인을 마련한 것이다.로이터는 11일(현지시간) 오픈AI가 지난 10월12일 상하이 자유무역구에 ‘아오롄(Aolian) 상하이 공급망 관리 유한회사’를 등록했다고 전했다. 오픈AI 대변인은 해당 법인이 공급망 운영을 지원하기 위해 설립됐다고 확인했다.법인 등록 자료에 따르면 자본금은 50만위안(약 1억원)이며, 사업 범위에는 소프트웨어 개",
+      "keywords": [
+        "GPT"
+      ],
+      "first_seen": "2026-12-12"
+    },
+    {
+      "id": "a144fea9eaa6",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "[내면 지도 그리기] 46 Inner Mapping: 나를 찾는 지도",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218343",
+      "date": "2026-12-12",
+      "summary": "무엇을 좋아하며 살 것인가연말이 되면 으레 무언가를 정리하고 싶어집니다. 올해 하지 못한 일들을 셈하고, 내년에는 더 잘해야겠다고 다짐합니다. 하지만 가만히 들여다보면, 그 다짐 속에는 내가 무엇을 원하는지보다 무엇을 더 해야 하는지가 더 많이 담겨 있습니다.이번 연말에는 조금 다른 질문을 가지고 앉아 보면 어떨까요.무엇을 더 할 수 있는가가 아니라, 무엇을 좋아하며 살 것인가. 그리고 살아가면서 무엇을 좋아하게 될 것인가.다가오는 해에는 너무 많은 것을 바라기보다, 내게 소중한 것이 무엇인지 찬찬히 생각해봐도 좋겠습니다. 오래 좋",
+      "keywords": [],
+      "first_seen": "2026-12-12"
+    },
+    {
+      "id": "50e7630d51c5",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "[AI카툰] Bob, Senior IT guy - 밥, 그림 그리기는 너무 어려워",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218340",
+      "date": "2026-12-12",
+      "summary": "글·그림 Dr. Alf",
+      "keywords": [],
+      "first_seen": "2026-12-12"
+    },
+    {
+      "id": "a32c39c59eb8",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "미국, 첨단 AI ‘소프트 국유화’ 논의…정부 승인·연구 기밀화 거론",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218368",
+      "date": "2026-12-12",
+      "summary": "미국 국가안보 관리들과 주요 AI 기업들이 기업의 자율적인 안전 점검을 넘어, 정부가 최첨단 AI의 연구와 배포를 직접 통제하는 방안을 비공개로 논의 중인 것으로 알려졌다. 지난 9월 백악관 초지능 협약 등으로 이어진 안전 협력에서 나아가, 정부의 직접 통제와 이를 실행할 인력·보안 체계까지 논의되고 있다는 내용이다.악시오스는 11일(현지시간) 정부와 업계 관계자들을 인용해 이 같은 논의를 전했다. 첨단 AI 개발을 기밀 군사 연구나 현대판 ‘맨해튼 프로젝트’처럼 관리하는 방안으로, 일부 전문가들은 이를 ‘소프트 국유화(soft n",
+      "keywords": [
+        "Security"
+      ],
+      "first_seen": "2026-12-12"
+    },
+    {
+      "id": "0e3fb3a9b42e",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "베트남, 2027년까지 지붕형 태양광 5.63GW 보급 추진",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218323",
+      "date": "2026-12-12",
+      "summary": "베트남이 오는 2027년 말까지 전국 34개 성·시에 자가소비용 지붕형 태양광 발전설비 5.63기가와트(GW)를 보급하는 방안을 추진한다. 베트남 산업무역부는 전력 수요 증가에 대응해 지역별 설치 목표 배정안을 마련하고 전체 보급에 약 3조4500억원의 투자비가 필요할 것으로 추산했다.베트남 정부가 지난 1일(현지시간) 공개한 자료에 따르면 산업무역부는 지난달 20일 지방자치단체별 지붕형 태양광 보급 목표를 담은 결의안 초안을 베트남 정부에 제출했다.산업무역부는 내년 3월 말까지 2630메가와트(MW), 4월부터 연말까지 3000M",
+      "keywords": [],
+      "first_seen": "2026-12-12"
+    },
+    {
+      "id": "df161f2c8d43",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "정부, 국가직무능력표준 개발에 AI 활용 추진…전문가가 검토·승인",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218326",
+      "date": "2026-12-12",
+      "summary": "정부가 국가직무능력표준(NCS) 개발과 개선에 AI를 활용하는 방안을 추진한다. 채용공고와 논문, 법령 등을 바탕으로 AI가 초안을 작성하고 전문가가 검토·승인하는 방식으로 산업현장의 변화를 신속하게 반영한다는 계획이다.고용노동부와 한국산업인력공단은 10일 서울 중구에서 열린 '2026년 하반기 국가직무능력표준 활용확산협의회'에서 AI 기반 개발·개선 체계의 개념검증 결과를 공개했다.NCS는 직무 수행에 필요한 지식과 기술, 태도 등을 국가가 표준화한 것으로 학교 교육과 직업훈련, 국가자격 및 기업의 인적자원 관리 등에 활용된다.공",
+      "keywords": [],
+      "first_seen": "2026-12-12"
+    },
+    {
+      "id": "6b6394a8fbbb",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "[12월11일] \"2028년이면 인간 최고 전문가 능가\"...구체화하는 초지능의 시간표",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218338",
+      "date": "2026-12-12",
+      "summary": "앤트로픽 연구진이 AI 발전 속도를 조절하기 위한 추가 조치가 없다면, 2028년 말까지 AI가 대부분의 인지 작업에서 인간 최고 전문가를 월등하게 능가할 가능성이 50% 이상이라고 전망했습니다. 불과 2년 뒤의 이야기입니다. 특히 이번 연구에는 AI가 예상보다 빠르게 발전할 수 있다는 경고의 의미가 담겼습니다.앤트로픽은 10일(현지시간) 경제학 연구진이 작성한 '재귀적 자기개선과 AI 발전 속도(Recursive Self-Improvement and the Pace of AI Progress)'라는 논문을 공개했습니다.분석에 활용",
+      "keywords": [],
+      "first_seen": "2026-12-12"
+    },
+    {
+      "id": "a602d6a22901",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "오픈AI, 'GPT-6.3 아스트라' 출시...알트먼 \"우리가 돌아왔다\"",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218363",
+      "date": "2026-12-12",
+      "summary": "오픈AI가 코딩과 전문 업무, 멀티모달 능력을 강화하고 최대 24시간 자율적으로 작업할 수 있는 최신 플래그십 모델 'GPT-6.3 아스트라(Astra)'를 출시했다. 전작의 부진을 만회하기 위해 성능과 비용 효율성을 높이는 동시에 구독자의 사용 한도를 3배로 늘려 최고 성능 모델의 일상적인 활용을 유도한다는 전략이다.오픈AI는 11일(현지시간) 공식 블로그를 통해 GPT-6.3 아스트라를 공개했다. 지난달 17일 GPT-6.2 아스트라를 출시한 지 24일 만이다.알트먼 CEO는 출시 직후 X를 통해 \"이전 모델에 대해서는 양해를",
+      "keywords": [
+        "GPT"
+      ],
+      "first_seen": "2026-12-12"
+    },
+    {
+      "id": "8fedefaa3878",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "알트먼·빌 게이츠 여권 정보 노출…한국인 비자 신청서 9843건도 포함",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218362",
+      "date": "2026-12-12",
+      "summary": "샘 알트먼 오픈AI CEO와 빌 게이츠 마이크로소프트 공동 창업자, 영국 해리 왕자 부부 등의 여권·비자 정보가 6개국 출입국 시스템의 보안 허점으로 노출됐다는 조사 결과가 공개됐다. 에티오피아 전자비자 신청 자료에는 한국 국적 신청서 9843건도 포함됐으며, 영국 정부는 자국민 정보 노출 여부를 긴급 조사하고 있다.독립 보안 연구자 이턴 즈비어는 10일(현지시간) 런던에서 열린 ‘블랙햇 유럽’과 연구 결과 공개 글을 통해 나이지리아·에티오피아·피지·스리랑카·잠비아·가나의 출입국 시스템에서 취약점을 발견했다고 밝혔다. 그는 1년 넘",
+      "keywords": [
+        "Security"
+      ],
+      "first_seen": "2026-12-12"
+    },
+    {
       "id": "2e7622819152",
       "source": "huggingface",
       "source_name": "Hugging Face",
@@ -476,6 +783,123 @@
       "summary": "들어가며LINE Plus의 AI 전환(AI Transformation, 이하 AX)은 회의실이나 발표 자료 속 이야기로 그치지 않습니다. 개발자들이 매일 작성하는 코드와 Slack...",
       "keywords": [],
       "first_seen": "2026-12-11"
+    },
+    {
+      "id": "041adb55434a",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "icon": "🟢",
+      "title": "Introducing GPT‑6.3 Astra",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "date": "2026-12-11",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "keywords": [
+        "GPT"
+      ],
+      "first_seen": "2026-12-12"
+    },
+    {
+      "id": "0dc765870755",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "icon": "🟢",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "date": "2026-12-11",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "keywords": [
+        "GPT"
+      ],
+      "first_seen": "2026-12-12"
+    },
+    {
+      "id": "66b44a6694b9",
+      "source": "aws_ml",
+      "source_name": "AWS ML",
+      "icon": "🟠",
+      "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+      "date": "2026-12-11",
+      "summary": "Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic's managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway. We explain how it works and walk t",
+      "keywords": [
+        "AI Agent",
+        "Claude"
+      ],
+      "first_seen": "2026-12-12"
+    },
+    {
+      "id": "57545ea791bb",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "date": "2026-12-11",
+      "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+      "keywords": [],
+      "first_seen": "2026-12-12"
+    },
+    {
+      "id": "bb58d938e81a",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+      "link": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+      "date": "2026-12-11",
+      "summary": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
+      "keywords": [],
+      "first_seen": "2026-12-12"
+    },
+    {
+      "id": "fc96de1f4fe5",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Threads gets its own version of Instagram’s ‘Close Friends’",
+      "link": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/",
+      "date": "2026-12-11",
+      "summary": "Threads' new feature lets users share more personal or unfiltered posts with a select group of up to 50 people.",
+      "keywords": [],
+      "first_seen": "2026-12-12"
+    },
+    {
+      "id": "741d6d55d773",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "date": "2026-12-11",
+      "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+      "keywords": [],
+      "first_seen": "2026-12-12"
+    },
+    {
+      "id": "aa77599443c7",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "date": "2026-12-11",
+      "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+      "keywords": [
+        "Security"
+      ],
+      "first_seen": "2026-12-12"
+    },
+    {
+      "id": "83c744f8439f",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Jensen Huang had another bad day in Congress",
+      "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "date": "2026-12-11",
+      "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+      "keywords": [],
+      "first_seen": "2026-12-12"
     },
     {
       "id": "97b2d5c69774",
@@ -1497,6 +1921,18 @@
         "SDK/API"
       ],
       "first_seen": "2026-12-11"
+    },
+    {
+      "id": "500ed092ae32",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4",
+      "link": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4/",
+      "date": "2026-12-10",
+      "summary": "On February 4, our StrictlyVC event series returns with Astro Teller and Gideon Yu at the Googleplex.",
+      "keywords": [],
+      "first_seen": "2026-12-12"
     },
     {
       "id": "a224b4b43f34",
@@ -134470,11 +134906,6 @@
   ],
   "daily_stats": [
     {
-      "date": "2026-09-12",
-      "added": 48,
-      "total": 5523
-    },
-    {
       "date": "2026-09-13",
       "added": 32,
       "total": 5555
@@ -134918,6 +135349,11 @@
       "date": "2026-12-11",
       "added": 75,
       "total": 10080
+    },
+    {
+      "date": "2026-12-12",
+      "added": 33,
+      "total": 10113
     }
   ],
   "sources": {},
@@ -135065,39 +135501,44 @@
     {
       "week": "2026-W50",
       "keywords": {
-        "AI Agent": 77,
+        "AI Agent": 82,
+        "GPT": 25,
+        "Security": 24,
         "Automation": 22,
-        "Security": 21,
-        "GPT": 18,
-        "Claude": 17,
-        "Gemini": 13,
-        "Coding": 12,
+        "Claude": 18,
+        "Gemini": 14,
+        "Coding": 13,
         "SDK/API": 11,
-        "Open Source": 6,
+        "Open Source": 8,
+        "Generative AI": 6,
+        "Robotics": 6,
         "Video AI": 6,
         "Speech/Audio": 5,
         "Enterprise AI": 5,
-        "Cloud/DevOps": 5,
-        "Generative AI": 5,
-        "Robotics": 5
+        "Cloud/DevOps": 5
       }
     }
   ],
   "source_stats": {
     "huggingface": {
       "total": 255,
-      "recent_7d": 20,
+      "recent_7d": 16,
       "recent_30d": 28
     },
     "techcrunch": {
-      "total": 2890,
-      "recent_7d": 123,
-      "recent_30d": 163
+      "total": 2898,
+      "recent_7d": 111,
+      "recent_30d": 171
     },
     "aitimes": {
-      "total": 4956,
-      "recent_7d": 222,
-      "recent_30d": 282
+      "total": 4978,
+      "recent_7d": 214,
+      "recent_30d": 304
+    },
+    "lycorp": {
+      "total": 64,
+      "recent_7d": 1,
+      "recent_30d": 1
     },
     "toss": {
       "total": 86,
@@ -135105,39 +135546,34 @@
       "recent_30d": 2
     },
     "openai": {
-      "total": 448,
-      "recent_7d": 21,
-      "recent_30d": 27
+      "total": 450,
+      "recent_7d": 15,
+      "recent_30d": 29
     },
     "google_ai": {
       "total": 104,
-      "recent_7d": 12,
+      "recent_7d": 9,
       "recent_30d": 14
     },
     "meta_eng": {
       "total": 58,
-      "recent_7d": 6,
+      "recent_7d": 5,
       "recent_30d": 6
     },
     "aws_ml": {
-      "total": 680,
-      "recent_7d": 35,
-      "recent_30d": 36
+      "total": 681,
+      "recent_7d": 36,
+      "recent_30d": 37
     },
     "nvidia_ai": {
       "total": 249,
-      "recent_7d": 8,
+      "recent_7d": 3,
       "recent_30d": 22
     },
     "deepmind": {
       "total": 94,
       "recent_7d": 1,
       "recent_30d": 4
-    },
-    "lycorp": {
-      "total": 64,
-      "recent_7d": 1,
-      "recent_30d": 1
     },
     "woowahan": {
       "total": 10,
@@ -135151,10 +135587,10 @@
     },
     "yozm": {
       "total": 176,
-      "recent_7d": 13,
+      "recent_7d": 0,
       "recent_30d": 13
     }
   },
-  "last_updated": "2026-12-11",
-  "total_articles": 10080
+  "last_updated": "2026-12-12",
+  "total_articles": 10113
 }
