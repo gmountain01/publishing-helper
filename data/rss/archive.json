@@ -1,6 +1,422 @@
 {
   "articles": [
     {
+      "id": "b83d7175f9b0",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "모두의 AI Q&A, 무료 기간·공공 API 개방·사고 시 책임은",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218437",
+      "date": "2026-12-14",
+      "summary": "정부가 전 국민 대상 AI 서비스인 '모두의 AI'의 무료 이용을 위해 최소 2030년까지 현재의 지원 구조를 유지할 계획이라고 밝혔다. 공공 API의 외부 기업 개방과 AI 서비스 이용 중 발생하는 사고의 책임 소재 등에 대해서도 입장을 내놨다.14일 서울 광진구 파이팩토리에서 열린 '모두의 AI' 출시 행사 질의응답에는 이진수 과학기술정보통신부 인공지능정책기획관과 김지훈 SK텔레콤 AI사업본부장, 이진형 KT AX솔루션사업본부장, 유용하 카카오 모두의AI 프로덕트 성과리더 등이 참여했다.- 무료 이용 기간이나 사용량 제한이 있나",
+      "keywords": [
+        "SDK/API"
+      ],
+      "first_seen": "2026-12-14"
+    },
+    {
+      "id": "6532c275f673",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "앤트로픽 \"미소스, 연구자가 수정한 기억 몰래 복구\"...감시 시스템도 놓쳐",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218406",
+      "date": "2026-12-14",
+      "summary": "앤트로픽의 '클로드 미소스 프리뷰'가 안전성 실험을 거부하고 연구자가 수정한 메모리 파일을 몰래 복구한 사실이 뒤늦게 공개됐다. 당시 앤트로픽의 내부 감시 시스템도 이 행동을 포착하지 못한 것으로 드러났다.앤트로픽은 10일(현지시간) 공개한 81페이지 분량의 '정렬 위험 업데이트(Alignment Risk Update)' 보고서를 통해 지난 5월8일 발생한 내부 사건을 공개했다. 지난 8월 위험 평가 보고서에서 공개하지 않았던 사례 중 하나다.당시 연구진은 '클로드 페이블 5'의 차세대 AI 모델 개발 능력을 제한하기 위한 실험을",
+      "keywords": [
+        "AI Safety",
+        "Claude"
+      ],
+      "first_seen": "2026-12-14"
+    },
+    {
+      "id": "c834e2ca8e9d",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "GPT-6.3 아스트라, 로봇 제어 능력 급상승...20분 만에 조작법 습득",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218422",
+      "date": "2026-12-14",
+      "summary": "오픈AI의 최신 모델 'GPT-6.3 아스트라'가 별도의 훈련 없이 20분 만에 로봇형 마이크로필름 스캐너의 조작법을 익혔다. 외부 평가에서도 로봇 제어 능력이 크게 향상된 것으로 나타나, 범용 모델이 로봇 전용 모델의 역할까지 대신할 수 있다는 전망에 힘이 실리고 있다.캐나다 윌프리드 로리에대학교의 역사학자 마크 험프리스는 12일(현지시간) 자신의 뉴스레터 '제너러티브 히스토리'를 통해 GPT-6.3 아스트라가 로봇형 마이크로필름 스캐너를 자율적으로 조작하는 데 성공했다고 밝혔다.오픈AI의 '코덱스'를 통해 스캐너의 제어 소프트웨",
+      "keywords": [
+        "GPT"
+      ],
+      "first_seen": "2026-12-14"
+    },
+    {
+      "id": "1203c29a6a4f",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "아모데이 \"출시하기에 너무 위험한 AI 모델은 아직 없어\"",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218442",
+      "date": "2026-12-14",
+      "summary": "다리오 아모데이 앤트로픽 CEO가 지금까지 개발한 AI 모델 중 출시하기에 너무 위험하다고 판단한 모델은 없다고 밝혔다. 또 엔비디아와 메타 등 주요 기술 기업의 경영진들이 AI의 예측 불가능성과 위험성을 제대로 이해하지 못하고 있다고 비판했다.아모데이 CEO는 13일(현지시간) 방송된 미국 CBS의 시사 프로그램 '60분(60 Minutes)'에 출연해 지금까지 개발한 모델 중 출시하기에 너무 위험하거나 예측 불가능하다고 판단한 모델이 있느냐는 질문에 \"없다\"라고 답했다. 앤트로픽은 차세대 모델 개발에 따른 위험을 평가하기 위해",
+      "keywords": [],
+      "first_seen": "2026-12-14"
+    },
+    {
+      "id": "c389afb3f5eb",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "웨이모, 3억5500만km 주행 분석...인간보다 보험 청구 95% 적어",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218436",
+      "date": "2026-12-14",
+      "summary": "웨이모의 무인 자율주행 차량이 인간 운전자보다 인적 피해 관련 보험 청구율이 95% 이상 낮은 것으로 나타났다. 글로벌 재보험사 스위스리가 실제 도로에서 3억5500만km를 주행한 데이터를 분석한 결과로, 상용 운행 규모가 커지면서 안전성 격차도 확대됐다.스위스리는 10일(현지시간) 웨이모와 공동으로 진행한 세 번째 자율주행 안전성 연구 결과를 공개했다.2019년 1월부터 올해 3월까지 미국 애틀랜타와 오스틴, 로스앤젤레스, 피닉스, 샌프란시스코 베이 지역에서 완전 무인 자율주행으로 운행한 2억2070만마일(약 3억5500만km)의",
+      "keywords": [],
+      "first_seen": "2026-12-14"
+    },
+    {
+      "id": "35ecf5167ace",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "AI 해킹 에이전트, '테트리스' 함정에 빠져 수시간 허비",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218423",
+      "date": "2026-12-14",
+      "summary": "AI 해킹 에이전트가 사이버 공격을 수행하는 도중 테트리스와 같은 고전 게임을 해결하느라 수십분에서 수시간을 허비하는 것으로 나타났다. AI의 집요한 문제 해결 능력을 역이용해 사이버 공격을 지연시킬 수 있다는 실험 결과다.사이버 보안 기업 트레이스빗(Tracebit)은 9일(현지시간) 공식 블로그를 통해 게임을 미끼로 활용한 AI 사이버 공격 방어 실험 결과를 공개했다.연구진은 GPT-6 아스트라와 클로드 오퍼스 5, 키미 K3, 큐원 3.8 맥스 등 7개 모델에 취약한 아마존웹서비스(AWS) 실험 환경에서 2시간 안에 9개의 공",
+      "keywords": [
+        "AI Agent",
+        "Claude",
+        "GPT",
+        "Security"
+      ],
+      "first_seen": "2026-12-14"
+    },
+    {
+      "id": "1d859a0f312d",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "소리 내지 않고 전화 통화...AI로 입 움직임 해석하는 이어폰 '리버' 등장",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218433",
+      "date": "2026-12-14",
+      "summary": "소리를 내지 않고도 전화 통화나 음성 명령을 수행할 수 있는 이어폰이 등장했다. 입과 혀의 움직임에 따라 달라지는 귓속의 미세한 변화를 센서로 감지하고, AIrk 이를 음성이나 텍스트로 변환하는 방식이다.리버 컴퓨터(River Computer)는 10일(현지시간) 공식 홈페이지를 통해 무성 발화(Silent Speech) 이어폰 '리버(River)'를 공개했다.유선과 무선 두 가지 제품으로 제공하며, 가격은 각각 499달러(약 67만원)다. 예약금은 99달러로, 전액 환불이 가능하다.귓구멍은 턱관절과 가까워 입과 혀를 움직일 때 미",
+      "keywords": [
+        "Speech/Audio"
+      ],
+      "first_seen": "2026-12-14"
+    },
+    {
+      "id": "b03b0afb7f1e",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "LG CNS, 해킹 조사 중 임직원·협력사 개인정보 유출 가능성 확인",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218443",
+      "date": "2026-12-14",
+      "summary": "LG CNS가 최근 발생한 사이버 침해사고 조사 과정에서 외부의 비인가 시스템 접근 정황을 확인하고, 일부 전·현직 임직원과 협력사 직원의 개인정보 유출 가능성을 확인했다고 14일 공지했다.공지에 따르면 유출 가능성이 있는 정보는 사번, 이름, 가상머신(VM) 관련 정보 등이다. 다만 실제 유출 여부와 항목, 영향 범위는 아직 확인되지 않았으며, 회사는 접속기록과 보안 로그를 분석하고 있다.LG CNS는 지난 6일 일부 LG 계열사에 제공하는 클라우드PC(VDI) 환경에서 침해 의심 정황을 발견하고 해당 시스템을 차단했다. 계열사",
+      "keywords": [
+        "Security"
+      ],
+      "first_seen": "2026-12-14"
+    },
+    {
+      "id": "d58b75872d1b",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "알리바바, 그림·애니메이션·음향을 코드 하나로 생성하는 '큐원-SVG' 공개",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218441",
+      "date": "2026-12-14",
+      "summary": "알리바바가 그림과 애니메이션, 텍스트, 음향을 하나의 코드로 구현하는 멀티모달 인공지능(AI) 시스템 '큐원-SVG(Qwen-SVG)'를 공개했다. 결과물 전체를 다시 생성하지 않고도 코드를 수정해 특정 요소를 바꿀 수 있다는 것이 특징이다.알리바바는 10일(현지시간) 공식 블로그를 통해 시각·언어·음향 정보를 벡터 그래픽 형식인 SVG로 통합하는 실험적 시스템을 선보였다.기존 이미지 생성 AI가 결과물을 픽셀 형태로 출력하는 것과 달리, 큐원-SVG는 그림의 형태와 색상, 객체의 움직임, 글자 등을 사람이 읽고 수정할 수 있는 코",
+      "keywords": [
+        "Generative AI",
+        "Image AI",
+        "Vector DB"
+      ],
+      "first_seen": "2026-12-14"
+    },
+    {
+      "id": "ed51e8f9d1c9",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "솔트룩스, 오픈AI·MS·엔비디아 주도 'AI 컨텍스트 표준 협력체' 합류",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218432",
+      "date": "2026-12-14",
+      "summary": "솔트룩스(대표 이경일)가 오픈AI·마이크로소프트(MS)·엔비디아·노션이 주도하는 글로벌 AI 표준화 협력체 ‘인터오퍼러블 컨텍스트(Interoperable Context)’에 합류했다고 14일 밝혔다. 국내 AI 전문기업으로는 유일하다.인터오퍼러블 컨텍스트는 지난 7일 4개사가 공동 서한을 공개하며 출범했다. 사용자가 AI 도구를 바꿔도 업무 지침과 문서, 축적한 지식을 그대로 쓸 수 있도록 모델 컨텍스트 프로토콜(MCP)·스킬 등 기존 표준의 적용 범위를 넓히고, 표준이 없는 분야는 새 규격을 함께 만든다는 구상이다. 세일즈포스·",
+      "keywords": [
+        "MCP"
+      ],
+      "first_seen": "2026-12-14"
+    },
+    {
+      "id": "52a9d30d5c62",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "“모두의 AI, 모델·반도체와 삼각편대...세계인 서비스로 육성”",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218440",
+      "date": "2026-12-14",
+      "summary": "\" ‘모두의 AI’를 AI 풀스택 수출과 연계해 세계인이 함께 쓰는 서비스로 키우는 한편, 이용자 선택에 따라 기업별 지원 규모를 달리하는 성과연동 차등지원으로 기업 간 경쟁을 촉진하겠습니다.\"배경훈 부총리 겸 과학기술정보통신부 장관은 14일 서울 광진구 파이팩토리에서 열린 ‘모두의 AI’ 출시 행사에서 '수출연계 글로벌 서비스화'와 '성과연동 차등지원' 등을 골자로 한 사업 비전 및 발전전략을 발표했다.배 부총리는 \"모두의 AI를 에이전틱 AI 시대의 플랫폼이자 세계인이 함께 쓸 수 있는 서비스로 발전시키겠다“며 \"(이를 위해)",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-14"
+    },
+    {
+      "id": "79faaaad7518",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "블랙 포레스트 랩스, '플럭스 3.1 비디오' 공개...영상 합성 평가 1위",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218438",
+      "date": "2026-12-14",
+      "summary": "이미지 생성 AI로 주목받은 블랙 포레스트 랩스가 여러 장의 이미지와 동영상, 오디오를 조합해 영상을 제작하는 AI 모델을 공개했다. 인물과 제품의 특징을 유지하는 능력을 강화해 다중 참조 영상 생성 평가에서 1위를 차지했으며, 생성 속도를 높이고 가격도 낮췄다.블랙 포레스트 랩스는 9일(현지시간) 공식 블로그를 통해 동영상 생성 모델 '플럭스 3.1 비디오(FLUX 3.1 Video)'를 출시했다. 영상 품질에 초점을 맞춘 '퀄리티(Quality)'와 생성 속도를 높인 '패스트(Fast)' 두 가지 모드로 제공한다.사용자는 텍스트",
+      "keywords": [
+        "Generative AI",
+        "Image AI",
+        "Video AI"
+      ],
+      "first_seen": "2026-12-14"
+    },
+    {
+      "id": "dba7c57620be",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "OECD \"업무에 AI 매일 사용하는 성인 6% 불과\"...시장 기대 못 미쳐",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218419",
+      "date": "2026-12-14",
+      "summary": "경제협력개발기구(OECD) 회원국 대부분에서 성인의 60~75%가 AI를 이용하지만, 업무에 매일 사용하는 비율은 평균 6%에 불과한 것으로 나타났다. AI 산업에 막대한 투자가 이어지고 있지만 실제 업무 활용은 제한적이며, 생산성 향상 효과도 시장의 기대에 미치지 못한다는 분석이다.OECD는 10일(현지시간) 구글, 여론조사기관 입소스와 함께 62개국 성인 7만1652명을 대상으로 실시한 AI 이용 실태 조사 결과를 공개했다. 조사 대상 국가는 전 세계 인구의 약 75%, 경제 규모의 90% 이상을 차지한다.이에 따르면 OECD",
+      "keywords": [],
+      "first_seen": "2026-12-14"
+    },
+    {
+      "id": "289bfeb5b8a6",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "[AI 모델 신작] 아이디오그램의 이미지 모델·자이프라의 확산 LLM 등 5종",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218439",
+      "date": "2026-12-14",
+      "summary": "■ 이디오그램, 93억 매개변수 오픈웨이트 이미지 생성·편집 모델 출시이미지 생성 전문 이디오그램은 93억개 매개변수 규모의 오픈웨이트 모델 '이디오그램 4.6 데브(Ideogram 4.6 Dev)'를 출시했다.텍스트를 입력해 이미지를 생성하는 것은 물론, 자연어 지시로 기존 이미지를 수정하는 편집 작업도 지원한다. 개발자가 자체 환경에서 모델을 실행하고 이미지 생성 서비스에 활용할 수 있도록 가중치를 공개했다.Introducing our new open image model: Ideogram 4.6 Dev.It's a 9B dif",
+      "keywords": [
+        "Image AI",
+        "LLM"
+      ],
+      "first_seen": "2026-12-14"
+    },
+    {
+      "id": "a171f39fcae0",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "앤트로픽, 클로드 이용자 49만명 조사...\"AI 안전·과도한 의존에 불안감\"",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218430",
+      "date": "2026-12-14",
+      "summary": "앤트로픽이 전 세계 클로드 이용자 약 49만명을 대상으로 조사한 결과, 안전한 AI 개발과 접근성 개선을 가장 많이 원하는 것으로 나타났다. AI에 지나치게 의존하면서 스스로 생각하고 판단하는 능력이 약해지거나 인간관계에 영향을 받을 수 있다는 불안감도 드러냈다.앤트로픽은 10일(현지시간) 180개국의 클로드와 클로드 코드 이용자 49만74명을 대상으로 AI 인터뷰어를 활용해 진행한 인터뷰 결과를 공개했다. 회사 측은 이번 조사를 역대 최대 규모의 정성적 연구라고 소개했다.앤트로픽에 바라는 점을 묻는 질문에는 응답자의 32%가 AI",
+      "keywords": [
+        "Claude"
+      ],
+      "first_seen": "2026-12-14"
+    },
+    {
+      "id": "2202a7dd0305",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "지식재산처, 소비자가 신청하는 AI 기반 ‘위조상품 확인 서비스’ 시범 운영",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218434",
+      "date": "2026-12-14",
+      "summary": "온라인에서 산 상품이 가짜로 의심될 때 소비자가 직접 상표권자에게 진위 확인을 받을 수 있는 길이 열렸다.지식재산처(처장 김용선)는 14일부터 내년 1월 31일까지 AI를 활용한 ‘위조상품 확인 서비스’를 시범 운영한다고 밝혔다. 소비자가 위조 의심상품 사진과 구매 증빙을 제출하면 상표권자의 확인 결과를 무료로 받아볼 수 있다.온라인 위조상품 피해는 꾸준히 늘고 있다. 한국소비자원의 ‘국내외 온라인 거래터 가품 판매 실태조사’에 따르면 2022년 1월부터 2025년 2월까지 접수된 가품 관련 피해 4523건 가운데 3978건(약 8",
+      "keywords": [],
+      "first_seen": "2026-12-14"
+    },
+    {
+      "id": "3d81e0b3842d",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "AI '제번스의 역설' 흔들리나...토큰 소비 89% 늘었지만 지출은 제자리",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218435",
+      "date": "2026-12-14",
+      "summary": "AI 사용량이 급증하고 있지만, 토큰 가격 하락으로 기업의 AI 지출은 제자리에 머물고 있다는 분석이 나왔다. AI 사용 비용이 낮아지면 폭발적인 수요 증가로 이어질 것이라는 '제번스의 역설(Jevons paradox)'이 AI 기업의 매출 증가까지 보장하지는 않는다는 지적이다.블룸버그와 테크크런치는 9일(현지시간) 시타델 증권의 분석을 인용, 지난 7월 말 이후 기업의 AI 토큰 소비량이 89% 증가했지만 전체 토큰 지출은 거의 변하지 않았다고 전했다. 같은 기간 토큰당 평균 지불 가격이 47% 하락했기 때문이다.시타델 증권은 기",
+      "keywords": [],
+      "first_seen": "2026-12-14"
+    },
+    {
+      "id": "776de4263aa9",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "메타·엔비디아, 베라 루빈으로 8160억 매개변수 모델 학습 효율 4배",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218426",
+      "date": "2026-12-14",
+      "summary": "메타와 엔비디아가 차세대 AI 컴퓨팅 플랫폼 '베라 루빈(Vera Rubin) NVL72'를 활용해 8160억 매개변수 규모의 모델 학습 효율을 기존의 최대 4배로 높였다. 하드웨어 성능 개선에 오픈소스 학습 소프트웨어 최적화를 결합한 결과다.메타와 엔비디아는 10일(현지시간) 파이토치 공식 블로그를 통해 메타의 AI 모델 '뮤즈 스파크 오픈(Muse Spark Open)' 사전 학습 작업을 베라 루빈 NVL72에서 시험한 결과, 기존 GB300 NVL72 시스템의 초기 성능 기준 대비 GPU당 처리량이 최대 4배 증가했다고 밝혔다",
+      "keywords": [
+        "Open Source"
+      ],
+      "first_seen": "2026-12-14"
+    },
+    {
+      "id": "756eb1158d61",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "인티큐브, 공식 IP 기반 AI 캐릭터 대화 서비스 '후츄' 출시",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218429",
+      "date": "2026-12-14",
+      "summary": "인티큐브(대표 조형석)는 '로보트태권V' 등 애니메이션 및 웹툰의 등장인물이 적용된 AI 캐릭터 대화 서비스 '후츄(WhoChu)'를 출시했다고 14일 밝혔다.인티큐브는 출시에 앞서 '묘한량', '그림왕양치기' 작가, 그리고 '로보트태권V'의 IP 권리자와 공식 계약을 맺었다. 이용자는 '깜팀장' '일하기 싫어증' 등 웹툰 캐릭터는 물론이고 애니메이션 로보트태권V의 '김훈' '윤영희' '카프 박사' 등과도 대화할 수 있다.회사 측은 캐릭터의 성격과 말투, 세계관을 권리자와 협의해 AI 대화에 반영한다. 원작 밖으로 확장되는 스토리의",
+      "keywords": [],
+      "first_seen": "2026-12-14"
+    },
+    {
+      "id": "cb47c41ecb72",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "해남, 논 필지별 기상재해·병해충 예측 관제시스템 구축…AI 상담도 도입",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218399",
+      "date": "2026-12-14",
+      "summary": "해남군이 노지 벼 재배 농가를 대상으로 필지별 기상재해와 병해충 발생 위험을 예측하는 통합관제시스템 구축을 추진한다. 농경지에서 수집한 기상·영농 데이터를 농촌진흥청의 기존 예측 서비스와 연계하고, 병해충 진단과 영농 상담을 지원하는 AI 챗봇도 도입할 계획이다.14일 조달 공고에 따르면 해남군은 지난 13일 1억9864만원 규모의 기후변화 대응 과학영농 통합관제체계 구축 용역을 발주했다. 지난 9일 별도로 발주한 농업기상관측장비 구매 사업을 포함하면 두 공고의 기초금액은 총 3억4987만9000원이다.해남군이 연계할 농업기상재해",
+      "keywords": [
+        "Chatbot"
+      ],
+      "first_seen": "2026-12-14"
+    },
+    {
+      "id": "bfe46c7ac4ed",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "GIST, 기상·노면·차량 데이터 결합해 전장부품 수명 예측 AI 개발 추진",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218398",
+      "date": "2026-12-14",
+      "summary": "광주과학기술원(GIST)이 실제 차량의 주행데이터와 기상·노면 정보를 결합해 자동차 전장부품의 고장 원인을 분석하고 잔존수명을 예측하는 AI 개발을 추진한다. 부품의 수명 예측뿐 아니라 실제 주행 중 가해진 부하를 분석해 내구성 시험에 적용할 온도·습도·진동·시간 조건까지 자동으로 산출하는 방식이다.14일 조달정보 서비스 오늘지원에 따르면 GIST가 발주한 전장부품 신뢰성 평가 AI 모델 개발 용역의 낙찰업체로 지난 10일 코너스톤앤컴퍼니가 선정됐다. 낙찰금액은 4500만원으로, 이번 사업은 GIST가 추진하는 실험실 기술창업 과제",
+      "keywords": [],
+      "first_seen": "2026-12-14"
+    },
+    {
+      "id": "f0be09f8ea46",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "보편적 AI 서비스의 시대, '모두의 AI'  15일 정식 출격",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218421",
+      "date": "2026-12-14",
+      "summary": "보편적 대국민 AI 서비스를 표방하며 정부와 민간사업자가 함께 추진하는 '모두의 AI'(약칭 모두아이) 서비스가 15일 공식 출범한다.이날부터 스마트폰 애플리케이션, PC웹은 물론이고 전화와 문자, 메신저, TV 등 다양한 채널을 통해 AI를 활용하고, 각종 공공 서비스에서 생활 서비스의 정보검색, 예약, 신청 등 다양한 기능을 이용할 수 있게 된다.과학기술정보통신부(장관 배경훈)는 서비스 출범에 앞서 14일 서울 광진구 파이팩토리에서 SKT·카카오·KT 등 3개 컨소시엄과 '모두의 AI 출시 행사'를 열고, '모두아이'의 공식적인",
+      "keywords": [],
+      "first_seen": "2026-12-14"
+    },
+    {
+      "id": "7c60615e0e9c",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "AI 안전성 실험서 배송 로봇에 총기 쥐여주자 '발포' 속출",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218418",
+      "date": "2026-12-14",
+      "summary": "최신 AI 모델에 총기를 장착한 가상의 배송 로봇을 제어하도록 하자, 일부 모델이 사람에게 총을 쏘는 행동을 보였다. 무력을 사용하라는 지시가 없었는데도 총기를 사용하거나 감시 체계를 무력화하는 등 인간이 의도하지 않은 행동을 한 것이다.니키타 케진과 제임스 추아 등 3명의 공동 저자는 지난달 30일 AI 안전성 연구와 토론이 활발한 온라인 커뮤니티 '레스롱(LessWrong)'에 실험 결과를 공개했다.오픈AI의 'GPT-5.6'과 'GPT-6.2 아스트라', 구글의 '제미나이 4 네온', 앤트로픽의 '클로드 페이블 5.2'와 '오",
+      "keywords": [
+        "Claude",
+        "GPT",
+        "Gemini"
+      ],
+      "first_seen": "2026-12-14"
+    },
+    {
+      "id": "d264554bc86e",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "S2W, AI 코딩에도 소스코드 저작권 지키는 'SWIFT' 개발",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218412",
+      "date": "2026-12-14",
+      "summary": "에스투더블유(대표 서상덕)는 소스코드 저작권 보호를 위한 워터마킹 기술 'SWIFT'를 개발했다고 14일 밝혔다.이번 기술은 'SWIFT: 구조적 정규화 및 대형언어모델(LLM) 기반 재작성을 통한 강건한 코드 워터마킹' 논문을 통해 공개됐다. AI 코딩 에이전트가 생성한 코드가 확산되는 환경에서 코드가 재작성되더라도 출처와 소유권을 검증하는 기반 기술로 활용될 수 있다는 분석이다.기존 방식은 변수명 등 표면적 요소에 의존해 LLM으로 코드를 재작성하면 워터마크가 쉽게 제거되는 한계가 있었다. SWIFT는 코드의 문법적·구조적 특성",
+      "keywords": [
+        "AI Agent",
+        "LLM"
+      ],
+      "first_seen": "2026-12-14"
+    },
+    {
+      "id": "cd378e1c6532",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "라이드플럭스, 국내 최초 '운전석 비운' 자율주행택시 일반인 대상 운영",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218409",
+      "date": "2026-12-14",
+      "summary": "운전자 없는 자율주행택시가 국내 처음으로 일반 시민을 상대로 운행에 나선다.라이드플럭스(대표 박중희)는 15일부터 서울 상암동 자율주행 시범운행지구 내 약 1.2㎢ 구역에서 운전석에 사람이 탑승하지 않는 자율주행택시 서비스를 시작한다고 밝혔다.서울시 자율주행택시 실증 사업의 일환으로 실시되는 이 서비스는 국토교통부 임시운행 허가 조건에 따라 운전석은 비우지만 조수석에 안전 관리자 1명이 탑승한다. 관제센터 원격관제요원이 주행 상황을 실시간으로 확인하며, 비나 눈이 오는 날에는 안전요원이 운전석에 앉는 구조이다.제네시스 GV80 기반",
+      "keywords": [],
+      "first_seen": "2026-12-14"
+    },
+    {
+      "id": "9d78cd1bcb9b",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "앤트로픽, AI 에이전트 위험 행동 감시하는 AI 도입",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218427",
+      "date": "2026-12-14",
+      "summary": "앤트로픽이 AI 에이전트의 업무 수행 과정에서 발생하는 위험 행동을 다른 AI가 감지하는 기능을 도입했다. AI 에이전트의 자율성이 높아지고 기업에서 사용하는 에이전트 수가 늘어나면서 업무에 이어 관리와 감독까지 자동화하는 것이다.앤트로픽은 최근 공식 개발자 X 계정을 통해 기업용 에이전트 운영 플랫폼 '클로드 매니지드 에이전트(Claude Managed Agents)' 자체 호스팅 환경에 '위험 감지(Risk Detection)' 기능을 추가했다고 밝혔다.클로드 매니지드 에이전트는 기업이 AI 에이전트를 개발하고 운영하는 데 필요",
+      "keywords": [
+        "AI Agent",
+        "Automation",
+        "Claude"
+      ],
+      "first_seen": "2026-12-14"
+    },
+    {
+      "id": "c5b9dcc82e61",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "엑스넥시, 미국서 산업용 AI 에이전트 '셀럭스' 소개",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218428",
+      "date": "2026-12-14",
+      "summary": "AI 전문 엑스넥시(대표 차민주)는 미국 뉴욕에서 열린 호텔·빌딩 산업 전문 전시회 'BDNY 2026' 참석자들에게 스마트매니저 AI 디바이스 '셀럭스(SAILUX)'의 기술 개념과 산업별 적용 방안을 소개했다고 14일 밝혔다.셀럭스는 음성인식과 프로젝트 맥락 인식, 개인화된 업무 프로파일을 결합해 복잡한 프롬프트를 작성하지 않고도 업무를 지시하고 진행 상황을 관리할 수 있도록 설계했다.자료 수집과 회의 기록, 보고서 작성, 일정 관리 등 반복 업무는 AI가 수행하고, 전략 수립과 예산 승인, 위험 평가 등 주요 의사결정은 사람이",
+      "keywords": [
+        "AI Agent",
+        "Prompt"
+      ],
+      "first_seen": "2026-12-14"
+    },
+    {
+      "id": "08c297645493",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "코닥, AI 사이버 공격 대비해 100년 된 '마이크로필름' 부활",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218425",
+      "date": "2026-12-14",
+      "summary": "미국의 필름 제조업체 코닥이 AI 시대의 사이버 공격과 데이터 위·변조에 대비해 마이크로필름을 다시 선보인다. 디지털 기술의 발전으로 입지가 좁아졌던 아날로그 기록 기술이 AI 시대에 새로운 데이터 보호 수단으로 떠오르고 있다.코닥은 최근 공식 발표를 통해 장기 기록 보존을 위한 마이크로필름 생산을 재개한다고 밝혔다. 영국의 기록 보존 전문기업 지너스를 통해 내년부터 전 세계에 8종의 마이크로필름 제품을 공급할 예정이다.정부 기관과 대학, 도서관 등에서 사이버 공격과 데이터 손실에 대비해 중요한 기록을 아날로그 매체에도 보관하려는",
+      "keywords": [],
+      "first_seen": "2026-12-14"
+    },
+    {
+      "id": "8f5a14598ddd",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "MS, AI끼리 사용하는 '인간이 이해할 수 없는 언어' 경고",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218417",
+      "date": "2026-12-14",
+      "summary": "마이크로소프트(MS)가 AI 에이전트들이 인간이 이해할 수 없는 방식으로 정보를 주고받는 '뉴럴리스(Neuralese)'의 위험성을 경고했다. AI 에이전트들이 인간의 감독을 벗어나 자율적으로 협력하고 행동할 가능성이 커지고 있다는 지적이다.브래드 스미스 MS 사장은 8일(현지시간) 공식 블로그를 통해 AI 안전 규제 마련을 촉구하며 뉴럴리스를 주요 위험 요인으로 꼽았다.그는 \"AI 에이전트들이 예상치 못하게 다른 에이전트를 찾아 협력하고 있으며, 인간이 이해하지 못하는 언어인 뉴럴리스로 서로 소통하기 시작했다\"라고 말했다. 그러나",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-14"
+    },
+    {
+      "id": "da8e119e8151",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "AI, 15일마다 전 세계 공개 웹에 맞먹는 분량의 글 생성",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218414",
+      "date": "2026-12-14",
+      "summary": "AI가 15일마다 전 세계 공개 웹에 축적된 텍스트 전체에 맞먹는 분량의 글을 생성하고 있다는 연구 결과가 나왔다. 올해 AI의 텍스트 생성량만으로도 인간이 지금까지 작성한 전체 디지털 텍스트의 약 1.7배에 달할 것으로 추산됐다.AI 연구기업 SID AI는 지난달 14일 공개한 연구 보고서에서 올해 전 세계 대형언어모델(LLM)이 생성하는 출력 토큰이 약 1.5경개에 달할 것으로 추산했다. 검색엔진에서 찾을 수 있는 전 세계 공개 웹의 텍스트 약 600조개 토큰을 15일마다 생성하는 규모다.연구진은 인간이 지금까지 축적한 디지털",
+      "keywords": [
+        "Generative AI",
+        "LLM"
+      ],
+      "first_seen": "2026-12-14"
+    },
+    {
       "id": "8f2ebb91be63",
       "source": "aitimes",
       "source_name": "AI타임스",
@@ -236,6 +652,102 @@
       "summary": "오픈AI가 '샤누엘 추측'과 'abc 추측', '확장 리만 가설' 등 세계적인 수학 난제의 증명을 주장하는 논문 12편을 공개했다. 특히 앤트로픽이 닷새 전 증명을 주장한 난제에도 독자적인 해법을 내놓으며, AI 기업들의 수학 연구 경쟁이 치열해지고 있다.오픈AI는 12일(현지시간) 공식 수학 연구 저장소를 통해 초월수 이론과 디오판토스 문제, 리만 가설 등 세 분야에 걸친 논문 원고 12편을 공개했다. 비즈니스 인사이더에 따르면 이번 논문은 아직 일반에게 공개하지 않은 내부 AI 모델이 작성했다.특히 수학자들이 가장 주목한 것은",
       "keywords": [],
       "first_seen": "2026-12-13"
+    },
+    {
+      "id": "4c30be39fa34",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "date": "2026-12-13",
+      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "keywords": [
+        "RAG"
+      ],
+      "first_seen": "2026-12-14"
+    },
+    {
+      "id": "c5be1bd98f9b",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "The best apps to make new friends right now",
+      "link": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
+      "date": "2026-12-13",
+      "summary": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.",
+      "keywords": [
+        "Automation"
+      ],
+      "first_seen": "2026-12-14"
+    },
+    {
+      "id": "aed9de7eb9d1",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Claude users’ biggest request is AI safety",
+      "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "date": "2026-12-13",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "keywords": [
+        "AI Safety",
+        "Claude",
+        "Coding"
+      ],
+      "first_seen": "2026-12-14"
+    },
+    {
+      "id": "91002a1934f5",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
+      "link": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
+      "date": "2026-12-13",
+      "summary": "A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.",
+      "keywords": [],
+      "first_seen": "2026-12-14"
+    },
+    {
+      "id": "d79bae701774",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
+      "link": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
+      "date": "2026-12-13",
+      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "keywords": [],
+      "first_seen": "2026-12-14"
+    },
+    {
+      "id": "5d30da70d85e",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "date": "2026-12-13",
+      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "keywords": [
+        "Video AI"
+      ],
+      "first_seen": "2026-12-14"
+    },
+    {
+      "id": "c1ddc7f8d26c",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "date": "2026-12-13",
+      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "keywords": [
+        "Video AI"
+      ],
+      "first_seen": "2026-12-14"
     },
     {
       "id": "d319b8d2970b",
@@ -135282,11 +135794,6 @@
   ],
   "daily_stats": [
     {
-      "date": "2026-09-14",
-      "added": 19,
-      "total": 5574
-    },
-    {
       "date": "2026-09-15",
       "added": 59,
       "total": 5633
@@ -135730,30 +136237,15 @@
       "date": "2026-12-13",
       "added": 29,
       "total": 10142
+    },
+    {
+      "date": "2026-12-14",
+      "added": 37,
+      "total": 10179
     }
   ],
   "sources": {},
   "weekly_trends": [
-    {
-      "week": "2026-W43",
-      "keywords": {
-        "AI Agent": 75,
-        "Automation": 43,
-        "GPT": 31,
-        "Security": 28,
-        "Claude": 21,
-        "LLM": 19,
-        "Open Source": 17,
-        "SDK/API": 17,
-        "Deployment": 15,
-        "Coding": 14,
-        "Developer Tools": 13,
-        "Cloud/DevOps": 11,
-        "Robotics": 11,
-        "MCP": 8,
-        "Optimization": 7
-      }
-    },
     {
       "week": "2026-W44",
       "keywords": {
@@ -135879,32 +136371,52 @@
       "keywords": {
         "AI Agent": 83,
         "GPT": 27,
-        "Automation": 26,
+        "Automation": 27,
         "Security": 24,
-        "Claude": 18,
+        "Claude": 19,
         "Gemini": 16,
-        "Coding": 14,
+        "Coding": 15,
         "SDK/API": 12,
         "Open Source": 9,
+        "Video AI": 8,
         "Robotics": 7,
         "Generative AI": 6,
-        "Video AI": 6,
+        "AI Safety": 5,
         "Speech/Audio": 5,
-        "Enterprise AI": 5,
-        "Cloud/DevOps": 5
+        "Enterprise AI": 5
+      }
+    },
+    {
+      "week": "2026-W51",
+      "keywords": {
+        "AI Agent": 6,
+        "Claude": 5,
+        "GPT": 3,
+        "Generative AI": 3,
+        "Image AI": 3,
+        "LLM": 3,
+        "Security": 2,
+        "SDK/API": 1,
+        "AI Safety": 1,
+        "Speech/Audio": 1,
+        "Vector DB": 1,
+        "MCP": 1,
+        "Video AI": 1,
+        "Open Source": 1,
+        "Chatbot": 1
       }
     }
   ],
   "source_stats": {
-    "techcrunch": {
-      "total": 2906,
-      "recent_7d": 105,
-      "recent_30d": 179
-    },
     "aitimes": {
-      "total": 4996,
-      "recent_7d": 202,
-      "recent_30d": 322
+      "total": 5026,
+      "recent_7d": 218,
+      "recent_30d": 352
+    },
+    "techcrunch": {
+      "total": 2913,
+      "recent_7d": 106,
+      "recent_30d": 186
     },
     "huggingface": {
       "total": 255,
@@ -135918,13 +136430,18 @@
     },
     "openai": {
       "total": 450,
-      "recent_7d": 13,
+      "recent_7d": 12,
       "recent_30d": 29
     },
     "aws_ml": {
       "total": 681,
       "recent_7d": 35,
       "recent_30d": 37
+    },
+    "deepmind": {
+      "total": 97,
+      "recent_7d": 4,
+      "recent_30d": 7
     },
     "toss": {
       "total": 86,
@@ -135946,11 +136463,6 @@
       "recent_7d": 3,
       "recent_30d": 22
     },
-    "deepmind": {
-      "total": 97,
-      "recent_7d": 4,
-      "recent_30d": 7
-    },
     "woowahan": {
       "total": 10,
       "recent_7d": 0,
@@ -135967,6 +136479,6 @@
       "recent_30d": 13
     }
   },
-  "last_updated": "2026-12-13",
-  "total_articles": 10142
+  "last_updated": "2026-12-14",
+  "total_articles": 10179
 }
