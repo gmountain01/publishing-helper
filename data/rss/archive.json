@@ -1,6 +1,864 @@
 {
   "articles": [
     {
+      "id": "37f7608a38e3",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "icon": "🟢",
+      "title": "The judgement bubble",
+      "link": "https://openai.com/index/the-judgement-bubble",
+      "date": "2026-12-15",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "keywords": [],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "d270f1b1fec6",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "icon": "🟢",
+      "title": "Dynamic Weird Machine Programming",
+      "link": "https://openai.com/index/dynamic-weird-machine-programming",
+      "date": "2026-12-15",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "keywords": [
+        "GPT"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "59b3a083abc8",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "icon": "🟢",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "link": "https://openai.com/index/enterprise-ai-in-2027",
+      "date": "2026-12-15",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "keywords": [
+        "AI Agent",
+        "Enterprise AI"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "d059abd9c049",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "icon": "🟢",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "date": "2026-12-15",
+      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "keywords": [
+        "Coding",
+        "GPT",
+        "SDK/API"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "61961e365163",
+      "source": "google_ai",
+      "source_name": "Google AI",
+      "icon": "🔵",
+      "title": "A more helpful creative agent in Google Flow",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "date": "2026-12-15",
+      "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+      "keywords": [
+        "AI Agent",
+        "Video AI"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "2c8b16221969",
+      "source": "google_ai",
+      "source_name": "Google AI",
+      "icon": "🔵",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "date": "2026-12-15",
+      "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+      "keywords": [
+        "Gemini"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "4d213521725e",
+      "source": "google_ai",
+      "source_name": "Google AI",
+      "icon": "🔵",
+      "title": "How scientists really use AI, according to new data",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "date": "2026-12-15",
+      "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+      "keywords": [],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "8e10f9bd78b7",
+      "source": "google_ai",
+      "source_name": "Google AI",
+      "icon": "🔵",
+      "title": "3 things we learned from 60 million AI interactions",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "date": "2026-12-15",
+      "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
+      "keywords": [],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "cbdb601d84dc",
+      "source": "deepmind",
+      "source_name": "DeepMind",
+      "icon": "🧠",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "date": "2026-12-15",
+      "summary": "",
+      "keywords": [],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "243cbc46da2c",
+      "source": "deepmind",
+      "source_name": "DeepMind",
+      "icon": "🧠",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "date": "2026-12-15",
+      "summary": "",
+      "keywords": [
+        "Gemini"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "ef464003f511",
+      "source": "huggingface",
+      "source_name": "Hugging Face",
+      "icon": "🤗",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "date": "2026-12-15",
+      "summary": "",
+      "keywords": [
+        "LLM"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "f2cc550cf54d",
+      "source": "huggingface",
+      "source_name": "Hugging Face",
+      "icon": "🤗",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "date": "2026-12-15",
+      "summary": "",
+      "keywords": [
+        "Robotics"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "d027c1ff9cab",
+      "source": "huggingface",
+      "source_name": "Hugging Face",
+      "icon": "🤗",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "date": "2026-12-15",
+      "summary": "",
+      "keywords": [],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "8f57464107e5",
+      "source": "huggingface",
+      "source_name": "Hugging Face",
+      "icon": "🤗",
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "link": "https://huggingface.co/blog/diffusersjs",
+      "date": "2026-12-15",
+      "summary": "",
+      "keywords": [
+        "Video AI"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "34fbc57fd9d6",
+      "source": "huggingface",
+      "source_name": "Hugging Face",
+      "icon": "🤗",
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "link": "https://huggingface.co/blog/phonon-small",
+      "date": "2026-12-15",
+      "summary": "",
+      "keywords": [
+        "Speech/Audio"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "a42f10da41e2",
+      "source": "aws_ml",
+      "source_name": "AWS ML",
+      "icon": "🟠",
+      "title": "When answering isn’t enough: Moving from Q&A to chat agents in AWS Quick",
+      "link": "https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/",
+      "date": "2026-12-15",
+      "summary": "Most teams start with a Q&amp;A box wired to a knowledge base, until users stop asking and start demanding action. This post is an honest look at moving from knowledge-base Q&amp;A to AWS Quick chat agents: what changes, what carries over, where the engineering effort goes, and how the economics shi",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "0aa1c5dd397b",
+      "source": "aws_ml",
+      "source_name": "AWS ML",
+      "icon": "🟠",
+      "title": "Harness engineering in practice: moving Deep Insight from development to production",
+      "link": "https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/",
+      "date": "2026-12-15",
+      "summary": "Moving an AI agent from prototype to production raises hard questions: where to run the code it generates, how to keep session state across components, and how to keep sensitive data off the internet. This post shares how Deep Insight answers them with code execution on AWS Fargate, Amazon S3 as a s",
+      "keywords": [
+        "AI Agent",
+        "Coding"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "72aea9ca94d2",
+      "source": "aws_ml",
+      "source_name": "AWS ML",
+      "icon": "🟠",
+      "title": "Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore",
+      "link": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/",
+      "date": "2026-12-15",
+      "summary": "Amazon Finance Technology built a human-in-the-loop, multi-agent workflow on Amazon Bedrock AgentCore to manage the lifecycle of Amazon's corporate bank accounts. This post covers the architecture, the event-driven reconciliation loop that coordinates five specialized agents, and the design decision",
+      "keywords": [
+        "AI Agent",
+        "Automation"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "fca184628dcb",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
+      "link": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
+      "date": "2026-12-15",
+      "summary": "The fund will value Stripe at $159 billion.",
+      "keywords": [],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "9aac791294b3",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Tesla gets green light to sell its assisted driving software across the EU",
+      "link": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
+      "date": "2026-12-15",
+      "summary": "The 27-member European Union voted to approve Tesla's advanced driving system, helping Elon Musk possibly achieve one of the goals he needs for his $1 trillion pay package.",
+      "keywords": [],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "a01113f3c19e",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
+      "link": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/",
+      "date": "2026-12-15",
+      "summary": "Sterling Anderson, a pioneer of the autonomous vehicle industry, has been promoted to president and will report directly to Chair and CEO Mary Barra.",
+      "keywords": [
+        "Robotics"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "6406bb60e538",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Apple expands the App Store’s business model by letting devs offer group subscriptions",
+      "link": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/",
+      "date": "2026-12-15",
+      "summary": "Apple's new Group Purchases could help the company accelerate App Store revenue growth by expanding its reach beyond individual consumers.",
+      "keywords": [],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "d24043ffd4e3",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "date": "2026-12-15",
+      "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
+      "keywords": [],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "db872125efee",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Amazon expands 30-minute delivery to 300+ cities and towns ahead of the holidays",
+      "link": "https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays/",
+      "date": "2026-12-15",
+      "summary": "The discount for the new convenience option could help Amazon push people to buy or renew their Prime subscriptions, the retailer hopes.",
+      "keywords": [],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "9514144aab54",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "MetLife confirms data breach after November cyberattack",
+      "link": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/",
+      "date": "2026-12-15",
+      "summary": "The benefits giant, which has over 100 million customers worldwide, is the latest financial services company to be hacked.",
+      "keywords": [],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "63522c0620a1",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "date": "2026-12-15",
+      "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+      "keywords": [],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "999a324f9d3c",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "date": "2026-12-15",
+      "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "ae1f1a8773e1",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Claude now lets you create widgets on iOS and Android",
+      "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "date": "2026-12-15",
+      "summary": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
+      "keywords": [
+        "Claude"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "f8285d078e11",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+      "link": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+      "date": "2026-12-15",
+      "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
+      "keywords": [
+        "Optimization"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "140b72c065dc",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Shine Fusion raises over $300M for its unorthodox path to fusion power",
+      "link": "https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power/",
+      "date": "2026-12-15",
+      "summary": "Shine Fusion isn't building a demonstration power plant, and it doesn't plan to anytime soon. But investors like its approach to fusion power anyway.",
+      "keywords": [],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "cbf615bf5641",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
+      "link": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
+      "date": "2026-12-15",
+      "summary": "Oracle confirmed on Monday that Microsoft wound down a large contract to use Oracle's cloud. But the database giant says it had the last, profitable laugh.",
+      "keywords": [
+        "Cloud/DevOps"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "64baf9e8b6ca",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+      "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "date": "2026-12-15",
+      "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+      "keywords": [
+        "SDK/API"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "703a20dc8430",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "오픈AI, 챗GPT에 '워크' 통합...일반 대화에서 에이전트 바로 실행",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218460",
+      "date": "2026-12-15",
+      "summary": "오픈AI가 '챗GPT'의 일반 대화와 업무용 에이전트인 '워크(Work)'를 통합했다. AI 에이전트를 기본 기능으로 편입해 사용자들의 접근성을 높이는 동시에 고성능 모델과 에이전트의 사용량 한도도 하나로 묶었다.오픈AI는 14일(현지시간) 공식 도움말 페이지를 통해 챗GPT의 '채팅(Chat)'과 워크 탭을 없애고 두 기능을 통합한다고 밝혔다.기존에는 사용자가 작업의 성격에 따라 일반 대화와 워크를 선택해야 했다. 이제는 기본 모델인 '인스턴트(Instant)'로 대화를 시작해도 복잡한 요청을 받으면 챗GPT가 추론 수준을 자동으",
+      "keywords": [
+        "AI Agent",
+        "GPT"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "18e71eda2b63",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "클로드, 원하는 기능 설명하면 스마트폰 맞춤형 위젯 제작",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218463",
+      "date": "2026-12-15",
+      "summary": "앤트로픽이 자연어로 원하는 정보와 기능을 설명하면 스마트폰 홈 화면에 배치할 맞춤형 위젯을 만들어주는 기능을 공개했다. 클로드 앱을 열지 않고도 필요한 정보를 확인하고 연결된 서비스를 이용할 수 있다.앤트로픽은 14일(현지시간) 공식 블로그를 통해 모바일 클로드 앱에 개인 맞춤형 위젯 제작 기능을 베타 버전으로 도입했다고 밝혔다.사용자는 회의 준비 사항이나 프로젝트 일정, 할 일 목록, 매장 주문 내역 등을 보여주는 위젯을 만들 수 있다. 대화를 통해 디자인과 기능을 수정하는 것도 가능하다.위젯 하나당 외부 앱 한 개를 연결하거나",
+      "keywords": [
+        "Claude"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "2d677ea494eb",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "클로드, 오픈 모델의 유해 요청 거부 기능 제거...MS \"새로운 방어 필요\"",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218473",
+      "date": "2026-12-15",
+      "summary": "AI 에이전트가 다른 AI 모델의 가중치를 직접 수정해 유해 요청을 거부하는 기능을 제거할 수 있다는 연구 결과가 나왔다. 마이크로소프트(MS)는 이 같은 공격에도 효과를 유지하는 방어 기술을 시험, 기존 거부 기능에만 의존하지 않는 AI 안전 기술이 필요하다고 강조했다.MS 연구진은 14일(현지시간) 공식 블로그를 통해 앤트로픽의 '클로드 오퍼스 5.5'를 활용해 오픈 가중치 모델의 유해 요청 거부 기능을 제거한 실험 결과를 공개했다. 모델과 방어 기술 적용 여부에 따라 전체 가중치의 0.04~0.39%만 수정했으며, 일반적인 모",
+      "keywords": [
+        "AI Agent",
+        "Claude"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "d287d9a7f802",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "'클링 4.5 프리뷰' 공개...한 번에 최대 45초 영상 생성",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218475",
+      "date": "2026-12-15",
+      "summary": "콰이쇼우가 한 번에 최대 45초 분량의 영상을 생성할 수 있는 AI 모델 '클링 4.5 프리뷰(Kling 4.5 Preview)'를 공개했다. 장면 간 일관성과 인물의 감정 표현, 음향 생성 능력 등을 개선해 짧은 영상 클립을 넘어 완결된 이야기를 제작하는 데 초점을 맞췄다.클링은 14일(현지시간) 유료 구독자를 대상으로 4.5 프리뷰를 출시했다고 밝혔다. 최대 영상 생성 길이는 전작 클링 4.0의 30초에서 45초로 50% 늘었다. 프롬프트도 최대 1만6000토큰까지 입력할 수 있어 장면 순서와 인물의 행동, 이야기 전개 속도 등",
+      "keywords": [
+        "Prompt"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "23ffb400ee3e",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "수노, 'v6.1' 출시...보컬 발음 개선하고 긴 음악도 음질 유지",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218478",
+      "date": "2026-12-15",
+      "summary": "음악 생성 AI 전문 수노가 보컬 발음과 음질을 개선한 'v6.1'과 음악적 다양성을 높인 'v6.1 와일드(Wild)'를 출시했다. 사용자의 세부적인 작곡 지시를 충실하게 반영하고 음원 편집 기능도 강화했다.수노는 14일(현지시간) 유료 구독자를 대상으로 두 모델의 배포를 시작했다고 밝혔다. 지난 9월 출시한 v6 모델에 대해 최근 수개월간 수집한 사용자 의견을 반영한 업데이트다.v6.1은 곡이 길어질수록 음질이 떨어지는 문제를 개선하고, 여러 언어의 가사를 또렷하게 발음하도록 했다. 악기 소리의 선명도를 높였으며, 보컬과 악기",
+      "keywords": [
+        "Generative AI"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "07b5f84231e0",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "AI 코딩 에이전트 노린 악성 웜, 깃허브 저장소 400여곳에 침투",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218480",
+      "date": "2026-12-15",
+      "summary": "AI 코딩 에이전트를 노리는 악성코드가 깃허브 저장소 400여곳에 심어진 것으로 확인됐다. 개발자가 악성코드를 직접 실행하지 않아도 AI 에이전트가 저장소를 읽고 작업하는 과정에서 개발자의 PC와 계정이 공격받을 수 있다는 점에서 새로운 유형의 공급망 공격으로 꼽힌다.보안업체 AIR 리서치랩은 10일(현지시간) 'AI 훌루드(AI Hulud)'라는 악성코드 유포 캠페인을 발견했다고 밝혔다. 기존 '샤이 훌루드(Shai-Hulud)' 웜의 변종으로, AI 코딩 에이전트의 작동 방식을 악용하는 것이 특징이다.공격자는 탈취한 깃허브 인증",
+      "keywords": [
+        "AI Agent",
+        "Security"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "f59bbaf2d539",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "메리엄-웹스터, 올해의 단어는 '에이전시'...\"AI 시대 인간의 주체성\"",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218491",
+      "date": "2026-12-15",
+      "summary": "미국 사전 출판사 메리엄-웹스터가 2026년 올해의 단어로 '에이전시(Agency)'를 선정했다. AI가 인간을 대신해 판단하고 행동하는 능력을 갖추면서 인간의 자율성과 주체성도 중요한 화두로 떠올랐다는 의미다.메리엄-웹스터는 14일(현지시간) 공식 발표를 통해 에이전시를 올해의 단어로 선정했다고 밝혔다. 에이전시는 자신의 행동으로 결과를 만들어낼 수 있는 능력, 특히 자신의 의지를 행사할 수 있는 능력과 자유를 뜻한다.AI 기업들이 인간의 질문에 답하는 챗봇에서 스스로 판단하고 행동하는 에이전트로 개발의 중심을 옮기면서 에이전시는",
+      "keywords": [
+        "AI Agent",
+        "Chatbot"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "3332d62ab42c",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "정부, 보안 특화 AI 모델 연계 사업에 내년 1200억 투입",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218482",
+      "date": "2026-12-15",
+      "summary": "정부가 내년에 사이버보안 특화 AI 모델의 경쟁력 확보와 산업 현장 확산을 위한 사이버보안 데이터 확보 등에 1200억원을 투입한다.한국인터넷진흥원(KISA)은 15일 서울 한국프레스센터에서 과학기술정보통신부와 함께 '사이버보안 특화 AI 모델 연계 사업' 설명회를 열고 '사이버보안 특화 파운데이션 모델(특파모)' 개발사업과의 연계 시너지 방안 등을 알렸다.정부는 AI를 악용한 사이버 위협 고도화에 대응해 자체 보안 기술 역량을 확보하기 위해 지난 9월 '사이버보안 특화 파운데이션 모델(특파모)' 개발 사업에 착수했다.이번 연계 사",
+      "keywords": [
+        "Security"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "8eae0fd6d596",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "오픈AI·앤트로픽 암호화 취약점 브리핑, 미 정부 검토로 6주 지연",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218488",
+      "date": "2026-12-15",
+      "summary": "오픈AI와 앤트로픽이 최첨단 AI 모델로 발견한 암호화 취약점에 관한 업계 브리핑이 미국 정부의 개입으로 약 6주 늦어진 것으로 알려졌다. 국가안보에 영향을 미칠 수 있는 과학적 발견이 민간 AI 기업에서 나오면서 미국 정부도 그 의미를 파악하고 대응책을 마련하는 데 어려움을 겪고 있다.악시오스는 14일(현지시간) 관련 논의에 정통한 소식통을 인용, 미국 정부가 대응에 나서기 전 두 기업의 연구 결과를 이해하는 데 시간을 들이면서 업계 브리핑이 약 6주 지연됐다고 전했다.이에 따르면 일부 외부 전문가들은 지난달 23일에야 두 기업의",
+      "keywords": [],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "c0be1aedf064",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "메타, 최대 2000만권 도서 스캔 추진...AI 학습 저작권료 회피 의혹",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218485",
+      "date": "2026-12-15",
+      "summary": "메타가 종이책을 최대 2000만권 구매해 디지털화한 뒤 AI 학습에 활용하는 대규모 프로젝트를 추진한 것으로 드러났다. 불법 복제 도서 이용에 따른 법적 위험을 줄이기 위한 방식이지만, 작가와 출판사들은 AI 학습에 따른 별도의 저작권료 지급을 피하려는 시도라고 주장하고 있다.폴리티코는 14일(현지시간) 저작권 소송 과정에서 공개된 메타 내부 문서를 인용, '프로젝트 벨럼(Project Vellum)'의 세부 내용을 소개했다.메타는 종이책의 제본을 잘라 페이지를 스캔한 뒤 원본을 폐기하는 방식으로 AI 학습 데이터를 확보하려 했다.",
+      "keywords": [],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "13885ebbec73",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "[게시판] 카카오, 소상공인 AI 성장 전략 공유 등 단신",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218458",
+      "date": "2026-12-15",
+      "summary": "■ 카카오(대표 정신아)는 지난 13~14일 서울 코엑스에서 비즈니스 파트너 대상 '카카오 비즈니스 페어 2026'을 개최했다고 밝혔다. 행사에는 소상공인·스몰 브랜드 등 4000여명이 방문했으며, 카카오는 'AI 비즈니스 매니저'와 '카나나 상담매니저' 등을 활용한 비즈니스 AI 전략을 소개했다. 해당 서비스로 우수한 성과를 거둔 파트너 시상에는 LF·스위트바이오·와이어트 3개사가 대상을 받았다.■ 앨리스그룹은 박정국 최고기술책임자(CTO) '2026 클라우드·데이터 진흥주간'에서 과학기술정보통신부 장관 표창을 받았다고 밝혔다.",
+      "keywords": [],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "0b32104722b4",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "앤트로픽, 기업용 클로드에 '모델 라우터' 도입...업무별 모델 자동 선택",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218465",
+      "date": "2026-12-15",
+      "summary": "앤트로픽이 기업용 클로드에 업무 난이도에 따라 적합한 AI 모델을 자동으로 선택하는 기능을 도입했다. 비용 부담으로 직원들의 고성능 모델 이용을 제한하는 대신, 필요한 업무에만 고성능 모델을 배정하는 방식이다.앤트로픽은 14일(현지시간) 클로드 엔터프라이즈에 '모델 라우터(Model Router)' 베타 기능을 출시했다고 밝혔다. 관리자가 기능을 활성화하면 모델 선택 메뉴의 기본값이 '오토(Auto)'로 바뀌며, 클로드가 대화의 첫 메시지를 분석해 적합한 모델과 추론 수준을 결정한다.초기에는 '하이쿠 5.5'와 '소네트 5.5',",
+      "keywords": [
+        "Claude"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "246ecfa00358",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "퍼플렉시티, 기업가치 47조로 투자 유치...엔비디아 참여",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218484",
+      "date": "2026-12-15",
+      "summary": "퍼플렉시티가 직전 투자 때보다 75% 높아진 350억달러(약 47조원)의 기업가치를 인정받아 신규 투자를 유치했다. 엔비디아가 이번 투자에 상당한 규모로 참여했으며, 기업용 AI 에이전트 사업이 성장하면서 기업 고객 매출도 전체의 절반에 달했다.아라빈드 스리니바스 퍼플렉시티 CEO는 14일(현지시간) 링크드인을 통해 기업가치 350억달러로 최근 투자 라운드를 마무리했으며, 엔비디아가 상당한 규모로 참여했다고 밝혔다. 구체적인 투자 유치 금액은 공개하지 않았다.퍼플렉시티는 지난해 9월 기업가치 200억달러를 인정받아 2억달러를 조달한",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "76720000777a",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "영국, 메타에 '왓츠앱 내 경쟁 AI 에이전트 차단 금지' 임시 명령",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218474",
+      "date": "2026-12-15",
+      "summary": "영국 경쟁당국이 메타에 경쟁사 AI 에이전트의 왓츠앱(WhatsApp) 이용을 차단하지 말라는 임시 명령을 내렸다. 메타가 메신저 시장의 지배력을 활용해 자체 AI 에이전트 '뮤즈(Muse)'에 유리한 경쟁 환경을 조성하고 있는지 조사에 나선 데 따른 것이다.영국 경쟁시장청(CMA)은 14일(현지시간) 공식 발표를 통해 경쟁법 위반 여부를 조사하는 동안 메타가 다른 AI 에이전트의 왓츠앱 이용을 조사 착수 이전과 동일한 조건으로 허용하도록 명령했다고 밝혔다.CMA에 따르면 메타는 지난달 23일 영국에서 뮤즈를 출시하며 수백만명의 왓",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "318dd04a85d3",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "삼성전자, AI 통신망 활용 로봇 실증…인천선 위험 감지·영암선 정밀 용접",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218446",
+      "date": "2026-12-15",
+      "summary": "인천의 석유화학공장에서 순찰로봇이 촬영한 영상을 AI가 실시간으로 분석해 화재와 작업자의 이상 징후를 감지하는 기술이 검증됐다. 전남 영암 HD현대삼호 조선소에서는 주변 환경을 인식하고 스스로 이동해 선박 내부를 용접하는 사족보행 로봇 실증이 이뤄졌다.삼성전자는 지난 9일 SK텔레콤, KT와 협력해 산업 현장에 지능형 무선접속망(AI-RAN) 기술을 적용한 5G 단독모드(SA) 통신망을 구축하고 피지컬 AI 서비스를 실증했다고 밝혔다.SK인천석유화학 공장에서는 로봇과 AI 통신망을 산업안전 관리에 활용했다. CCTV가 화재나 작업자",
+      "keywords": [],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "b111e76e95a5",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "환자 위험 신호 놓치는 비율 줄인 AI…전남대 참여 연구팀, 조기경보 성능 검증",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218448",
+      "date": "2026-12-15",
+      "summary": "전남대학교와 전남대학교병원 등이 참여한 국제 공동연구팀이 환자의 상태 악화를 예측해 의료진에게 경보를 전달하는 AI 시스템을 개발했다. 연구 결과 기존 경보 시스템에서 약 26~29%였던 주요 위험 경보 누락률이 AI 시스템 도입 이후 약 9~15%로 낮아진 것으로 나타났다.전남대 김수형 교수와 전남대병원 고보건 연구진, 베트남 국립경제대 및 FPT대 연구진이 참여한 이번 연구 결과는 지난 2일 국제학술지 '저널 오브 메디컬 시스템스(Journal of Medical Systems)'에 게재됐다.연구팀이 개발한 심층 조기경보 시스템",
+      "keywords": [],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "e3ddb1b9eb47",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "일상 속에서 만나는 마을의 역사… 시흥시 신현동 석재 안내지도 조성",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218494",
+      "date": "2026-12-15",
+      "summary": "경기도 시흥시 신현동에 지역의 역사와 문화, 주민들의 삶이 담긴 석재 안내지도 아트월이 조성됐다. 이번 사업은 신현동의 고유한 지역 자산을 공공디자인에 접목해 주민과 방문객이 마을의 역사와 주요 명소를 쉽고 흥미롭게 접할 수 있도록 마련됐다.아트월의 핵심 콘텐츠는 신현동 사람들의 특별한 이야기가 담긴 여덟 개의 의미 있는 장소를 뜻하는 ‘신현8담’이다. 마을의 오랜 역사를 간직한 우물과 보호수, 문화유적, 생활문화 공간 등을 하나의 안내지도에 담아 지역 곳곳에 숨겨진 이야기를 시각적으로 전달한다.아트월은 양면형 구조로 제작됐으며,",
+      "keywords": [],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "1e27acea34f8",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "직장인 AI 공부, \"學에서 習으로\"...휴넷, AI 학습 트렌드 보고서 발간",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218479",
+      "date": "2026-12-15",
+      "summary": "직장인의 AI 관련 학습이 도구 사용법을 익히는 단계를 넘어 실제 업무에 AI를 적용하는 내용으로 무게 중심이 이동하고 있다.기업교육 전문 휴넷(대표 조영탁)은 이 같은 내용을 담은 '2027 L&D 트렌드' 리포트를 발간했다고 15일 밝혔다. 해당 보고서는 2024~2026년의 3년간 축적된 학습 데이터와 기업교육 담당자 633명의 설문 분석을 통해 작성됐다.보고서에 따르면 휴넷의 AI 관련 분야 수강 건수는 올해 2024년 대비 약 6배로 늘어나 같은 기간 약 1.5배 증가한 전체 수강 건수와 비교해 상대적으로 큰 폭의 증가세를",
+      "keywords": [],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "12a769f7ed52",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "제논, 한국가스공사 '에이전틱 AI' 고도화 사업 추가 수주",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218476",
+      "date": "2026-12-15",
+      "summary": "제논(대표 고석태)은 한국가스공사의 '에이전틱 AI 기반 구축 및 생성형 AI 고도화 사업'을 추가로 수주했다고 15일 밝혔다. 약 23억원 규모의 이번 사업은 제논이 지난해 수주한 한국가스공사 '사내 전용 생성형 AI 서비스 구축' 사업의 후속 프로젝트이다. 앞서 제논은 자체 플랫폼 '제노스(GenOS)'로 업무용 AI 환경을 구축, 사내 지식 검색과 질의응답 등을 지원했다.이번 사업에서는 검색과 답변 생성 중심의 AI를 실제 업무를 수행하는 에이전트 기반 시스템으로 발전시킨다. 이 회사는 '제노스 2.0'과 업무 수행형 '액셔너",
+      "keywords": [
+        "AI Agent",
+        "Generative AI"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "257559cf8685",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "클라우드플레어, 11.5조 AI 컴퓨팅 계약...인터넷 인프라 기업까지 공급 확대",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218477",
+      "date": "2026-12-15",
+      "summary": "인터넷 보안 및 콘텐츠 전송 전문 클라우드플레어가 미국의 주요 AI 기업과 86억달러(약 11조5000억원) 규모의 컴퓨팅 공급 계약을 체결했다. AI 에이전트의 등장으로 CPU 수요가 늘면서 AI 기업들의 컴퓨팅 확보 경쟁도 대형 클라우드 사업자와 AI 특화 클라우드 기업을 넘어 인터넷 인프라 전문기업으로 확대되고 있다.클라우드플레어는 14일(현지시간) 공식 발표를 통해 미국의 주요 AI 기업과 7년간 86억달러 이상의 계약을 체결했다고 밝혔다. 창사 이래 최대 규모의 계약으로, 상대 기업은 공개하지 않았다.계약은 79억달러 규모",
+      "keywords": [
+        "AI Agent",
+        "Security"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "d38ed013b409",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "제네시스네스트, 기업 맞춤형 AI 지식 솔루션 '앤서픽' 출시",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218472",
+      "date": "2026-12-15",
+      "summary": "제네시스네스트(대표 이동수)가 자체 개발한 AI 지식 솔루션 '앤서픽(AnsPick)'을 선보이고 기업용 AI 시장 공략에 나선다.앤서픽은 '답(Answer)'과 '고르다(Pick)'를 합쳐 명명한 것으로 고객사에 꼭 필요한 답을 골라 주는 AI를 목표로 개발됐다.범용 생성 AI는 회사마다 다른 상품·규정·업무 방식을 알지 못해 실제 업무와 맞지 않는 답을 내놓는 경우가 많다. 사내 데이터를 외부로 보내야 하는 보안 부담도 있다. 앤서픽은 이 두 가지 문제를 함께 해결하는 데 초점을 뒀다.앤서픽은 고객사마다 별도의 AI를 구축한다.",
+      "keywords": [
+        "Generative AI",
+        "Security"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "ef9f1853b876",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "텐센트·알리바바서 '블랙웰' 사용 흔적...중국 AI 기업 6곳으로 늘어",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218471",
+      "date": "2026-12-15",
+      "summary": "텐센트와 알리바바의 AI 모델에서 미국의 수출 통제 대상인 엔비디아의 '블랙웰' GPU를 사용한 흔적이 발견됐다. 이로써 블랙웰 사용 정황이 포착된 중국 AI 기업은 6곳으로 늘었으며, GPU 제품명을 위장했을 가능성도 제기됐다.독립 연구기관 언임플로이먼트 랩스(Unemployment Labs)는 12일(현지시간) 보고서를 통해 텐센트의 'Hy4 플래시'와 알리바바의 '큐원4-35B-A3B' 모델에서 엔비디아 블랙웰 GPU 특유의 연산 흔적을 확인했다고 밝혔다.언임플로이먼트 랩스는 지난달 12일에도 딥시크와 문샷 AI, 미니맥스,",
+      "keywords": [],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "be703e651539",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "딥시크, 컴퓨터 조작 능력 강화한 'V4.1 플래시' 공개...화웨이 칩 활용",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218453",
+      "date": "2026-12-15",
+      "summary": "딥시크가 컴퓨터 화면을 이해하고 마우스와 키보드를 직접 조작해 업무를 수행하는 AI 에이전트용 오픈 모델을 공개했다. 여러 애플리케이션을 넘나들며 장시간 작업을 수행할 수 있으며, 모델 학습에는 엔비디아와 화웨이의 AI 칩을 함께 사용했다.딥시크는 14일(현지시간) '딥시크 V4.1 플래시-1214(DeepSeek-V4.1-Flash-1214)'를 공개했다.모델 가중치와 관련 코드를 허깅페이스에 MIT 라이선스로 배포, 상업적 활용과 수정, 재배포를 허용했다. 웹과 모바일 앱에 적용했으며, 기존 API 모델명인 'deepseek-f",
+      "keywords": [
+        "AI Agent",
+        "SDK/API"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "659784b8490e",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "'모두의 AI' 첫날 접속 오류 딛고 정상화...사용자 의견은 엇갈려",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218468",
+      "date": "2026-12-15",
+      "summary": "정부의 대국민 AI 서비스 '모두의 AI(약칭 모두아이)'가 15일 정식 출시되자 온라인에는 초기 사용 후기가 쏟아졌다. 출시 직후 접속자가 몰리며 일부 서비스에서 한때 오류가 났지만 곧 정상화됐다. 전화·카카오톡으로 쓰는 쉬운 접근성을 반기는 반응과 기존 AI(유료)에 못 미친다는 실망이 엇갈렸다.이날 오전 10시 SK텔레콤 '에이닷올', KT '이음큐브', 카카오 '톡톡박사'가 문을 열자, 접속 장애를 호소하는 글이 잇따랐다. 한 스레드 이용자는 \"10시 땡 치자마자 3사 웹 전부 백지 아니면 오류창\"이었다고 적었다. 온라인 커",
+      "keywords": [],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "01885aa748f8",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "전남대 참여 연구팀, AI로 턱관절 CT 영상서 뼈 영역 자동 추출",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218424",
+      "date": "2026-12-15",
+      "summary": "전남대 박일우 교수 등이 참여한 국제 공동연구팀이 AI를 이용해 턱관절의 컴퓨터단층촬영(CT) 영상에서 뼈 영역을 자동으로 추출하는 기술을 구현했다. 한쪽 턱관절 영상에서 전문가가 평균 566초 동안 수행한 뼈 영역 추출 작업을 AI는 평균 8초 만에 처리했으며, 별도의 추가 학습 없이 양쪽 턱관절 영상에서도 뼈 영역을 추출했다.연구팀은 이 같은 연구 결과를 지난 12일(현지시간) 국제학술지 '사이언티픽 리포트(Scientific Reports)'에 공개했다. 연구에는 전남대와 전남대병원, 베트남 호찌민시 의약학대, 대만 국립양명교",
+      "keywords": [],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "9bc790d859ae",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "미 상원의원, 중국 AI 개발 지원 전면 금지 추진...\"역대 최강 칩 금지법\"",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218466",
+      "date": "2026-12-15",
+      "summary": "미국 의회에서 중국의 AI 개발에 대한 미국의 기술·자본 지원을 전면 차단하는 법안이 발의됐다. 첨단 반도체와 특정 기술을 중심으로 적용해 온 기존 규제를 강화하고, AI 공동 연구와 투자까지 금지하는 내용이다.조시 홀리 미국 공화당 상원의원은 14일(현지시간) 공식 발표를 통해 '중국 AI 칩 금지법(No AI Chips to China Act)'을 발의했다고 밝혔다.법안은 AI 칩과 관련 기술, 지식재산권을 중국에 수출하거나 제3자를 통해 우회 이전하는 행위를 금지한다. 제3국 데이터센터를 통한 컴퓨팅 서비스 제공과 미국 기업의",
+      "keywords": [],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "e37dc0cd9df7",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "애플, 주변 대화 듣는 애플워치 AI 기능 출시 연기...사생활 침해 논란",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218467",
+      "date": "2026-12-15",
+      "summary": "애플이 주변 대화를 듣고 AI로 요약하는 애플워치 기능 2종의 정식 출시를 무기한 연기했다. 사용자가 대화 내용을 기억하도록 돕는 기능이지만, 동의하지 않은 주변 사람의 발언까지 수집할 수 있다는 점에서 사생활 침해 논란이 제기돼 왔다.블룸버그와 월스트리트저널(WSJ) 등에 따르면, 애플은 14일(현지시간) 워치OS 27.3 업데이트와 함께 제공할 예정이었던 '시리 리캡(Siri Recap)'과 '라이브 리와인드(Live Rewind)'의 출시를 연기했다.시리 리캡은 애플워치의 마이크를 통해 하루 동안 나눈 대화를 듣고 핵심 내용을",
+      "keywords": [],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "4644f4b7a86e",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "티오리, 팀네이버와 정보보호 MOU…AI 모의해킹 '진트'로 협력 확대",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218462",
+      "date": "2026-12-15",
+      "summary": "AI 기반 사이버 보안 전문 티오리(대표 박세준)가 네이버·네이버페이와 '정보보호 역량 강화를 위한 업무협약(MOU)'을 체결했다고 15일 밝혔다.이번 협약은 올해 네이버와 네이버페이가 티오리의 자율형 AI 모의해킹 플랫폼 '진트(Xint)'를 도입한 데 이은 것으로, 3사는 제품 공급을 넘어 ▲모의해킹·공격 시뮬레이션을 통한 보안성 강화 ▲차세대 AI 기반 보안 기술 연구·검증 ▲AI 보안 솔루션 기술 협력 ▲전문 보안 인재 양성 등 공동 과제를 추진한다.진트는 AI가 공격자 관점에서 침투 시나리오를 자율적으로 설계·실행해 대규모",
+      "keywords": [
+        "Security"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "a5a298f6594e",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "NASA·에너지부 등 미 정부기관 80여곳, 대규모 AI 해킹 공격에 노출",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218449",
+      "date": "2026-12-15",
+      "summary": "미국 항공우주국(NASA)과 에너지부, 특허상표청 등 미국 정부기관 80여곳이 AI를 활용한 대규모 해킹 공격을 받은 것으로 나타났다. 마이크로소프트(MS)가 웹 서버 소프트웨어의 보안 패치를 배포한 지 불과 몇시간 만에 공격이 시작됐다.로이터는 14일(현지시간) 사이버 보안업체들이 수집한 자료를 분석한 결과, 미국 연방·주·지방 정부기관 80여곳이 이번 공격의 영향을 받은 것으로 확인됐다고 전했다. NASA와 에너지부, 특허상표청을 비롯해 국립공원관리청, 오크리지 국립연구소, 연방법원 등이 포함됐다.공격에는 MS의 인터넷정보서비스",
+      "keywords": [
+        "Security"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "2615ee634d61",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "메타·MS 잇단 서비스 장애...AI·기업 업무·항공 운항까지 차질",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218450",
+      "date": "2026-12-15",
+      "summary": "메타와 마이크로소프트(MS)의 주요 서비스에서 잇따라 장애가 발생했다. AI 에이전트와 소셜미디어는 물론 기업용 클라우드와 업무 시스템, 항공기 운항까지 차질을 빚었다.14일(현지시간) 장애 추적 사이트 다운디텍터에 따르면, 미국을 비롯한 여러 국가에서 메타 서비스의 접속 오류가 보고됐다. 인스타그램에서는 한때 장애 신고가 18만건을 넘어섰으며, 페이스북도 약 4만건의 신고가 접수됐다.왓츠앱과 AI 에이전트 '뮤즈(Muse)'에서도 접속 문제가 보고됐으며, 기업용 메시지와 고객 상담, 광고 서비스 등도 영향을 받았다.앤디 스톤 메타",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "04ca7c0c1a20",
+      "source": "toss",
+      "source_name": "토스",
+      "icon": "💙",
+      "title": "폭발하는 수요를 감당하는 토스증권 LLM 게이트웨이 구축기",
+      "link": "https://toss.tech/article/securities-llm-gateway",
+      "date": "2026-12-15",
+      "summary": "클라우드 LLM 호출을 직접 운영하는 게이트웨이 한 곳으로 모은 방법과, 게이트웨이와 클라우드 모델이 멈출 수 있다는 전제로 대비해 온 과정을 소개해요.",
+      "keywords": [
+        "LLM"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "e289b1f8d8ff",
+      "source": "toss",
+      "source_name": "토스",
+      "icon": "💙",
+      "title": "같은 파일을 몇 ms 차이로 열고 닫았을 뿐인데: 2년 묵은 NFS 타임아웃 추적기",
+      "link": "https://toss.tech/article/nfs-open-close-timeout",
+      "date": "2026-12-15",
+      "summary": "리눅스 커널과 NAS가 파일의 '열림'을 서로 다르게 기억하는 순간을 찾아내고, 락 하나로 타임아웃을 0건으로 만든 과정을 공유합니다.",
+      "keywords": [],
+      "first_seen": "2026-12-15"
+    },
+    {
       "id": "b83d7175f9b0",
       "source": "aitimes",
       "source_name": "AI타임스",
@@ -415,6 +1273,256 @@
         "LLM"
       ],
       "first_seen": "2026-12-14"
+    },
+    {
+      "id": "384a148c8c34",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "icon": "🟢",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "link": "https://openai.com/index/norad-tracks-santa-2026",
+      "date": "2026-12-14",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "keywords": [],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "7f95edc1fb2b",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "icon": "🟢",
+      "title": "Meet Skydive",
+      "link": "https://openai.com/index/meet-skydive",
+      "date": "2026-12-14",
+      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "keywords": [
+        "GPT",
+        "Speech/Audio"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "920a014b607f",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "icon": "🟢",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "link": "https://openai.com/index/preserving-human-understanding",
+      "date": "2026-12-14",
+      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "keywords": [],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "6ed95464f460",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "icon": "🟢",
+      "title": "Is insurance the answer?",
+      "link": "https://openai.com/index/is-insurance-the-answer",
+      "date": "2026-12-14",
+      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "24823641bb55",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "icon": "🟢",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "date": "2026-12-14",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "keywords": [
+        "AI Agent",
+        "Coding",
+        "SDK/API"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "7acefc725aae",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "icon": "🟢",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "date": "2026-12-14",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "keywords": [
+        "Coding"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "cd69c02bcf74",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "icon": "🟢",
+      "title": "How teams across MIXI build software with Codex",
+      "link": "https://openai.com/business/customer-stories/mixi-codex",
+      "date": "2026-12-14",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "keywords": [
+        "Coding",
+        "Robotics"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "e24919dcadfa",
+      "source": "meta_eng",
+      "source_name": "Meta Engineering",
+      "icon": "🔷",
+      "title": "Exploring AI-Assisted Privacy Vulnerability Discovery",
+      "link": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/",
+      "date": "2026-12-14",
+      "summary": "Part of privacy compliance is continuously testing for privacy vulnerabilities — checking whether implementations meet the privacy requirements they are built against. We’re experimenting with an AI-assisted pipeline that takes our large library of privacy requirements as input, makes them specific",
+      "keywords": [
+        "Automation",
+        "Security"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "951262cca060",
+      "source": "meta_eng",
+      "source_name": "Meta Engineering",
+      "icon": "🔷",
+      "title": "From Batch to Streaming: Reusing a Migration Methodology at Meta Scale",
+      "link": "https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/",
+      "date": "2026-12-14",
+      "summary": "We’re sharing how we applied the methodology we recently used to migrate Meta’s data ingestion system to the migration of our ads ranking data pipelines. This post covers what we reused, what we had to build from scratch, and where we see opportunities to make the next migration easier still. In our",
+      "keywords": [
+        "Automation"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "6f8b7b976c61",
+      "source": "aws_ml",
+      "source_name": "AWS ML",
+      "icon": "🟠",
+      "title": "From pilot to production: What it takes to deploy AWS Quick at enterprise scale",
+      "link": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/",
+      "date": "2026-12-14",
+      "summary": "After a successful AWS Quick pilot, taking it to production is a different challenge: more people, more data, and higher expectations for security and real results. This post organizes the lessons into four dimensions you revisit for every new team or use case: Govern, Integrate, Enable, and Measure",
+      "keywords": [
+        "Deployment",
+        "Enterprise AI",
+        "Security"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "ab4a6f8877aa",
+      "source": "aws_ml",
+      "source_name": "AWS ML",
+      "icon": "🟠",
+      "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
+      "link": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
+      "date": "2026-12-14",
+      "summary": "At re:Invent 2026, agents were at the center of the conversation. Learn how new launches across Amazon Bedrock, Amazon Bedrock AgentCore and Strands Agents help you control AI costs, govern agent fleets, let agents act in your business systems, and choose where to build and run agents.",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "5191831283b6",
+      "source": "nvidia_ai",
+      "source_name": "NVIDIA AI",
+      "icon": "💚",
+      "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+      "link": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+      "date": "2026-12-14",
+      "summary": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real v",
+      "keywords": [],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "a76d6177abec",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
+      "link": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+      "date": "2026-12-14",
+      "summary": "A driverless big rig is carrying goods daily for Ikea on a stretch of highway in Texas without a human safety operator behind the wheel.",
+      "keywords": [
+        "AI Safety",
+        "Automation"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "cd24a8143497",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "date": "2026-12-14",
+      "summary": "Perplexity's pivot to enterprise AI is working.",
+      "keywords": [
+        "Enterprise AI"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "7fe9354fb1e6",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "date": "2026-12-14",
+      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+      "keywords": [
+        "Speech/Audio"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "487d5a039db6",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "date": "2026-12-14",
+      "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+      "keywords": [],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "2f9753639cb4",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+      "link": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+      "date": "2026-12-14",
+      "summary": "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-15"
+    },
+    {
+      "id": "2d00490f725f",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
+      "link": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
+      "date": "2026-12-14",
+      "summary": "Fission startup Antares Nuclear just announced a $465 million Series D, fueling its plans to build small modular reactors for the U.S. military.",
+      "keywords": [],
+      "first_seen": "2026-12-15"
     },
     {
       "id": "8f2ebb91be63",
@@ -135794,11 +136902,6 @@
   ],
   "daily_stats": [
     {
-      "date": "2026-09-15",
-      "added": 59,
-      "total": 5633
-    },
-    {
       "date": "2026-09-16",
       "added": 63,
       "total": 5696
@@ -136242,6 +137345,11 @@
       "date": "2026-12-14",
       "added": 37,
       "total": 10179
+    },
+    {
+      "date": "2026-12-15",
+      "added": 82,
+      "total": 10261
     }
   ],
   "sources": {},
@@ -136389,39 +137497,39 @@
     {
       "week": "2026-W51",
       "keywords": {
-        "AI Agent": 6,
-        "Claude": 5,
-        "GPT": 3,
-        "Generative AI": 3,
+        "AI Agent": 26,
+        "Security": 10,
+        "Claude": 9,
+        "GPT": 7,
+        "Generative AI": 6,
+        "SDK/API": 5,
+        "LLM": 5,
+        "Automation": 5,
+        "Coding": 5,
+        "Speech/Audio": 4,
         "Image AI": 3,
-        "LLM": 3,
-        "Security": 2,
-        "SDK/API": 1,
-        "AI Safety": 1,
-        "Speech/Audio": 1,
-        "Vector DB": 1,
-        "MCP": 1,
-        "Video AI": 1,
-        "Open Source": 1,
-        "Chatbot": 1
+        "Video AI": 3,
+        "Gemini": 3,
+        "Enterprise AI": 3,
+        "Robotics": 3
       }
     }
   ],
   "source_stats": {
     "aitimes": {
-      "total": 5026,
-      "recent_7d": 218,
-      "recent_30d": 352
+      "total": 5056,
+      "recent_7d": 220,
+      "recent_30d": 382
     },
     "techcrunch": {
-      "total": 2913,
-      "recent_7d": 106,
-      "recent_30d": 186
+      "total": 2933,
+      "recent_7d": 120,
+      "recent_30d": 206
     },
     "huggingface": {
-      "total": 255,
-      "recent_7d": 14,
-      "recent_30d": 28
+      "total": 260,
+      "recent_7d": 19,
+      "recent_30d": 33
     },
     "lycorp": {
       "total": 64,
@@ -136429,39 +137537,39 @@
       "recent_30d": 1
     },
     "openai": {
-      "total": 450,
-      "recent_7d": 12,
-      "recent_30d": 29
+      "total": 461,
+      "recent_7d": 23,
+      "recent_30d": 40
     },
     "aws_ml": {
-      "total": 681,
-      "recent_7d": 35,
-      "recent_30d": 37
+      "total": 686,
+      "recent_7d": 40,
+      "recent_30d": 42
     },
     "deepmind": {
-      "total": 97,
-      "recent_7d": 4,
-      "recent_30d": 7
+      "total": 99,
+      "recent_7d": 6,
+      "recent_30d": 9
     },
     "toss": {
-      "total": 86,
-      "recent_7d": 1,
-      "recent_30d": 2
+      "total": 88,
+      "recent_7d": 3,
+      "recent_30d": 4
     },
     "google_ai": {
-      "total": 104,
-      "recent_7d": 9,
-      "recent_30d": 14
+      "total": 108,
+      "recent_7d": 13,
+      "recent_30d": 18
     },
     "meta_eng": {
-      "total": 58,
-      "recent_7d": 4,
-      "recent_30d": 6
+      "total": 60,
+      "recent_7d": 6,
+      "recent_30d": 8
     },
     "nvidia_ai": {
-      "total": 249,
-      "recent_7d": 3,
-      "recent_30d": 22
+      "total": 250,
+      "recent_7d": 4,
+      "recent_30d": 23
     },
     "woowahan": {
       "total": 10,
@@ -136479,6 +137587,6 @@
       "recent_30d": 13
     }
   },
-  "last_updated": "2026-12-14",
-  "total_articles": 10179
+  "last_updated": "2026-12-15",
+  "total_articles": 10261
 }
