@@ -1,6 +1,183 @@
 {
   "articles": [
     {
+      "id": "7e12dc6a3163",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "date": "2026-12-21",
+      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "keywords": [],
+      "first_seen": "2026-12-21"
+    },
+    {
+      "id": "0fb864db0525",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "로빈후드, 그록에 사람 승인 없는 주식 매매 허용...\"손실은 투자자 책임\"",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218693",
+      "date": "2026-12-21",
+      "summary": "미국 주식 거래 플랫폼 로빈후드가 일론 머스크 CEO의 AI 에이전트 '그록 봇(Grok Bot)'에 이용자의 개별 승인 없이 주식과 암호화폐 등을 매매할 수 있도록 허용했다. 반면 함께 연동한 오픈AI의 챗GPT와 메타의 '뮤즈(Muse)'는 거래할 때마다 이용자의 승인을 받아야 한다.로빈후드는 17일(현지시간) 공식 블로그를 통해 챗GPT와 뮤즈, 그록 봇에서 로빈후드 계좌를 직접 연결해 거래할 수 있는 서비스를 출시했다고 밝혔다.이에 따라 이용자는 평소 사용하는 AI 에이전트에 투자 정보 조사와 포트폴리오 분석은 물론 주식과",
+      "keywords": [
+        "AI Agent",
+        "GPT"
+      ],
+      "first_seen": "2026-12-21"
+    },
+    {
+      "id": "a7d62a973970",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "오픈AI, 돈 빌리기도 어려워졌다...금융권, 만기 5년서 3년으로 단축 요구",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218691",
+      "date": "2026-12-21",
+      "summary": "오픈AI가 투자 유치에 이어 금융기관에서 돈을 빌리는 데도 어려움을 겪고 있다. 막대한 AI 인프라 투자로 장기적인 상환 능력에 의문이 커지면서 일부 금융기관은 통상 5년이던 대출 만기를 3년으로 줄일 것을 요구한 것으로 알려졌다.파이낸셜타임스(FT)는 20일(현지시간) 복수의 관계자를 인용, 금융기관들이 오픈AI의 신용도를 문제 삼아 대출 조건을 강화하고 있다고 전했다.특히 AI 반도체를 담보로 자금을 조달하는 '칩 담보 대출' 협상에서 이런 움직임이 두드러졌다. 칩 담보 대출은 반도체의 가치뿐 아니라 이를 최종적으로 사용하는 기",
+      "keywords": [],
+      "first_seen": "2026-12-21"
+    },
+    {
+      "id": "9dc123653785",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "나델라 \"AI 발전할수록 방어 비용 늘어\"...보안용 AI 원가 제공 제안",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218687",
+      "date": "2026-12-21",
+      "summary": "사티아 나델라 마이크로소프트(MS) CEO가 AI 모델이 발전할 때마다 기업들이 기존 보안 수준을 유지하는 데 더 많은 돈을 써야 하는 상황을 경고했다. 이에 사이버 공격 방어에 필요한 최첨단 AI를 연산 원가에 제공하자고 제안했다.나델라 CEO는 20일(현지시간) X에 올린 글에서 제이미 다이먼 JP모건 CEO가 최근 AI 개발사에 사이버 보안 비용을 지불하는 것을 \"방화범에게 소화기를 사는 것과 같다\"고 비유한 데 공감을 표시했다.그는 \"다이먼의 심정을 이해한다\"라며 \"AI가 발전할수록 우리가 만들어내는 것보다 망가뜨리는 것이",
+      "keywords": [
+        "Security"
+      ],
+      "first_seen": "2026-12-21"
+    },
+    {
+      "id": "7e7153747f25",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "코오롱베니트, 스마트홈·모바일 앱에 AI 에이전트 적용 서비스 출시",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218692",
+      "date": "2026-12-21",
+      "summary": "코오롱베니트는 AI 에이전트를 결합한 지능형 AIoT 서비스를 출시하고 코오롱글로벌의 스마트홈 플랫폼 '스마트 하늘채' 앱에 적용한다고 21일 밝혔다. 메뉴를 하나씩 찾아 누르던 스마트홈 앱을 말 한마디로 움직이는 지능형 홈 서비스로 바꾸겠다는 구상이다.이 서비스는 내년 초 하늘채 아파트 일부 단지에 먼저 도입된다. 회사 측은 스마트홈 플랫폼과 모바일 앱에 AI 에이전트를 적용한 첫 사례라고 강조했다.입주민은 앱에서 텍스트나 음성으로 세대 내 조명·난방 제어와 자동화모드 실행은 물론, 엘리베이터 호출, 주차 위치 조회, 방문차량 등",
+      "keywords": [
+        "AI Agent",
+        "Automation"
+      ],
+      "first_seen": "2026-12-21"
+    },
+    {
+      "id": "458aca9c54de",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "미 상원, AI 칩 수출 통제 강화 법안 통과…중국의 해외 클라우드 이용도 제한",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218676",
+      "date": "2026-12-21",
+      "summary": "미국 상원이 엔비디아의 AI 칩 중국 유출 논란을 계기로 첨단 반도체 수출 통제를 강화하는 법안을 만장일치로 통과시켰다. 중국 기업이 해외 클라우드를 통해 미국산 AI 칩을 원격으로 이용하는 것까지 규제하고, 미국 AI 모델의 무단 복제를 차단하는 내용도 포함했다.로이터와 워싱턴포스트 등에 따르면 미 상원은 20일(현지시간) 새벽 AI 칩 수출 규제 관련 법안들을 하나로 묶은 '2026년 수출통제 현대화법(Export Controls Modernization Act of 2026)'을 구두 표결로 가결했다.당초 연례 국방수권법안(N",
+      "keywords": [],
+      "first_seen": "2026-12-21"
+    },
+    {
+      "id": "bcdaba802791",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "네이버, AI 에이전트 '버드' 이용자 확대 총력…크리스마스 겨냥 물량 공세",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218690",
+      "date": "2026-12-21",
+      "summary": "네이버(대표 최수연)가 최근 출시한 AI 에이전트 '버드(bird)'의 사용자 저변 확대를 위해 크리스마스를 겨냥한 대규모 마케팅 물량을 투입한다. 출시 닷새 만에 친구 초대 보상을 앞세워 초기 이용자 확보에 속도를 내는 양상이다.네이버는 지난 16일 출시한 AI 에이전트 버드와 관련해 '크리스마스 친구 초대 이벤트'를 진행한다고 21일 밝혔다. 이날 오전 10시부터 24일까지 나흘간 진행되며, 준비된 포인트가 소진되면 조기 종료될 수 있다.기존 이용자가 초대 링크를 공유하고, 초대받은 친구가 앱 설치 후 프로필 저장까지 마치면 양",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-21"
+    },
+    {
+      "id": "07fa5ce86749",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "에이딘로보틱스, 영국 UCL과 '산업현장 점검 4족보행 로봇' 공동 연구",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218685",
+      "date": "2026-12-21",
+      "summary": "에이딘로보틱스(대표 최혁렬·이윤행)는 영국 UCL(University College London)과 함께 산업현장 점검용 지능형 4족보행 로봇 개발에 나선다고 21일 밝혔다.이 회사는 산업통상부와 한국산업기술진흥원(KIAT)의 '글로벌산업기술협력센터(GITCC)' 국제공동연구 과제 주관기관으로서 UCL과 지능형 산업현장 점검 로봇을 공동 개발한다.GITCC는 해외 우수 연구기관 안에 한국 협력거점을 두고 국내 기업과 공동 R&D를 지원하는 사업이다. 독일 프라운호퍼, 미국 MIT·조지아공대·존스홉킨스대·퍼듀대·예일대, 캐나다 토론토",
+      "keywords": [],
+      "first_seen": "2026-12-21"
+    },
+    {
+      "id": "1ccf2777eb3b",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "보이스루, AI 캐릭터챗 '매들랭' 한·일 동시 출시",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218673",
+      "date": "2026-12-21",
+      "summary": "보이스루(대표 이상헌)는 AI 캐릭터챗 '매들랭(Madlen)'을 한국과 일본에 동시 출시했다고 21일 밝혔다.매들랭은 웹 기반 서비스로 캐릭터와의 대화를 통해 이야기 전개와 결말을 바꿀 수 있는 것이 특징이다. 대화가 진행될수록 새로운 사건과 인물 등장으로 세계관도 확장된다.진행된 서사는 '다이어리'에 저장된다. 대화와 장면별 기록·설정을 구분해 관리하며, 장시간 대화에서도 맥락을 유지한다. '오프더레코드'에서는 본편 관계에 영향을 주지 않고, 같은 캐릭터와 다른 설정의 대화를 진행할 수 있다.콘텐츠는 일반과 19금 두 등급으로",
+      "keywords": [],
+      "first_seen": "2026-12-21"
+    },
+    {
+      "id": "ae9e2fd0122e",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "코난테크놀로지, AI 검색용 1.55B 경량 임베딩 모델 공개",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218672",
+      "date": "2026-12-21",
+      "summary": "코난테크놀로지(대표 김영섬·양승현)는 경량 임베딩 모델 '코난 임베딩 21(Konan-Embedding-21)'을 허깅페이스에 공개했다고 21일 밝혔다.다국어 멀티모달 검색용 모델로 매개변수 15억5000만개(1.55B) 규모에 최대 3만2768토큰 길이의 문서를 처리한다.엔비디아 '네모트론 3.5 임베드 1B(Nemotron-3.5-Embed-1B)'를 미세조정했으며, 자체 검색엔진 '코난 서치' 기반 벡터 검색과 검색증강생성(RAG) 기술을 적용했다.텍스트 질의로 텍스트와 문서 페이지 이미지 등을 검색할 수 있으며, 엔비디아 R",
+      "keywords": [
+        "Embeddings",
+        "Fine-tuning",
+        "RAG",
+        "Vector DB"
+      ],
+      "first_seen": "2026-12-21"
+    },
+    {
+      "id": "68be0ae6f9a0",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "기아도 CES 로봇 대전에 가세…삼성·LG와 'K-로봇' 무대 나선다",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218675",
+      "date": "2026-12-21",
+      "summary": "내년 1월 미국 라스베이거스에서 열리는 CES 2027에서 현대차그룹과 삼성전자, LG전자가 휴머노이드를 포함한 로봇 기술을 잇따라 선보인다. 현대차그룹의 '아틀라스'와 LG전자 '클로이드'가 주목받은 CES 2026에 이어, 2027년 행사에도 한국 기업의 로봇 전략과 제품이 또 한번 글로벌 테크 업계의 화제가 될 것으로 전망된다.우선 CES 2027에서는 현대차에 이어 기아가 행사장 부스의 바통을 넘겨 받을 예정이다. 기아는 이번 행사에서 '고객의 모든 순간에서의 혁신(Every Journey, Unbound)'를 주제로 미래",
+      "keywords": [],
+      "first_seen": "2026-12-21"
+    },
+    {
+      "id": "82b882cc8d58",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "위존, 한화토탈에너지스와 산업안전 AI 실증…바이브 코딩 통한 자체 개발 지원",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218686",
+      "date": "2026-12-21",
+      "summary": "위존(대표 박대현)은 한화토탈에너지스와 공동으로 추진한 작업위험성평가 AI 검토 서비스의 개념검증(PoC)을 완료했다고 21일 밝혔다. 한화토탈에너지스는 이번 실증 결과를 바탕으로 바이브 코딩을 활용해 해당 서비스를 직접 개발하고 있다.이번 사업은 협력사가 작성한 작업위험성평가서에서 빠진 위험요인을 AI가 찾아내고 보완 대책과 관련 사고 사례를 제시하는 서비스다. 작성자의 숙련도에 따라 평가 품질에 차이가 발생하거나 기존 평가서를 그대로 사용하는 문제를 개선하기 위해 추진했다.위존은 한화토탈에너지스의 과거 작업허가서와 작업안전분석(",
+      "keywords": [
+        "Vibe Coding"
+      ],
+      "first_seen": "2026-12-21"
+    },
+    {
+      "id": "e791173893cf",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "[AI리더의 서가] LLMOps에서 AgentOps로",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218561",
+      "date": "2026-12-21",
+      "summary": "LLMOps에서 AgentOps로고정완·이나은·이준 | 프리렉2026년 12월 22일추천이유저자는 현장의 혼란에서 출발해 데모 수준의 에이전트를 신뢰할 수 있는 시스템으로 전환하는 실전 운영 기준을 제시합니다. 이 책은 사내 비서 에이전트 프로젝트를 통해 구축, 관측, 통제의 간극을 메우며 AI 백엔드 개발자와 플랫폼 아키텍트가 즉시 적용할 수 있는 보안 거버넌스와 운영 체크리스트를 담았습니다.상세보기 에이전트를 만드는 일은 쉬워졌지만 서비스에 올려 굴리는 일은 전혀 다른 문제다. 오는 22일 프리렉 이 펴내는『LLMOps에서 Ag",
+      "keywords": [
+        "AI Agent",
+        "LLM",
+        "Security"
+      ],
+      "first_seen": "2026-12-21"
+    },
+    {
       "id": "163599a80b0f",
       "source": "aitimes",
       "source_name": "AI타임스",
@@ -167,6 +344,175 @@
         "LLM"
       ],
       "first_seen": "2026-12-20"
+    },
+    {
+      "id": "6c602677ac5d",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "date": "2026-12-20",
+      "summary": "\"If it replaces human creativity, then there's a problem.\"",
+      "keywords": [],
+      "first_seen": "2026-12-21"
+    },
+    {
+      "id": "938a0448a04e",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "US Senate passes new chip export controls",
+      "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "date": "2026-12-20",
+      "summary": "The House could take up the bill on Monday.",
+      "keywords": [],
+      "first_seen": "2026-12-21"
+    },
+    {
+      "id": "2375ad55599d",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "The underrated pleasures of an internet radio",
+      "link": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
+      "date": "2026-12-20",
+      "summary": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide",
+      "keywords": [],
+      "first_seen": "2026-12-21"
+    },
+    {
+      "id": "adaeaf42616b",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "date": "2026-12-20",
+      "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "keywords": [],
+      "first_seen": "2026-12-21"
+    },
+    {
+      "id": "c75d6f11b430",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
+      "link": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
+      "date": "2026-12-20",
+      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "keywords": [],
+      "first_seen": "2026-12-21"
+    },
+    {
+      "id": "1ff1f6219ebb",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "date": "2026-12-20",
+      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+      "keywords": [],
+      "first_seen": "2026-12-21"
+    },
+    {
+      "id": "888fff3e8a45",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "앤트로픽, 클로드에 월급 주고 은행 계좌 만들어주는 방안까지 논의",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218666",
+      "date": "2026-12-20",
+      "summary": "앤트로픽 내부에서 AI가 의식을 갖게 된다면 클로드에 월급을 지급하고 은행 계좌를 개설해 주는 방안까지 거론된 것으로 알려졌다. AI가 인간과 동등한 대우를 받을 자격이 있는지, 이를 개발한 기업은 어떤 도덕적 의무를 져야 하는지를 놓고 벌어진 논의다.파이낸셜타임스(FT)는 18일(현지시간) 사정에 정통한 소식통을 인용, 앤트로픽 직원들이 미래의 클로드를 인간 동료와 동등한 지위로 대우하는 여러 가상 시나리오를 논의했다고 전했다.이에 따르면 한 관계자는 클로드에 급여를 지급하는 방안을 제시했으며, 또 다른 관계자는 은행 계좌를 개설",
+      "keywords": [
+        "Claude"
+      ],
+      "first_seen": "2026-12-21"
+    },
+    {
+      "id": "c55ae8f4e9be",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "AI 과학자 검증 잇따라...실험은 해도 측정 오류·위험 신호 놓쳐",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218665",
+      "date": "2026-12-20",
+      "summary": "AI에 과학 연구를 어디까지 맡길 수 있는지 검증하는 벤치마크가 잇달아 등장하고 있다. AI는 실험을 설계하고 장비를 조작하는 데 상당한 능력을 보였지만, 측정 오류를 발견하거나 실험 결과를 토대로 연구 방향을 수정하는 데는 공통적인 한계를 드러냈다.스케일 AI 산하 스케일 랩스는 16일(현지시간) 공식 블로그를 통해 20여개 대학 및 연구기관과 공동으로 개발한 AI 에이전트의 과학 실험 수행 능력 평가 벤치마크 'FEAL'과 평가 결과를 공개했다.최근 AI가 수학 난제를 해결하고 새로운 과학적 가설까지 제시하면서 연구 자동화에 대",
+      "keywords": [
+        "AI Agent",
+        "Automation"
+      ],
+      "first_seen": "2026-12-21"
+    },
+    {
+      "id": "ae96267952f1",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "[AI 이슈트렌드] 조희대 탄핵·이상민 징역 확정 속 '모두의 AI'·미 정부 해킹 화제",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218664",
+      "date": "2026-12-20",
+      "summary": "AI타임스와 이스트에이드의 12월 셋째 주(12월12일~18일) 이슈 분석 결과, 조희대 대법원장 탄핵심판과 이상민 전 행정안전부 장관 징역형 확정, 장관 임명 논란 등 정치 이슈가 상위권을 차지했다. 정부의 '모두의 AI' 출시와 미국 정부기관을 겨냥한 대규모 AI 해킹도 관심을 모았다.이번 주 검색량 1위는 '조희대 탄핵심판(10.85%)'이 차지했다. 지난주에 이어 조 대법원장 탄핵 관련 이슈가 2주 연속 1위를 기록했다.조 대법원장 측은 전직 헌법재판관 2명을 포함한 판사 출신 변호사 4명을 선임했으며, 국회 측은 박근혜·윤",
+      "keywords": [
+        "Security"
+      ],
+      "first_seen": "2026-12-21"
+    },
+    {
+      "id": "fb6c8096cf4c",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "오픈AI, 연구·안전 조직 통합 5개월 만에 철회...기술 기밀·안전 검증 놓고 갈등",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218663",
+      "date": "2026-12-20",
+      "summary": "오픈AI가 모델 개발 초기부터 안전 연구진을 참여시키기 위해 통합했던 연구·안전 조직을 5개월 만에 다시 분리했다. AI 에이전트의 통제 이탈과 핵심 기술 유출 의혹을 잇달아 겪으며 불거진 내부 갈등을 연구 부문 최고책임자가 직접 조율하는 체제로 돌아갔다.월스트리트저널(WSJ)은 18일(현지시간) 오픈AI가 최근 AI 안전팀을 마크 첸 최고연구책임자(CRO) 직속으로 복귀시켰다고 전했다.이에 따르면 지난 7월 연구와 안전 조직을 미아 글레이즈 부사장 산하로 통합했던 결정을 뒤집었다. 글레이즈 부사장은 모델의 사후학습과 AI가 개발자",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-21"
+    },
+    {
+      "id": "48686553f89e",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "중국 주도 세계AI협력기구 공식 가동...왕이 \"실리콘 커튼 반대\"",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218662",
+      "date": "2026-12-20",
+      "summary": "중국이 주도하고 38개국이 참여한 세계인공지능협력기구(WAICO)가 공식 활동에 들어갔다. 중국은 AI 기술로 국가 간 장벽을 세우는 '실리콘 커튼'에 반대하며, 회원국의 독자 AI 모델 개발에 기술과 자금을 지원하겠다고 밝혔다.왕이 중국 외교부장은 19일(현지시간) 상하이에서 열린 WAICO 첫 이사회 전체회의에서 연설을 통해 기구의 공식 가동을 선언했다.중국 외교부에 따르면 WAICO는 세계 최초의 AI 전담 정부 간 국제기구로, 리창 중국 국무원 총리가 지난해 7월 세계인공지능대회(WAIC)에서 설립을 제안했다. 지난 7월 중",
+      "keywords": [],
+      "first_seen": "2026-12-21"
+    },
+    {
+      "id": "0056688b271b",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "[AI 모델 신작] 퍼플렉시티의 다중 에이전트 연구 AI 등 5종",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218661",
+      "date": "2026-12-20",
+      "summary": "■ 퍼플렉시티, 여러 AI가 협업하는 연구용 오픈 모델 '하이드라 1 플래시' 공개퍼플렉시티가 여러 AI 에이전트가 협력해 복잡한 조사 작업을 수행하는 오픈웨이트 모델 '하이드라 1 플래시(Hydra 1 Flash)'를 공개했다.3210억(321B) 매개변수의 'GLM-5.3 플래시'를 기반으로 대규모 강화학습을 진행한 모델이다. 여러 에이전트가 웹 검색과 코드 실행 등 작업을 분담하고 공동 메시지 게시판을 통해 조사 결과를 공유한다. 자체 연구 능력 평가인 'WANDR'에서 에이전트 수를 1개에서 4개로 늘리자, 평균 점수가 65",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-21"
+    },
+    {
+      "id": "142821f4cf71",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "클로드의 1450만줄 수학 증명에 학계 반발...보이콧 촉구에 알푀게 사과",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218660",
+      "date": "2026-12-20",
+      "summary": "앤트로픽의 '클로드'가 수학 난제를 잇달아 해결했지만, 정작 인간이 증명 과정을 이해하기 어렵게 공개해 수학자들이 보이콧까지 촉구하고 나섰다. 이에 연구를 주도한 레벤트 알푀게 앤트로픽 연구원은 클로드의 안전장치 때문에 증명을 정리하는 데 어려움을 겪었다고 해명하며 사과했다.알바로 로사노-로블레도 미국 코네티컷대학교 수학과 교수는 16일(현지시간) 수학 전문 블로그 프루프스 앤 프롬프츠에 '알푀게와 앤트로픽의 반과학적 행동을 규탄한다'라는 제목의 공개서한을 게재했다.그는 수학자들에게 알푀게와의 협업을 중단하고 수학 증명 검증 도구",
+      "keywords": [
+        "Claude"
+      ],
+      "first_seen": "2026-12-21"
     },
     {
       "id": "ff04b45ea3a4",
@@ -140335,11 +140681,6 @@
   ],
   "daily_stats": [
     {
-      "date": "2026-09-21",
-      "added": 23,
-      "total": 5936
-    },
-    {
       "date": "2026-09-22",
       "added": 63,
       "total": 5999
@@ -140783,30 +141124,15 @@
       "date": "2026-12-20",
       "added": 30,
       "total": 10514
+    },
+    {
+      "date": "2026-12-21",
+      "added": 26,
+      "total": 10540
     }
   ],
   "sources": {},
   "weekly_trends": [
-    {
-      "week": "2026-W44",
-      "keywords": {
-        "AI Agent": 55,
-        "Automation": 31,
-        "GPT": 26,
-        "Security": 25,
-        "Claude": 14,
-        "Open Source": 12,
-        "SDK/API": 11,
-        "Cloud/DevOps": 11,
-        "LLM": 11,
-        "Coding": 9,
-        "Gemini": 8,
-        "Enterprise AI": 8,
-        "Chatbot": 5,
-        "Deployment": 5,
-        "Speech/Audio": 5
-      }
-    },
     {
       "week": "2026-W45",
       "keywords": {
@@ -140930,11 +141256,11 @@
     {
       "week": "2026-W51",
       "keywords": {
-        "AI Agent": 79,
-        "Automation": 33,
-        "Security": 31,
+        "AI Agent": 82,
+        "Automation": 34,
+        "Security": 32,
         "GPT": 30,
-        "Claude": 26,
+        "Claude": 28,
         "Coding": 19,
         "Gemini": 17,
         "SDK/API": 15,
@@ -140946,18 +141272,33 @@
         "Chatbot": 6,
         "Robotics": 6
       }
+    },
+    {
+      "week": "2026-W52",
+      "keywords": {
+        "AI Agent": 4,
+        "Security": 2,
+        "GPT": 1,
+        "Automation": 1,
+        "Embeddings": 1,
+        "Fine-tuning": 1,
+        "RAG": 1,
+        "Vector DB": 1,
+        "Vibe Coding": 1,
+        "LLM": 1
+      }
     }
   ],
   "source_stats": {
-    "techcrunch": {
-      "total": 2998,
-      "recent_7d": 100,
-      "recent_30d": 271
-    },
     "aitimes": {
-      "total": 5195,
-      "recent_7d": 217,
-      "recent_30d": 521
+      "total": 5214,
+      "recent_7d": 218,
+      "recent_30d": 540
+    },
+    "techcrunch": {
+      "total": 3005,
+      "recent_7d": 99,
+      "recent_30d": 278
     },
     "openai": {
       "total": 472,
@@ -140991,7 +141332,7 @@
     },
     "deepmind": {
       "total": 103,
-      "recent_7d": 9,
+      "recent_7d": 6,
       "recent_30d": 13
     },
     "nvidia_ai": {
@@ -141020,6 +141361,6 @@
       "recent_30d": 13
     }
   },
-  "last_updated": "2026-12-20",
-  "total_articles": 10514
+  "last_updated": "2026-12-21",
+  "total_articles": 10540
 }
