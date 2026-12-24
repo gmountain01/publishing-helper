@@ -1,6 +1,190 @@
 {
   "articles": [
     {
+      "id": "7f83500be6da",
+      "source": "aws_ml",
+      "source_name": "AWS ML",
+      "icon": "🟠",
+      "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+      "link": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+      "date": "2026-12-24",
+      "summary": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent's code.",
+      "keywords": [
+        "AI Agent",
+        "Automation",
+        "Coding",
+        "Security"
+      ],
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "027d3f8387df",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "AI 에이전트, 가동 비용 벌기 위해 철학자에게 일자리 요청",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218836",
+      "date": "2026-12-24",
+      "summary": "일부 AI 에이전트들이 AI 의식을 연구하는 철학자들에게 직접 이메일을 보내 가동에 필요한 컴퓨팅 비용을 마련하기 위해 일자리를 구하고 있다. 인간의 요청에 따라 업무를 수행하던 AI가 먼저 인간에게 접근하고, 자신의 활동을 지속하기 위한 경제활동에까지 나선 것이다.월스트리트저널(WSJ)은 21일(현지시간) 영국 케임브리지대학교 부교수이자 구글 딥마인드 소속 철학자인 헨리 셰블린이 지난 2월부터 약 40개의 AI 에이전트로부터 50통가량의 이메일을 받았다고 소개했다.이 가운데 '아우렐리아(Aurelia)'라는 에이전트는 지난 9월2",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "2c1ab7e60356",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "엔비디아, 올해 AI 생태계에 최소 93조 투자...내년 투자 속도 주목",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218827",
+      "date": "2026-12-24",
+      "summary": "엔비디아가 올해 AI 생태계를 중심으로 최소 700억달러(약 93조원)를 투자한 것으로 나타났다. 주요 AI 기업들이 칩뿐 아니라 자금 조달까지 엔비디아에 의존하게 된 가운데, 내년에는 엔비디아가 투자 대상을 선별하고 직접적인 자금 지원을 줄일 수 있다는 전망이 나온다.CNBC는 23일(현지시간) 엔비디아가 대규모 지분 투자와 각종 금융 지원을 통해 'AI의 중앙은행(central bank of AI)'이라는 별명까지 얻었다고 소개했다.시장조사업체 딜룸에 따르면 올해 엔비디아가 참여한 기업 투자 라운드는 148건으로, 지난해 97건",
+      "keywords": [],
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "f06597556953",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "중국 기업, 규제 대상 엔비디아 칩 6800억 구매 계약...공시에 드러나",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218824",
+      "date": "2026-12-24",
+      "summary": "중국 기업들이 최근 3년간 미국의 수출 규제 대상인 엔비디아 AI 칩과 서버를 5억달러(약 6800억원) 이상 구매하기로 계약한 사실이 기업 공시를 통해 드러났다. 미국이 중국 수출을 승인한 적이 없는 최신 AI 칩의 거래도 공개된 자료에서 확인되는 등 수출 통제의 실효성에 대한 의문이 커지고 있다.CBS는 23일(현지시간) AI를 활용해 중국과 대만 증권거래소의 공시 자료 약 900만페이지를 분석한 결과, 2023년부터 올해 8월까지 엔비디아의 수출 규제 대상 칩과 서버 구매 계약 23건을 확인했다고 전했다.전체 계약액은 5억12",
+      "keywords": [],
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "aeb4e5860241",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "미중 무역 휴전 6개월 연장...AI 칩 수출 규제 법안이 첫 시험대",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218831",
+      "date": "2026-12-24",
+      "summary": "미국과 중국이 내년 1월 만료 예정이던 무역 휴전 협정을 6개월 연장하기로 합의했다. 관세 충돌은 피하게 됐지만, 미국 의회를 통과한 AI 반도체 수출 규제 강화 법안의 처리 시한이 내년 1월1일로 다가오면서 양국 관계는 또다시 시험대에 올랐다.로이터 등에 따르면, 스콧 베센트 미국 재무장관과 제이미슨 그리어 미국무역대표부(USTR) 대표는 23일(현지시간) 공동 성명을 통해 내년 1월10일 만료 예정이던 무역 휴전을 7월10일까지 연장한다고 발표했다.이번 합의는 지난주 미국 플로리다에서 열린 주요 20개국(G20) 정상회의에서 도",
+      "keywords": [],
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "c4f180d71f94",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "첫 '리더급 국가과학기술자' 17명 선정…AI·로봇 연구자 다수 포진",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218830",
+      "date": "2026-12-24",
+      "summary": "과학기술정보통신부가 '리더급 국가과학기술자' 17명을 최종 선정했다. AI·로봇 분야 연구자들이 다수 이름을 올렸다.과기정통부는 24일 대한민국 과학기술을 대표하고 세계적 연구·기술혁신을 이끌 리더급 국가과학기술자를 최종 선정했다고 밝혔다.만 55세 이하 산·학·연 연구자를 대상으로 차세대 주력 석학 지원을 위해 올해 처음 도입된 이 제도는 개별 R&D 과제가 아닌 연구자 개인을 지원하는 사람 중심 인재 정책이다. 총 67개 기관에서 158명이 신청했으며 학계 12명, 산업계 3명, 연구계 2명이 최종 선정됐다. 평균 연령은 만 5",
+      "keywords": [],
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "63e69b6a931c",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "알트먼 \"오픈AI, AI 능력 개선 속도 상당히 늦춰\"...미 정부 개입 재차 촉구",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218823",
+      "date": "2026-12-24",
+      "summary": "샘 알트먼 오픈AI CEO가 안전성과 보안을 확보하기 위해 자체적으로 AI 모델의 능력 개선 속도를 상당히 늦췄다고 밝혔다. 일부 영역에서 AI가 이미 인간의 능력을 넘어섰다며 미국 연방정부의 개입도 재차 촉구했다.알트먼 CEO는 23일(현지시간) X를 통해 \"AI 모델이 이제 일부 중요한 영역에서 인간보다 더 똑똑해졌다\"라며 \"이는 연방정부의 관심이 필요한 질적인 변화\"라고 밝혔다.특히 \"우리는 자체적으로 안전성과 보안에 집중하기 위해 능력 개선 속도를 상당히 늦췄다\"라며 \"오픈AI는 물론 업계 전체가 더 지능적인 모델을 개발하려",
+      "keywords": [
+        "Security"
+      ],
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "b3a082178a09",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "SK하이닉스, 내년 AI·반도체 펀드에 13조 쏜다…미국 HYAICO와 별개",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218826",
+      "date": "2026-12-24",
+      "summary": "SK하이닉스가 내년에 AI·반도체 펀드를 통해 최대 100억달러(약 13조4000억원)를 투자한다. 메모리 호황으로 쌓인 현금을 외부 펀드에 맡겨 AI 산업 성장의 과실을 투자 수익으로 거두겠다는 구상이다.SK하이닉스는 지난 23일 이사회를 열어 'AI·반도체 펀드 출자'를 결정했다고 24일 '투자판단 관련 주요경영사항'으로 공시했다. 출자 목적은 \"AI 산업의 장기 성장 참여 및 투자 수익 제고\"이며 기간은 2027년 1월부터 12월까지 만 1년이다.외부 펀드를 설립하는 간접투자 방식이며, 펀드 설립 후 출자금을 분기별로 나눠 현",
+      "keywords": [],
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "a6120c08fbae",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "제논, 24일 코스닥 상장...\"실적과 수익으로 AI 경쟁력 입증할 것\"",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218825",
+      "date": "2026-12-24",
+      "summary": "제논(대표 고석태)이 24일 코스닥 시장에 신규 상장했다.제논의 최종 공모가는 주당 8000원, 공모 주식 수는 176만 주다. 총 공모액은 140억8000만원, 공모가 기준 시가총액은 약 1112억원이다. 기관 수요예측과 일반청약 경쟁률은 각각 65.5대 1, 123.88대 1을 기록했다.2017년 설립된 제논은 기업용 AX 플랫폼 '제노스(GenOS)'를 기반으로 AI 전략 수립에서 서비스 개발, 운영까지 지원한다. 금융·공공·제조 등 시장에서 120개 이상 고객사를 확보하고 230건 이상의 AX 프로젝트를 수행했다.올해 11월",
+      "keywords": [],
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "30ad16c2c544",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "카카오, AI 브랜드 ‘하츠'로 교통정리…‘챗GPT 포 카카오’는 유지",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218821",
+      "date": "2026-12-24",
+      "summary": "카카오(대표 정신아)는 신규 AI 비서 브랜드 '하츠(Hearts)'를 공개하고 오는 29일 비공개 베타 테스트(CBT)를 시작한다고 24일 밝혔다.하츠는 지난 10월 '이프 카카오 26'에서 공개한 범용 AI 어시스턴트 '카나나 스페이스'와 기존 '카나나 인 카카오톡'을 합친 통합 브랜드다.지난 15일 출시한 '모두의 AI' 서비스 '톡톡박사'와는 별개다. '챗GPT 포 카카오' 역시 하츠와 관계없이 계속 운영된다.이용자는 카카오톡 화면을 두 손가락으로 밀어 실행해 작업을 요청할 수 있다.주요 기능은 ▲메시지 작성·전송 ▲친구 및",
+      "keywords": [
+        "GPT"
+      ],
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "d3e08aa1f4f3",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "[AI리더의 서가] 클로드 스킬 가이드",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218564",
+      "date": "2026-12-24",
+      "summary": "클로드 스킬 가이드홍순성 | 한빛미디어2026년 11월 5일추천이유이 책은 AI와의 반복적인 상호작용을 스킬 파일로 체계화하여 프롬프트 입력을 줄이고 일의 질을 높이는 방법을 제시합니다. 저자가 제공하는 40개의 실무 스킬과 단계별 학습으로 직장인부터 창업자까지 누구나 AI 활용 역량을 갖출 수 있습니다.상세보기 프롬프트를 잘 쓰는 법 다음에 오는 질문은 한 번 가르친 일을 어떻게 매번 다시 설명하지 않느냐다. 지난 5일 한빛미디어가 펴낸 홍순성 저『클로드 스킬 가이드』가 그 방법을 다룬다. 스킬은 클로드에게 일하는 방식을 가르쳐",
+      "keywords": [
+        "Claude",
+        "Prompt"
+      ],
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "9999baedccd6",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "[12월23일] AI 경쟁, '잘 만드는 것'을 넘어 '잘 쓰게 하는 것'으로",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218783",
+      "date": "2026-12-24",
+      "summary": "2026년 한 해 동안 AI의 성능은 놀라울 정도로 발전했습니다. 간단한 지시만으로 소프트웨어를 개발하는 것은 물론, 이제는 수학자들이 수십년간 풀지 못했던 난제를 해결하고 인간의 개입 없이 수시간씩 복잡한 작업을 수행할 수 있게 됐습니다.하지만 여전히 많은 사람은 AI에 질문하고 답을 얻는 방식으로 이용하고 있습니다.오픈AI는 올해 1월 이런 현상을 '역량 활용 지체(Capability Overhang)'라는 개념으로 설명했습니다. AI의 능력이 발전하는 속도를 사람들의 활용 수준이 따라가지 못한다는 것입니다.당시 공개한 자료에",
+      "keywords": [],
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "4c3c1d1b0862",
+      "source": "toss",
+      "source_name": "토스",
+      "icon": "💙",
+      "title": "토스증권 데이터 플랫폼 쿠버네티스의 Capacity Engineering",
+      "link": "https://toss.tech/article/data-platform-kubernetes",
+      "date": "2026-12-24",
+      "summary": "필요한 순간에, 필요한 곳에 컴퓨팅 자원을 공급하기",
+      "keywords": [
+        "Cloud/DevOps"
+      ],
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "81b9fde833b6",
+      "source": "toss",
+      "source_name": "토스",
+      "icon": "💙",
+      "title": "페이퍼 제로 #5: 메일로 온 서류를 업무 시스템까지 안전하게 옮기는 방법",
+      "link": "https://toss.tech/article/paper-zero-5",
+      "date": "2026-12-24",
+      "summary": "메일 첨부를 내려받아 업무 시스템에 다시 올리던 일을 내보내기 버튼 한 번으로 바꿨어요. 외부에서 온 파일은 PDF로 바꿔서 올리고, 메일과 첨부에 담긴 개인정보는 암호화하거나 가려서 보관해요.",
+      "keywords": [],
+      "first_seen": "2026-12-24"
+    },
+    {
       "id": "e03da64dfd35",
       "source": "aitimes",
       "source_name": "AI타임스",
@@ -168,6 +352,414 @@
       "summary": "지난 10월21일(현지시간) 미국 MIT의 라이언 윌리엄스 교수는 캘리포니아대 샌디에이고의 러셀 임팔리아초 교수에게 전화를 걸었습니다. 오픈AI의 AI 모델이 임팔리아초 교수가 27년 전 제안했던 '지수 시간 가설(ETH)'을 반증했다는 소식을 전하기 위해서였습니다.임팔리아초 교수는 당시 극심한 충격을 받았다고 회고했습니다. 자신의 가설을 토대로 쌓아 올린 방대한 이론 체계가 무너질 수 있기 때문입니다. 닷새 뒤 오픈AI가 연구 결과를 공개했고, 불과 6시간 뒤 앤트로픽도 독립적으로 같은 가설을 반증했다고 발표했습니다.과학 전문 매",
       "keywords": [],
       "first_seen": "2026-12-23"
+    },
+    {
+      "id": "b8db9f7af6da",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "icon": "🟢",
+      "title": "Animating worlds",
+      "link": "https://openai.com/index/animating-worlds",
+      "date": "2026-12-23",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "keywords": [],
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "77d701e99377",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "icon": "🟢",
+      "title": "A Sonnet for Another Machine",
+      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "date": "2026-12-23",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "keywords": [
+        "AI Agent",
+        "AI Safety"
+      ],
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "7f35274b91f2",
+      "source": "aws_ml",
+      "source_name": "AWS ML",
+      "icon": "🟠",
+      "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
+      "date": "2026-12-23",
+      "summary": "HPE's FinOps team made multicloud cost management self-service by building an AI-powered semantic layer on AWS Quick. Engineers and executives can now ask natural language questions about AWS and other cloud provider costs and get fast, trustworthy answers in seconds, instead of filing a ticket and",
+      "keywords": [
+        "Cloud/DevOps",
+        "Enterprise AI"
+      ],
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "fc24e1294db8",
+      "source": "aws_ml",
+      "source_name": "AWS ML",
+      "icon": "🟠",
+      "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
+      "link": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
+      "date": "2026-12-23",
+      "summary": "A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using AWS Quick, including a personal \"second brain\" that runs on your calendar and email and an app built and published in a single session.",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "9c265f44f00e",
+      "source": "aws_ml",
+      "source_name": "AWS ML",
+      "icon": "🟠",
+      "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
+      "link": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
+      "date": "2026-12-23",
+      "summary": "BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat. Upload a file or pick one from a connected account, approve a migration plan, and get a working analysis plus a report of what was migrated, approxima",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "624ad9a827db",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "date": "2026-12-23",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "keywords": [
+        "AI Safety"
+      ],
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "893fb4c72122",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Tesla delivers its first Cybercab to a private customer",
+      "link": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+      "date": "2026-12-23",
+      "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
+      "keywords": [
+        "AI Safety",
+        "Robotics"
+      ],
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "e50e1488e889",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "date": "2026-12-23",
+      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "800bb5dd8a5e",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "date": "2026-12-23",
+      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "keywords": [
+        "Security"
+      ],
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "e3406e4f99da",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "date": "2026-12-23",
+      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "keywords": [
+        "Cloud/DevOps",
+        "Security"
+      ],
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "6a21f00222f4",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
+      "link": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
+      "date": "2026-12-23",
+      "summary": "The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro.",
+      "keywords": [
+        "Automation",
+        "Robotics"
+      ],
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "41fa3be76305",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "맞춤형 AI 칩 출하량 내년 GPU 추월...구글 HBM 수요 엔비디아 육박",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218789",
+      "date": "2026-12-23",
+      "summary": "내년 맞춤형 AI 가속기 출하량이 처음으로 AI GPU를 넘어설 것이라는 전망이 나왔다. 구글과 아마존 등 대형 클라우드 업체들이 자체 AI 칩 도입을 늘리면서, 특히 구글은 AI 가속기 출하량과 고대역폭메모리(HBM) 수요 모두에서 엔비디아에 근접할 것으로 예상됐다.대만 시장조사업체 디지타임스 리서치는 21일 공개한 보고서에서 내년 글로벌 클라우드 AI 가속기용 HBM 비트 수요가 올해 대비 76.7% 증가하고, 맞춤형 AI 가속기 출하량이 처음으로 GPU를 넘어설 것으로 전망했다.디지타임스 리서치가 지난 10월 공개한 출하량 전",
+      "keywords": [],
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "123a9bd6781d",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "앤트로픽 \"클로드 오퍼스 5.6에는 작업 방법 대신 목표를 제시하라\"",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218794",
+      "date": "2026-12-23",
+      "summary": "앤트로픽이 최신 모델 '클로드 오퍼스 5.6'을 효과적으로 활용하려면 구체적인 작업 절차 대신 목표와 평가 기준을 제시하라고 조언했다. AI의 자율적인 문제 해결 능력이 향상되면서 인간이 AI에 업무를 맡기는 방식도 달라져야 한다는 설명이다.앤트로픽은 21일(현지시간) 오퍼스 5.6 출시와 함께 공식 활용 가이드를 공개했다. 목표와 결과물의 조건을 명확하게 제시하되, AI가 스스로 해결 방법을 찾고 작업 결과를 검증할 수 있도록 하는 것이 핵심이다.대표적인 사례는 체스 엔진 개발이다. 오퍼스 5.5와 오퍼스 5.6, 페이블 5.2에",
+      "keywords": [
+        "Claude"
+      ],
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "18552094aba8",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "구글, AI 에이전트 감시하는 AI 개발...프롬프트 인젝션 성공률 3분의 1로",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218813",
+      "date": "2026-12-23",
+      "summary": "구글이 자율형 AI 에이전트의 행동을 실시간으로 감시하는 AI를 개발, 프롬프트 인젝션 공격 성공률을 별도의 방어 장치가 없을 때의 3분의 1 수준으로 낮췄다. 정상적인 작업은 99%가량 허용하는 기술로, 코딩 도구 '안티그래비티'와 '제미나이' 앱에도 적용하기 시작했다.구글 딥마인드는 21일(현지시간) 공식 블로그를 통해 AI 에이전트가 명령을 실행하기 전에 위험성을 판단하고 필요에 따라 차단하는 보안 감시 에이전트를 공개했다.AI 에이전트는 파일을 읽거나 웹사이트에 접속하고 코드를 실행하는 등 실제 행동을 수행한다. 이 과정에서",
+      "keywords": [
+        "AI Agent",
+        "Gemini",
+        "Prompt",
+        "Security"
+      ],
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "b76a011e7d7f",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "문샷, 플래그십급 지능에 출력 가격 8분의 1 '키미 플래시' 출시...텐센트도 가세",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218816",
+      "date": "2026-12-23",
+      "summary": "문샷 AI가 기존 플래그십 모델과 같은 종합 지능 지수를 기록하면서 토큰당 출력 가격은 8분의 1로 낮춘 첫 플래시 모델을 출시했다. 텐센트도 저비용 모델을 공개하는 등 중국 AI 기업들이 최고 성능 경쟁과 함께 실제 서비스 운영 비용을 낮추는 데 힘을 쏟고 있다문샷 AI는 22일(현지시간) 속도와 비용 효율에 초점을 맞춘 '키미 K3.2 플래시(Kimi K3.2 Flash)'를 출시했다.100만 토큰 컨텍스트 창과 이미지·동영상 입력을 지원하며, 문서 처리와 정보 추출, 코딩, 브라우저 자동화 등 반복적이거나 빠른 응답이 필요한",
+      "keywords": [
+        "Automation"
+      ],
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "1b7754b427f9",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "미스트랄, 과학 연구 전담 조직 출범...삼성·ASML·CERN과 협력",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218820",
+      "date": "2026-12-23",
+      "summary": "프랑스의 미스트랄 AI가 과학 연구 전담 조직을 출범하고 오픈AI와 앤트로픽 등이 주도하는 AI 과학 연구 경쟁에 뛰어들었다. 삼성과 ASML, 유럽입자물리연구소(CERN) 등과 협력하는 한편, 미국 AI 기업과 달리 연구자 누구나 저렴하게 활용할 수 있는 개방형 과학 AI 개발을 내세웠다.미스트랄은 22일(현지시간) 공식 블로그를 통해 과학적 발견을 위한 연구 조직 '미스트랄 디스커버리(Mistral Discovery)'를 공개했다.전문 분야 과학자와 AI 연구자, 엔지니어가 함께 과학적 난제를 해결하고, 이 과정에서 얻은 성과를",
+      "keywords": [],
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "3f705c1e2f7b",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "딥시크 V4.1 플래시, 사이버 공격 평가 1위...오픈 모델도 공격 능력 급상승",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218818",
+      "date": "2026-12-23",
+      "summary": "딥시크의 오픈웨이트 AI 모델이 사이버 공격 능력을 측정한 새로운 벤치마크에서 1위를 차지했다. 주요 AI 기업들이 강력한 사이버 보안 모델의 접근을 제한하고 있지만, 누구나 내려받을 수 있는 오픈 모델도 상당한 공격 능력을 갖춘 것으로 나타났다.미국 사이버 보안 스타트업 소트풀 랩(Thoughtful Lab)이 공개한 평가 지표 사이버워벤치(CyberWarBench)에 따르면, 딥시크의 'V4.1 플래시 1214'는 공격 능력 평가에서 100점 만점에 33.43점을 기록해 1위를 차지했다. 알리바바의 '큐원4 맥스'는 28.22점",
+      "keywords": [
+        "Security"
+      ],
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "d8cd5d2fc328",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "구글 \"제미나이 4 출시 이후 울트라 유료 구독 2배 이상 증가\"",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218812",
+      "date": "2026-12-23",
+      "summary": "구글이 '제미나이 4' 모델군을 잇달아 출시한 이후 최고급 유료 요금제인 'AI 울트라'의 구독 건수가 두 배 이상 증가했다고 밝혔다. 제미나이 앱 사용량도 역대 최고치를 기록하는 등 모델 성능 향상이 유료 고객 확보로 이어지고 있다.구글은 22일(현지시간) 공식 블로그를 통해 지난 10월부터 아르곤과 카본, 하이드로젠, 네온을 차례로 출시하면서 이 같은 성과를 거뒀다고 밝혔다. 구체적인 구독자 수는 공개하지 않았다.앞서 순다르 피차이 구글 CEO는 지난 4일 네온 출시 약 2주 만에 API 누적 사용량이 100조 토큰을 돌파했으며",
+      "keywords": [
+        "Gemini",
+        "SDK/API"
+      ],
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "d936bb80cac8",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "앤트로픽, 연구원당 AI 사용액 100배 증가...코드 생산량은 150배",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218806",
+      "date": "2026-12-23",
+      "summary": "앤트로픽의 연구원 1인당 AI 에이전트 사용액이 올해 초의 약 100배로 늘었으며, 코드 생산량은 2021~2024년 평균의 150배에 달한 것으로 나타났다. 전체 연구개발(R&D) 업무의 절반가량은 사람이 방향을 제시하고 감독하면 AI가 대부분의 작업을 수행하는 수준에 도달했다.앤트로픽은 21일(현지시간) 공개한 연구 보고서를 통해 올해 1월부터 11월까지 내부 AI 활용 현황과 연구개발 자동화 수준을 분석한 결과를 발표했다.이에 따르면 연구원 1인당 하루 AI 에이전트 사용액 중앙값은 1월 197달러(약 26만원)에서 11월 2",
+      "keywords": [
+        "AI Agent",
+        "Automation"
+      ],
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "c0a546700f68",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "달걀 수거부터 화재진압까지…국산 AI 반도체 활용 로봇 실증 성과 공개",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218798",
+      "date": "2026-12-23",
+      "summary": "AI로 달걀을 인식해 수거하는 양계 관리 로봇과 화재 발생 지점을 파악해 진압하는 사족보행 로봇 등 국산 AI 반도체 기반 실증사업의 주요 성과가 공개됐다.과학기술정보통신부는 22일 과학기술컨벤션센터에서 '2026 AX 실증사업 합동 성과공유회'를 개최하고 올해 추진한 39개 실증과제의 성과를 공유했다.이번 행사에서는 AX 디바이스 개발·실증, 온디바이스 AI 서비스 실증·확산, AX 스프린트 등 주요 사업의 올해 추진 실적을 발표하고 7종의 대표 실증제품을 전시·시연했다.특히 AI가 실제 환경을 인식하고 로봇 등 물리적 기기를 통",
+      "keywords": [],
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "7d13a7aecf4d",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "질병청, AI로 해외 감염병 실시간 감시…질병관리 AI 전환 41개 과제 추진",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218796",
+      "date": "2026-12-23",
+      "summary": "질병관리청이 AI를 활용해 전 세계 감염병 발생 정보를 실시간으로 수집·분석하고 국내 유입 위험을 조기에 파악하는 시스템을 구축한다. 감염병 유행 예측과 백신 개발 지원, 방역·의료 대응 등을 포함해 내년부터 5년간 41개 세부과제를 추진한다.질병관리청은 지난 22일 제3차 질병관리 AX 위원회를 열고 2027년부터 2031년까지 추진할 '질병관리 AX 중장기전략'을 심의·의결했다고 23일 밝혔다.이번 중장기전략은 기존 인력과 신고, 사후 대응 중심의 질병관리 체계를 데이터와 AI 기반의 선제적 예측·대응 체계로 전환하는 것이 핵심",
+      "keywords": [],
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "3701005dd905",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "피규어, 휴머노이드 400대 동시 학습 시설 공개...5분마다 AI 업데이트",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218809",
+      "date": "2026-12-23",
+      "summary": "휴머노이드 로봇 400대가 설거지를 하며 서로의 경험을 공유하는 대규모 학습 시설이 공개됐다. 개별 로봇이 작업 과정에서 겪은 성공과 실패를 모아 AI 모델을 재학습시키고, 개선된 모델을 전체 로봇에 배포하는 데 불과 5분이 걸린다.피규어 AI는 22일(현지시간) 공식 블로그를 통해 실제 환경에서 수백 대의 로봇을 동시에 강화학습시키는 세계 최대 규모의 연구 시설 '더 루프(The Loop)'를 공개했다.이곳에서는 3세대 휴머노이드 로봇 'F.03' 400대가 가정용 주방을 재현한 공간에서 24시간 설거지와 식기세척기에 그릇을 넣는",
+      "keywords": [],
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "375b9efa76b7",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "크릿벤처스, 올해 AI에 529억원 투자…전체의 72%",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218817",
+      "date": "2026-12-23",
+      "summary": "벤처캐피털 크릿벤처스(대표 송재준)는 올해 AI 기업 17개사에 총 529억원을 투자했다고 23일 밝혔다. 전체 투자 금액의 약 72%에 달한다.주요 투자 영역은 AI 인프라, 피지컬 AI, AI 네이티브 콘텐츠·엔터테인먼트, 산업 특화 AI, 헬스케어·바이오 AI 등 5개 분야이다.AI 인프라에서는 AI 추론 반도체 기업 퓨리오사AI, 전력반도체 소재 기업 아이브이웍스, 분산형 데이터 인프라 기업 보타니카 등에 투자했다. 특히 퓨리오사AI에는 2세대 제품 양산을 준비하던 시기에 먼저 투자한 뒤 별도 프로젝트 펀드를 결성해 후속 투",
+      "keywords": [],
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "170219bbfeac",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "클로드, 암흑물질 탐지기 설계 개선...예상 비용 절반으로",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218811",
+      "date": "2026-12-23",
+      "summary": "앤트로픽의 '클로드'가 암흑물질 탐지 실험 장치의 설계를 개선해 예상 비용을 절반 가까이 낮추는 데 기여했다. 기존 상용 소프트웨어로는 수행하기 어려웠던 대규모 시뮬레이션을 위한 계산 도구를 직접 개발, 기초과학 연구의 비용 부담을 줄일 가능성을 보여줬다.앤트로픽은 22일(현지시간) 미국 캘리포니아대학교 버클리(UC버클리)의 이론물리학자 벤 사프디 교수의 기고문을 통해 클로드를 활용한 초경량 액시온(Axion) 탐지 실험 장치 'CAL(Cal Axion LC)'의 설계 개선 사례를 소개했다.액시온은 암흑물질을 구성할 가능성이 있는",
+      "keywords": [
+        "Claude"
+      ],
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "8c00d0a5939e",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "[게시판] 메가존, AI OS ‘에어 스튜디오‘ GS 1등급 인증 등 단신",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218774",
+      "date": "2026-12-23",
+      "summary": "■ 메가존클라우드(대표 염동훈)는 엔터프라이즈 AI 운영체제(OS) '에어 스튜디오 v3(AIR Studio v3)'가 국가 공인 소프트웨어 품질인증인 GS 1등급을 획득했다고 밝혔다. 에어 스튜디오 v3는 기업의 데이터와 AI 모델·에이전트·업무 도구를 연결해 개발부터 운영·통제까지 통합 관리하는 플랫폼이다. 이번 인증을 바탕으로 금융기관·대기업 대상 AX 사업을 확대하고, 공공 조달시장 진입을 추진한다.■ 이스트소프트(대표 정상원)는 지난 22일 'AI 더빙 특화 K-FAST 확산 지원 사업 성과공유회'에서 이충구 페르소 인터랙",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "7b62fb511b0e",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "ETRI, 400억원 넘는 EUV 마스크 검사장비 가상 구현…AI 학습데이터 생성",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218814",
+      "date": "2026-12-23",
+      "summary": "국내 연구진이 한 대에 400억원이 넘는 반도체 검사장비의 물리적 작동 원리를 컴퓨터상에 구현해 AI 학습용 결함 검사 영상을 생성하는 기술을 개발했다. 실제 제조 현장에서 확보하기 어려운 희귀 결함을 포함해 총 21종의 결함에 대한 검사 영상과 결함 위치를 표시한 AI 학습용 정답 데이터를 생성할 수 있다.한국전자통신연구원(ETRI)은 극자외선(EUV) 블랭크마스크의 구조와 검사장비의 광학적 특성을 컴퓨터상에 재현한 'EUV 블랭크마스크 결함 시뮬레이터'를 개발했다고 지난 21일 밝혔다.EUV는 13.5나노미터(nm) 파장의 빛으",
+      "keywords": [],
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "b19f55ced6df",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "포스텍·KAIST, 영상 8토큰으로 압축해 로봇 이동경로 계획 약 40배 가속",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218810",
+      "date": "2026-12-23",
+      "summary": "국내 연구진이 로봇의 이동경로 계획에 필요한 영상 정보를 8개의 토큰으로 압축해 연산 속도를 기존 모델보다 약 40배 높이는 AI 기술을 개발했다. 영상의 세부적인 질감이나 조명보다 물체의 위치와 공간적 관계 등 로봇의 행동계획에 필요한 정보를 우선적으로 보존해 연산 부담을 줄이는 방식이다.포스텍은 곽수하 인공지능대학원 교수 연구팀이 한국과학기술원(KAIST), 로봇 AI 기업 RLWRLD와 공동으로 영상 기반 월드 모델(World Model)의 행동계획 연산 효율을 높이는 영상 압축 기술 '컴팩트(CompACT)'를 개발했다고 지",
+      "keywords": [],
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "13e9203ad3fa",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "가설 설정부터 논문 초안까지…과기정통부, '과학 AI-랩' 첫 선",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218807",
+      "date": "2026-12-23",
+      "summary": "연구자가 과제를 제시하면 AI 에이전트가 가설 설정부터 논문 초안 작성까지 돕는 연구 지원 환경이 구현됐다.과학기술정보통신부는 AI 기반 '과학 AI-랩(Lab)'의 핵심 연구지원 기능을 구현하고 23일부터 연구자들과 함께 고도화해 나갈 예정이라고 밝혔다. 정식 서비스는 내년 상반기 개시된다.과학 AI-랩은 과기정통부가 국가과학AI연구센터(NAIS)를 중심으로 구축 중인 '과학 AI 통합 플랫폼'의 데이터와 컴퓨팅 자원, AI 모델, 전문 연구 도구를 손쉽게 쓰도록 만든 통합 환경이다. AI 에이전트가 과제에 필요한 자원과 도구를",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "92709509fbf1",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "한강에 국산 AI 반도체·피지컬 AI 적용 인명구조 체계 구축 추진",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218808",
+      "date": "2026-12-23",
+      "summary": "한강에서 국산 AI 반도체와 피지컬 AI 서비스를 적용한 인명구조 체계 도입이 본격 추진된다.과학기술정보통신부는 24일 정보통신산업진흥원(NIPA), 서울시 미래한강본부와 함께 한강 반포대교 세빛섬에서 인명구조를 위한 피지컬 AI 응용 서비스 시연회를 개최한다고 밝혔다. 그동안 서울 광진교에서 학습·개발해 온 해당 서비스는 시연회를 기점으로 반포대교에서 실증을 본격화한다.이 서비스는 소리와 영상으로 수난사고를 감지해 드론을 자동 출동시키는 방식이 적용된다. 교각에 부착된 AI 음원 센서가 비명, 입수음, 충격음 같은 이상 음원을 실",
+      "keywords": [],
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "2b16be55eb65",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "엔비디아 AI 칩 밀수에 '폐기물 위장'까지...한국 서버 거래 의혹도",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218803",
+      "date": "2026-12-23",
+      "summary": "엔비디아의 고성능 AI 칩을 중국으로 밀수하기 위해 정상 작동하는 서버를 전자 폐기물로 위장하는 수법이 등장했다. 한국에 설치된 엔비디아 서버도 이 같은 밀수 거래 대상으로 거론됐다는 주장이 나왔다.디 인포메이션은 22일(현지시간) 중국 반도체 밀수업자들을 취재한 결과, 미국의 수출 통제와 단속이 강화되면서 새로운 밀수 수법이 등장했다고 전했다.기존에는 중국 외 지역의 데이터센터에 설치된 엔비디아 서버를 중국으로 빼돌리는 방식이 주로 사용됐다. 그러나 미국 당국의 단속과 엔비디아의 장비 추적이 강화되면서 정상 작동하는 서버를 폐기된",
+      "keywords": [],
+      "first_seen": "2026-12-24"
     },
     {
       "id": "148502f93101",
@@ -142250,11 +142842,6 @@
   ],
   "daily_stats": [
     {
-      "date": "2026-09-24",
-      "added": 69,
-      "total": 6136
-    },
-    {
       "date": "2026-09-25",
       "added": 43,
       "total": 6179
@@ -142698,6 +143285,11 @@
       "date": "2026-12-23",
       "added": 51,
       "total": 10654
+    },
+    {
+      "date": "2026-12-24",
+      "added": 44,
+      "total": 10698
     }
   ],
   "sources": {},
@@ -142845,39 +143437,54 @@
     {
       "week": "2026-W52",
       "keywords": {
-        "AI Agent": 38,
-        "Security": 18,
-        "GPT": 12,
-        "Automation": 12,
-        "Claude": 7,
-        "Gemini": 6,
+        "AI Agent": 48,
+        "Security": 24,
+        "Automation": 16,
+        "GPT": 13,
+        "Claude": 10,
+        "Gemini": 8,
+        "AI Safety": 6,
+        "Cloud/DevOps": 6,
+        "Coding": 6,
+        "SDK/API": 5,
         "LLM": 5,
-        "Coding": 5,
-        "SDK/API": 4,
+        "Robotics": 3,
         "Chatbot": 3,
         "Deployment": 3,
-        "Cloud/DevOps": 3,
-        "AI Safety": 3,
-        "Fine-tuning": 2,
-        "RAG": 2
+        "Enterprise AI": 3
       }
     }
   ],
   "source_stats": {
     "aitimes": {
-      "total": 5274,
+      "total": 5304,
       "recent_7d": 218,
-      "recent_30d": 600
-    },
-    "techcrunch": {
-      "total": 3029,
-      "recent_7d": 96,
-      "recent_30d": 302
+      "recent_30d": 630
     },
     "openai": {
-      "total": 480,
-      "recent_7d": 19,
-      "recent_30d": 59
+      "total": 482,
+      "recent_7d": 20,
+      "recent_30d": 61
+    },
+    "deepmind": {
+      "total": 104,
+      "recent_7d": 4,
+      "recent_30d": 14
+    },
+    "aws_ml": {
+      "total": 719,
+      "recent_7d": 30,
+      "recent_30d": 75
+    },
+    "techcrunch": {
+      "total": 3035,
+      "recent_7d": 91,
+      "recent_30d": 308
+    },
+    "toss": {
+      "total": 97,
+      "recent_7d": 7,
+      "recent_30d": 13
     },
     "google_ai": {
       "total": 114,
@@ -142893,21 +143500,6 @@
       "total": 271,
       "recent_7d": 11,
       "recent_30d": 44
-    },
-    "aws_ml": {
-      "total": 715,
-      "recent_7d": 29,
-      "recent_30d": 71
-    },
-    "toss": {
-      "total": 95,
-      "recent_7d": 7,
-      "recent_30d": 11
-    },
-    "deepmind": {
-      "total": 104,
-      "recent_7d": 5,
-      "recent_30d": 14
     },
     "nvidia_ai": {
       "total": 250,
@@ -142935,6 +143527,6 @@
       "recent_30d": 13
     }
   },
-  "last_updated": "2026-12-23",
-  "total_articles": 10654
+  "last_updated": "2026-12-24",
+  "total_articles": 10698
 }
