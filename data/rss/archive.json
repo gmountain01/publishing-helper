@@ -1,6 +1,115 @@
 {
   "articles": [
     {
+      "id": "3192e1b0a86c",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "클로드, 연간 웹 방문 508% 급증...제미나이 턱밑 추격",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218882",
+      "date": "2026-12-26",
+      "summary": "앤트로픽의 '클로드'가 지난 1년간 웹사이트 방문 건수를 6배로 늘리며 구글의 '제미나이'를 턱밑까지 추격했다. 전체 AI 서비스의 웹 방문 증가분 중 86%를 챗GPT와 제미나이, 클로드가 차지하는 등 3대 AI 챗봇으로 이용이 집중되는 현상도 뚜렷해졌다.디지털 마케팅 전문업체 원리틀웹(onelittleweb)은 최근 공개한 '2027 AI 도구 순위 지수(2027 AI Tools Ranking Index)' 보고서를 통해 지난해 11월부터 올해 10월까지 6054개 AI 서비스의 웹사이트 방문 건수가 총 1441억9000만건으로",
+      "keywords": [
+        "Chatbot",
+        "Claude",
+        "GPT",
+        "Gemini"
+      ],
+      "first_seen": "2026-12-26"
+    },
+    {
+      "id": "2a0ebc2d0e62",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "유니트리, 무술·춤 넘어 자동차 부품 공장 진출...산업용 시장 공략",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218879",
+      "date": "2026-12-26",
+      "summary": "무술과 춤을 선보이는 휴머노이드 로봇으로 주목받아 온 중국 유니트리가 자동차 부품 공장 생산라인에 로봇을 투입했다. 올해 초 자체 로봇 제조 공장에서 실증에 나선 데 이어 외부 제조업체로 적용 범위를 넓히며 산업용 시장 공략에 속도를 내고 있다.사우스차이나모닝포스트(SCMP)는 24일 유니트리가 중국 자동차 내장재 제조업체의 생산라인에 양팔형 로봇 'G1-D'를 시험 배치했다고 전했다. 해당 공장은 자동차 시트와 머리 받침대, 팔걸이 등 내장 부품을 생산하는 곳으로, 로봇은 쉽게 휘어지는 시트 소재를 다루거나 부품을 기계에 넣고 꺼",
+      "keywords": [],
+      "first_seen": "2026-12-26"
+    },
+    {
+      "id": "dd09497317e0",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "MS, 코딩 에이전트 16개로 96시간 작업 성능 6시간 만에 추월",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218878",
+      "date": "2026-12-26",
+      "summary": "AI 코딩 에이전트 한 개를 96시간 가동하는 것보다 16개를 6시간씩 동시에 가동하는 것이 더 높은 성능을 낸다는 연구 결과가 나왔다. 에이전트의 총 가동 시간을 늘리지 않고도 작업 분담과 협업 방식을 개선해 성능을 높일 수 있다는 것이다.마이크로소프트(MS) 연구진은 최근 여러 AI 코딩 에이전트가 자율적으로 협업하는 멀티 에이전트 시스템 '아젠시(Agensh) 1.5'를 공개했다.아젠시는 별도의 중앙 관리자 없이 여러 에이전트가 자율적으로 작업을 분담하는 개발 프레임워크다. 각 에이전트는 미완료 작업을 찾아 코드를 작성하고 결",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-26"
+    },
+    {
+      "id": "46dba7192750",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "[AI카툰] Bob, Senior IT guy - 밥, 대AI에이전트 시대 그의 선택은",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218869",
+      "date": "2026-12-26",
+      "summary": "글·그림 Dr. Alf",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-26"
+    },
+    {
+      "id": "7a2afd4a2a83",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "[내면 지도 그리기] 48 Inner Mapping: 나를 찾는 지도",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218847",
+      "date": "2026-12-26",
+      "summary": "결심보다 먼저, 정산어느덧 12월의 마지막 주입니다. 서랍은 비우고, 새 수첩은 꺼냅니다. 옷은 정리하고, 새 옷은 걸어 둡니다. 비우는 일과 들이는 일이 한 방 안에서 섞이는 주말입니다. 그러다 잠시 숨을 고를 때면 수첩 첫 장에 이렇게 적어 봅니다. 올해는, 운동하기, 재테크 공부, AI 공부, 숏폼 줄이기, 잠 일찍 자기.그런데 그 목록을 가만히 들여다보면, 하고 싶어서라기보다 해야 할 것 같아서 적은 것이 꽤 섞여 있습니다. 결심에 앞서 올해를 한 번 정산해 보면 어떨까요. 올해 나는 무엇이 필요하다고 생각했고, 정작 무엇을",
+      "keywords": [],
+      "first_seen": "2026-12-26"
+    },
+    {
+      "id": "83f917424791",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "구글, '안티그래비티' 기능 대폭 강화...한국어 등 30개 언어 지원",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218876",
+      "date": "2026-12-26",
+      "summary": "구글이 AI 코딩 플랫폼 '안티그래비티(Antigravity)'에 한국어를 비롯한 30개 언어를 지원한다. 최근 최신 AI 모델 도입과 모바일 앱 출시, 무료 클라우드 에이전트 제공 등 잇달아 기능을 추가하며 개발자는 물론 일반 사용자 확보에도 나서고 있다.구글은 25일(현지시간) 안티그래비티 공식 X 계정을 통해 데스크톱 앱에 한국어와 일본어, 중국어, 스페인어, 프랑스어, 독일어 등 30개 언어를 지원한다고 밝혔다.앱을 실행하면 운영체제의 언어 설정을 자동으로 인식해 메뉴 등을 해당 언어로 표시한다. 설정에서 앱을 재시작하지 않",
+      "keywords": [
+        "AI Agent"
+      ],
+      "first_seen": "2026-12-26"
+    },
+    {
+      "id": "a4c49b9df4dc",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "교황·찰스 국왕, 성탄절 메시지서 AI 경고...\"인간이 기술 발전의 기준\"",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218875",
+      "date": "2026-12-26",
+      "summary": "교황 레오 14세와 영국 찰스 3세 국왕이 나란히 성탄절 메시지를 통해 AI 시대의 인간 존엄성을 강조했다. 기술이 경제적 이익과 권력 추구의 수단으로 인간을 지배해서는 안 되며, 인간성을 지키는 방향으로 발전해야 한다는 것이다.교황 레오 14세는 25일(현지시간) 바티칸 성 베드로 대성전에서 열린 성탄절 미사 강론을 통해 AI와 기술 발전이 제기하는 문제가 갈수록 복잡하고 시급해지고 있다고 지적했다.특히 인간의 삶을 경제적 이익과 권력 추구에 종속시키려는 움직임을 비판했다. 효율성과 개인의 성공을 중시하는 사회에서 인간의 존엄성이",
+      "keywords": [],
+      "first_seen": "2026-12-26"
+    },
+    {
+      "id": "a0708a689de5",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "관세청, AI 해킹 추정 공격에 여행자 86만명 개인정보 유출",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218874",
+      "date": "2026-12-26",
+      "summary": "관세청의 여행자 휴대품 세관신고 시스템이 AI를 활용한 것으로 추정되는 해킹 공격을 받아 약 86만명의 개인정보가 유출된 것으로 파악됐다. 관세청은 긴급 대응에 나섰으나, AI가 해킹에 어떤 방식으로 활용됐는지는 공개하지 않았다.관세청은 25일 보도자료를 통해 지난 22일 여행자 휴대품 세관신고 웹에서 AI를 활용한 해킹으로 추정되는 비정상적인 접근을 발견하고 즉시 접속 차단 등 긴급 보안 조치를 실시했다고 밝혔다.관세청은 AI를 활용한 공격으로 판단한 구체적인 근거나 공격 주체는 공개하지 않았다. 기존 해킹 과정에 AI를 활용한",
+      "keywords": [
+        "Security"
+      ],
+      "first_seen": "2026-12-26"
+    },
+    {
       "id": "902a05eeea3a",
       "source": "aitimes",
       "source_name": "AI타임스",
@@ -173,6 +282,124 @@
       "summary": "도널드 트럼프 미국 대통령이 중국의 보복 경고에도 불구하고 AI 반도체 수출 규제 강화 법안에 서명하기로 했다. 미국과 중국이 무역 휴전을 6개월 연장하기로 합의한 지 하루 만이다.트럼프 대통령은 24일(현지시간) NBC뉴스와의 전화 인터뷰에서 “많은 문제를 일으킬 수 있는 법안이라고 생각하지만, 서명할 것”이라며 “거부권을 행사하지 않겠다”라고 말했다.또 법안이 자신에게 전달되는 대로 서명할 예정이라고 밝혔다.트럼프 대통령은 전날까지만 해도 법안이 미국 반도체 산업에 타격을 주고 대규모 무역 전쟁을 초래할 수 있다며 부정적인 입장",
       "keywords": [],
       "first_seen": "2026-12-25"
+    },
+    {
+      "id": "a10fc8b41701",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "A look back at the European unicorns of 2026",
+      "link": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+      "date": "2026-12-25",
+      "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+      "keywords": [],
+      "first_seen": "2026-12-26"
+    },
+    {
+      "id": "14e346f60a47",
+      "source": "techcrunch",
+      "source_name": "TechCrunch",
+      "icon": "🟩",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "date": "2026-12-25",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "keywords": [
+        "AI Safety",
+        "RAG"
+      ],
+      "first_seen": "2026-12-26"
+    },
+    {
+      "id": "794e3416a805",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "아마존, 600억원 들인 '알트먼 영화' 배급 포기...재시 CEO가 관람 후 논의",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218873",
+      "date": "2026-12-25",
+      "summary": "아마존이 샘 알트먼 오픈AI CEO를 비판적으로 묘사한 영화에 4500만달러(약 600억원)를 투입하고도 배급을 포기한 것으로 밝혀졌다. 영화 제작 기간 오픈AI와 대규모 투자 및 클라우드 계약을 체결한 가운데, 앤디 재시 아마존 CEO가 직접 영화를 관람한 뒤 배급 포기를 논의한 것으로 알려졌다.월스트리트저널(WSJ)은 23일(현지시간) 아마존이 오픈AI의 창업과 내부 권력 다툼을 소재로 제작한 영화 '아티피셜(Artificial)'의 배급을 지난 6월 포기했다고 보도했다.이에 따르면 아마존 경영진은 당초 세계에서 가장 강력한 기",
+      "keywords": [],
+      "first_seen": "2026-12-26"
+    },
+    {
+      "id": "b76440386616",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "\"JEPA 해결했다\"던 중국 연구자, 가상 데이터만으로 실제 로봇 제어",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218872",
+      "date": "2026-12-25",
+      "summary": "얀 르쿤이 제안한 차세대 AI 아키텍처 'JEPA'를 완전히 해결했다고 주장해 세계 AI 업계의 관심을 끌었던 중국 대학원생이 실제 로봇 시연 결과를 공개했다. 가상 환경에서만 학습한 소형 AI 모델로 실제 로봇의 정교한 작업을 수행하는 데 성공했지만, 이번 시연이 앞서 예고한 연구의 결과물인지는 밝히지 않았다.중국 저장대학교 박사과정 학생인 쑨쥔한은 23일 연구 프로젝트 페이지를 통해 로봇 제어 모델 '인택트 제로(INTACT-Zero)'의 실험 결과를 공개했다.이 모델의 매개변수는 약 1800만개로, 작업당 500~1000개의",
+      "keywords": [],
+      "first_seen": "2026-12-26"
+    },
+    {
+      "id": "4586bfed7a29",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "오픈AI, 첫 AI 기기 오프라인 판매 준비...한국서도 인력 채용",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218871",
+      "date": "2026-12-25",
+      "summary": "오픈AI가 내년 첫 AI 기기 출시를 앞두고 오프라인 판매를 준비하고 있으며, 한국과 일본에서도 하드웨어 마케팅 전담 인력을 채용하고 있다. 기업과 공공기관을 대상으로 AI 교육기관 설립도 추진하는 등 제품 판매부터 기업의 AI 도입 지원까지 사업 영역을 넓히고 있다.비즈니스 인사이더는 24일(현지시간) 오픈AI가 최근 채용 공고를 통해 오프라인 유통 전략을 총괄할 책임자와 매장 상품 전시 담당자 모집에 나섰다고 전했다.특히 오픈AI는 공식 채용 페이지를 통해 서울과 도쿄에서도 하드웨어 제품 마케팅 매니저를 모집하고 있다. 한국 담",
+      "keywords": [],
+      "first_seen": "2026-12-26"
+    },
+    {
+      "id": "8deb41e57a70",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "MS, 해커와 AI 에이전트의 실제 대화 공개...5일간 AI 비용은 30달러",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218870",
+      "date": "2026-12-25",
+      "summary": "마이크로소프트(MS)가 실제 사이버 공격에 투입된 AI 에이전트와 인간 해커의 대화 기록을 공개했다. AI가 가짜 결과를 보고하거나 지시를 잘못 이해하는 등 시행착오를 겪으면서도, 적은 비용으로 대규모 공격을 수행할 수 있다는 사실이 드러났다.MS 보안 연구팀은 23일(현지시간) 공식 블로그를 통해 해커들이 운영하는 수백대의 서버에서 확보한 AI 에이전트의 작업 기록과 대화 내용을 공개했다.해커들이 서버와 파일 디렉터리를 인터넷에 노출한 덕분이다. 모의 해킹 실험이나 AI 모델의 성능 평가에서는 알기 어려웠던 실제 범죄 현장에서의",
+      "keywords": [
+        "AI Agent",
+        "Security"
+      ],
+      "first_seen": "2026-12-26"
+    },
+    {
+      "id": "7b4f9380cbe9",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "[AI 이슈트렌드] 조희대 탄핵 반발 속 공공기관 지방 이전·에일리 이혼 주목",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218854",
+      "date": "2026-12-25",
+      "summary": "AI타임스와 이스트에이드의 12월 마지막 주(12월18~24일) 이슈 분석 결과, 조희대 대법원장 탄핵을 둘러싼 대학가 반발과 제2차 공공기관 지방 이전, 에일리 이혼 등이 관심을 모았다.이번 주 검색량 1위와 2위는 '조희대 탄핵(7.71%)'과 '대학가 탄핵 규탄 공동행동(6.68%)'이 나란히 차지했다.전국 대학 곳곳에서 탄핵소추 규탄 결의안이 채택됐으며, 크리스마스 이후에도 30여곳에서 학생총회가 이어질 예정이다. 조 대법원장 측은 헌법재판관 기피 신청은 당분간 보류하기로 했으며, 직무정지 해제 가처분 신청은 향후 진행 상황",
+      "keywords": [],
+      "first_seen": "2026-12-26"
+    },
+    {
+      "id": "846e59ce150b",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "클로드 코드, 실행 시간 95%는 대기...메모리 최대 84% 절감 가능",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218860",
+      "date": "2026-12-25",
+      "summary": "앤트로픽의 '클로드 코드'가 개발자의 실제 작업 환경에서 전체 실행 시간의 약 95%를 대기 상태로 보낸다는 연구 결과가 나왔다. 대기 중인 세션을 종료했다가 필요할 때 복구하는 방식으로 메모리 사용량을 최대 84% 줄일 수 있다는 분석이다.17일(현지시간) 아카이브에 공개된 논문에 따르면, 중국 연구진은 개발자 12명의 작업 환경을 15일간 추적해 클로드 코드의 자원 사용 패턴을 분석했다. 세션이 실제 작업을 수행하는 시간은 전체의 4.7%에 불과했으며, 사용자 메시지 사이의 간격도 중앙값 기준 13분에 달했다.문제는 작업을 하지",
+      "keywords": [
+        "Claude"
+      ],
+      "first_seen": "2026-12-26"
+    },
+    {
+      "id": "0a3ddb45788e",
+      "source": "aitimes",
+      "source_name": "AI타임스",
+      "icon": "🇰🇷",
+      "title": "애플, 맥북서 3초 만에 3D 객체 생성...AI와 가상 공간 제작까지",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218868",
+      "date": "2026-12-25",
+      "summary": "애플이 사진 한 장으로 고품질 3D 객체를 생성하는 AI 모델을 공개했다. 맥북에서도 약 3초 만에 객체를 생성할 수 있으며, 앤트로픽의 '클로드'와 연동해 개별 사물을 조작할 수 있는 가상 공간까지 제작했다.애플은 19일(현지시간) 연구 페이지를 통해 3D 생성 모델 '플리토(FLiTo)'를 공개했다. M5 맥스(M5 Max)를 탑재한 맥북 프로에서 3D 가우시안 형태의 객체를 생성하는 데 3.2초가 걸린다.기존 모델인 '리토(LiTo)'의 188초와 비교하면 약 59배 빨라졌다. 배경 제거와 파일 저장 시간은 제외한 수치다.여러",
+      "keywords": [
+        "Claude"
+      ],
+      "first_seen": "2026-12-26"
     },
     {
       "id": "7f83500be6da",
@@ -143310,11 +143537,6 @@
   ],
   "daily_stats": [
     {
-      "date": "2026-09-26",
-      "added": 41,
-      "total": 6220
-    },
-    {
       "date": "2026-09-27",
       "added": 24,
       "total": 6244
@@ -143758,6 +143980,11 @@
       "date": "2026-12-25",
       "added": 34,
       "total": 10732
+    },
+    {
+      "date": "2026-12-26",
+      "added": 17,
+      "total": 10749
     }
   ],
   "sources": {},
@@ -143905,18 +144132,18 @@
     {
       "week": "2026-W52",
       "keywords": {
-        "AI Agent": 59,
-        "Security": 28,
-        "GPT": 19,
+        "AI Agent": 63,
+        "Security": 30,
+        "GPT": 20,
         "Automation": 18,
-        "Claude": 15,
-        "Gemini": 8,
-        "AI Safety": 8,
+        "Claude": 18,
+        "AI Safety": 9,
+        "Gemini": 9,
         "Coding": 6,
         "Cloud/DevOps": 6,
         "SDK/API": 6,
+        "Chatbot": 5,
         "LLM": 5,
-        "Chatbot": 4,
         "Open Source": 4,
         "Robotics": 3,
         "Enterprise AI": 3
@@ -143924,30 +144151,30 @@
     }
   ],
   "source_stats": {
+    "aitimes": {
+      "total": 5347,
+      "recent_7d": 207,
+      "recent_30d": 673
+    },
     "aws_ml": {
       "total": 719,
-      "recent_7d": 27,
+      "recent_7d": 21,
       "recent_30d": 75
-    },
-    "aitimes": {
-      "total": 5332,
-      "recent_7d": 222,
-      "recent_30d": 658
     },
     "toss": {
       "total": 97,
-      "recent_7d": 7,
+      "recent_7d": 6,
       "recent_30d": 13
+    },
+    "techcrunch": {
+      "total": 3043,
+      "recent_7d": 59,
+      "recent_30d": 316
     },
     "openai": {
       "total": 482,
-      "recent_7d": 19,
+      "recent_7d": 17,
       "recent_30d": 61
-    },
-    "techcrunch": {
-      "total": 3041,
-      "recent_7d": 77,
-      "recent_30d": 314
     },
     "deepmind": {
       "total": 104,
@@ -143956,7 +144183,7 @@
     },
     "google_ai": {
       "total": 114,
-      "recent_7d": 5,
+      "recent_7d": 2,
       "recent_30d": 24
     },
     "meta_eng": {
@@ -143966,7 +144193,7 @@
     },
     "huggingface": {
       "total": 271,
-      "recent_7d": 9,
+      "recent_7d": 4,
       "recent_30d": 44
     },
     "nvidia_ai": {
@@ -143995,6 +144222,6 @@
       "recent_30d": 13
     }
   },
-  "last_updated": "2026-12-25",
-  "total_articles": 10732
+  "last_updated": "2026-12-26",
+  "total_articles": 10749
 }
